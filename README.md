@@ -13,8 +13,9 @@ MusicKit and from the MusicXML libraries from Grame.  All of these are available
 
 The current deployment target is macos 11.1 and while the code compiles there are a lot of warning about
 deprecated methods - mostly dealing with the NSArchive (which is the original archiving mechanism) before
-t was replaced with NSKeyedArchive) All NoteAbilityPro files are archived with NSArchive although there
-is support for NSKeyedArchive in the IPad version of NAPro.
+it was replaced with NSKeyedArchive) All NoteAbilityPro files are archived with NSArchive although there
+is support for NSKeyedArchive in the IPad version of NAPro, but support for NSArchive is necessary in order
+to read existing NAPro files.
 
 Happy to provide some insights to anyone who wants to try building NoteAbilityPro or making changes to
 the code.  It is definitely not a simple program to unravel.
