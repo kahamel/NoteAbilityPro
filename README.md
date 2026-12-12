@@ -20,5 +20,6 @@ Happy to provide some insights to anyone who wants to try building NoteAbilityPr
 the code.  It is definitely not a simple program to unravel.
 
 - Keith Hamel December 2026
+keith.hamel@ubc.ca
 
 
