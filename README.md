@@ -19,7 +19,12 @@ is support for NSKeyedArchive in the IPad version of NAPro.
 Happy to provide some insights to anyone who wants to try building NoteAbilityPro or making changes to
 the code.  It is definitely not a simple program to unravel.
 
+The main Xcode project files is located in NoteAbilityIntel4.0/NoteAbilityPro/NoteAbilityPro.xcodeproj
+
+
+
 - Keith Hamel December 2026
+- 
 keith.hamel@ubc.ca
 
 
