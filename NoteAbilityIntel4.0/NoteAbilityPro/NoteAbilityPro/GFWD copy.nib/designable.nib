@@ -1,0 +1,4420 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<archive type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="7.10">
+	<data>
+		<int key="IBDocument.SystemTarget">1040</int>
+		<string key="IBDocument.SystemVersion">10C540</string>
+		<string key="IBDocument.InterfaceBuilderVersion">732</string>
+		<string key="IBDocument.AppKitVersion">1038.25</string>
+		<string key="IBDocument.HIToolboxVersion">458.00</string>
+		<object class="NSMutableDictionary" key="IBDocument.PluginVersions">
+			<string key="NS.key.0">com.apple.InterfaceBuilder.CocoaPlugin</string>
+			<string key="NS.object.0">732</string>
+		</object>
+		<object class="NSMutableArray" key="IBDocument.EditedObjectIDs">
+			<bool key="EncodedWithXMLCoder">YES</bool>
+			<integer value="4"/>
+		</object>
+		<object class="NSArray" key="IBDocument.PluginDependencies">
+			<bool key="EncodedWithXMLCoder">YES</bool>
+			<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+		</object>
+		<object class="NSMutableDictionary" key="IBDocument.Metadata">
+			<bool key="EncodedWithXMLCoder">YES</bool>
+			<object class="NSArray" key="dict.sortedKeys" id="0">
+				<bool key="EncodedWithXMLCoder">YES</bool>
+			</object>
+			<object class="NSMutableArray" key="dict.values">
+				<bool key="EncodedWithXMLCoder">YES</bool>
+			</object>
+		</object>
+		<object class="NSMutableArray" key="IBDocument.RootObjects" id="1000">
+			<bool key="EncodedWithXMLCoder">YES</bool>
+			<object class="NSCustomObject" id="1001">
+				<string key="NSClassName">Controller</string>
+			</object>
+			<object class="NSCustomObject" id="1003">
+				<string key="NSClassName">FirstResponder</string>
+			</object>
+			<object class="NSCustomObject" id="1004">
+				<string key="NSClassName">NSApplication</string>
+			</object>
+			<object class="NSWindowTemplate" id="422893191">
+				<int key="NSWindowStyleMask">31</int>
+				<int key="NSWindowBacking">2</int>
+				<string key="NSWindowRect">{{137, 266}, {392, 355}}</string>
+				<int key="NSWTFlags">1685585920</int>
+				<string key="NSWindowTitle">GFWD Editor</string>
+				<string key="NSWindowClass">NSPanel</string>
+				<nil key="NSViewClass"/>
+				<string key="NSWindowContentMaxSize">{392, 900}</string>
+				<string key="NSWindowContentMinSize">{392, 332}</string>
+				<object class="NSView" key="NSWindowView" id="116036800">
+					<reference key="NSNextResponder"/>
+					<int key="NSvFlags">256</int>
+					<object class="NSMutableArray" key="NSSubviews">
+						<bool key="EncodedWithXMLCoder">YES</bool>
+						<object class="NSButton" id="982635966">
+							<reference key="NSNextResponder" ref="116036800"/>
+							<int key="NSvFlags">289</int>
+							<string key="NSFrame">{{313, 24}, {67, 25}}</string>
+							<reference key="NSSuperview" ref="116036800"/>
+							<bool key="NSEnabled">YES</bool>
+							<object class="NSButtonCell" key="NSCell" id="796204783">
+								<int key="NSCellFlags">-2080244224</int>
+								<int key="NSCellFlags2">134217728</int>
+								<string key="NSContents">Close</string>
+								<object class="NSFont" key="NSSupport" id="805179197">
+									<string key="NSName">LucidaGrande</string>
+									<double key="NSSize">11</double>
+									<int key="NSfFlags">16</int>
+								</object>
+								<reference key="NSControlView" ref="982635966"/>
+								<int key="NSButtonFlags">-2033434369</int>
+								<int key="NSButtonFlags2">160</int>
+								<string key="NSAlternateContents"/>
+								<string key="NSKeyEquivalent"/>
+								<int key="NSPeriodicDelay">400</int>
+								<int key="NSPeriodicInterval">75</int>
+							</object>
+						</object>
+						<object class="NSButton" id="453156101">
+							<reference key="NSNextResponder" ref="116036800"/>
+							<int key="NSvFlags">289</int>
+							<string key="NSFrame">{{5, 37}, {89, 25}}</string>
+							<reference key="NSSuperview" ref="116036800"/>
+							<bool key="NSEnabled">YES</bool>
+							<object class="NSButtonCell" key="NSCell" id="268594594">
+								<int key="NSCellFlags">-2080244224</int>
+								<int key="NSCellFlags2">134217728</int>
+								<string key="NSContents">Add GFWD</string>
+								<reference key="NSSupport" ref="805179197"/>
+								<reference key="NSControlView" ref="453156101"/>
+								<int key="NSButtonFlags">-2033434369</int>
+								<int key="NSButtonFlags2">160</int>
+								<string key="NSAlternateContents"/>
+								<string key="NSKeyEquivalent"/>
+								<int key="NSPeriodicDelay">400</int>
+								<int key="NSPeriodicInterval">75</int>
+							</object>
+						</object>
+						<object class="NSButton" id="532264819">
+							<reference key="NSNextResponder" ref="116036800"/>
+							<int key="NSvFlags">289</int>
+							<string key="NSFrame">{{5, 6}, {89, 25}}</string>
+							<reference key="NSSuperview" ref="116036800"/>
+							<bool key="NSEnabled">YES</bool>
+							<object class="NSButtonCell" key="NSCell" id="169794573">
+								<int key="NSCellFlags">-2080244224</int>
+								<int key="NSCellFlags2">134217728</int>
+								<string key="NSContents">Add Macro</string>
+								<reference key="NSSupport" ref="805179197"/>
+								<reference key="NSControlView" ref="532264819"/>
+								<int key="NSButtonFlags">-2033434369</int>
+								<int key="NSButtonFlags2">160</int>
+								<string key="NSAlternateContents"/>
+								<string key="NSKeyEquivalent"/>
+								<int key="NSPeriodicDelay">400</int>
+								<int key="NSPeriodicInterval">75</int>
+							</object>
+						</object>
+						<object class="NSButton" id="146817690">
+							<reference key="NSNextResponder" ref="116036800"/>
+							<int key="NSvFlags">289</int>
+							<string key="NSFrame">{{230, 37}, {70, 25}}</string>
+							<reference key="NSSuperview" ref="116036800"/>
+							<bool key="NSEnabled">YES</bool>
+							<object class="NSButtonCell" key="NSCell" id="500112161">
+								<int key="NSCellFlags">-2080244224</int>
+								<int key="NSCellFlags2">134217728</int>
+								<string key="NSContents">Load File</string>
+								<reference key="NSSupport" ref="805179197"/>
+								<reference key="NSControlView" ref="146817690"/>
+								<int key="NSButtonFlags">-2033434369</int>
+								<int key="NSButtonFlags2">160</int>
+								<string key="NSAlternateContents"/>
+								<string key="NSKeyEquivalent"/>
+								<int key="NSPeriodicDelay">400</int>
+								<int key="NSPeriodicInterval">75</int>
+							</object>
+						</object>
+						<object class="NSButton" id="217686195">
+							<reference key="NSNextResponder" ref="116036800"/>
+							<int key="NSvFlags">289</int>
+							<string key="NSFrame">{{109, 5}, {94, 26}}</string>
+							<reference key="NSSuperview" ref="116036800"/>
+							<bool key="NSEnabled">YES</bool>
+							<object class="NSButtonCell" key="NSCell" id="1017419528">
+								<int key="NSCellFlags">-2080244224</int>
+								<int key="NSCellFlags2">134217728</int>
+								<string key="NSContents">Delete All</string>
+								<reference key="NSSupport" ref="805179197"/>
+								<reference key="NSControlView" ref="217686195"/>
+								<int key="NSButtonFlags">-2033434369</int>
+								<int key="NSButtonFlags2">160</int>
+								<string key="NSAlternateContents"/>
+								<string key="NSKeyEquivalent"/>
+								<int key="NSPeriodicDelay">400</int>
+								<int key="NSPeriodicInterval">75</int>
+							</object>
+						</object>
+						<object class="NSButton" id="600892594">
+							<reference key="NSNextResponder" ref="116036800"/>
+							<int key="NSvFlags">289</int>
+							<string key="NSFrame">{{109, 37}, {94, 25}}</string>
+							<reference key="NSSuperview" ref="116036800"/>
+							<bool key="NSEnabled">YES</bool>
+							<object class="NSButtonCell" key="NSCell" id="164822873">
+								<int key="NSCellFlags">67239424</int>
+								<int key="NSCellFlags2">134217728</int>
+								<string key="NSContents">Delete Last</string>
+								<reference key="NSSupport" ref="805179197"/>
+								<reference key="NSControlView" ref="600892594"/>
+								<int key="NSButtonFlags">-2033434369</int>
+								<int key="NSButtonFlags2">160</int>
+								<string key="NSAlternateContents"/>
+								<string key="NSKeyEquivalent"/>
+								<int key="NSPeriodicDelay">400</int>
+								<int key="NSPeriodicInterval">75</int>
+							</object>
+						</object>
+						<object class="NSButton" id="80035012">
+							<reference key="NSNextResponder" ref="116036800"/>
+							<int key="NSvFlags">289</int>
+							<string key="NSFrame">{{230, 6}, {70, 25}}</string>
+							<reference key="NSSuperview" ref="116036800"/>
+							<bool key="NSEnabled">YES</bool>
+							<object class="NSButtonCell" key="NSCell" id="699665578">
+								<int key="NSCellFlags">-2080244224</int>
+								<int key="NSCellFlags2">134217728</int>
+								<string key="NSContents">Save File</string>
+								<reference key="NSSupport" ref="805179197"/>
+								<reference key="NSControlView" ref="80035012"/>
+								<int key="NSButtonFlags">-2033434369</int>
+								<int key="NSButtonFlags2">160</int>
+								<string key="NSAlternateContents"/>
+								<string key="NSKeyEquivalent"/>
+								<int key="NSPeriodicDelay">400</int>
+								<int key="NSPeriodicInterval">75</int>
+							</object>
+						</object>
+						<object class="NSScrollView" id="10745476">
+							<reference key="NSNextResponder" ref="116036800"/>
+							<int key="NSvFlags">273</int>
+							<object class="NSMutableArray" key="NSSubviews">
+								<bool key="EncodedWithXMLCoder">YES</bool>
+								<object class="NSClipView" id="585692497">
+									<reference key="NSNextResponder" ref="10745476"/>
+									<int key="NSvFlags">2304</int>
+									<object class="NSMutableArray" key="NSSubviews">
+										<bool key="EncodedWithXMLCoder">YES</bool>
+										<object class="NSCustomView" id="742349994">
+											<reference key="NSNextResponder" ref="585692497"/>
+											<int key="NSvFlags">273</int>
+											<object class="NSMutableArray" key="NSSubviews">
+												<bool key="EncodedWithXMLCoder">YES</bool>
+												<object class="NSTextField" id="262929481">
+													<reference key="NSNextResponder" ref="742349994"/>
+													<int key="NSvFlags">268</int>
+													<string key="NSFrame">{{5, 55}, {38, 18}}</string>
+													<reference key="NSSuperview" ref="742349994"/>
+													<bool key="NSEnabled">YES</bool>
+													<object class="NSTextFieldCell" key="NSCell" id="579608342">
+														<int key="NSCellFlags">68288064</int>
+														<int key="NSCellFlags2">272630784</int>
+														<string key="NSContents">3</string>
+														<object class="NSFont" key="NSSupport" id="924602638">
+															<string key="NSName">Helvetica</string>
+															<double key="NSSize">14</double>
+															<int key="NSfFlags">16</int>
+														</object>
+														<reference key="NSControlView" ref="262929481"/>
+														<object class="NSColor" key="NSBackgroundColor" id="732614369">
+															<int key="NSColorSpace">6</int>
+															<string key="NSCatalogName">System</string>
+															<string key="NSColorName">controlColor</string>
+															<object class="NSColor" key="NSColor" id="637125748">
+																<int key="NSColorSpace">3</int>
+																<bytes key="NSWhite">MC42NjY2NjY2ODY1AA</bytes>
+															</object>
+														</object>
+														<object class="NSColor" key="NSTextColor" id="566706284">
+															<int key="NSColorSpace">6</int>
+															<string key="NSCatalogName">System</string>
+															<string key="NSColorName">controlTextColor</string>
+															<object class="NSColor" key="NSColor" id="244079666">
+																<int key="NSColorSpace">3</int>
+																<bytes key="NSWhite">MAA</bytes>
+															</object>
+														</object>
+													</object>
+												</object>
+												<object class="NSTextField" id="309420534">
+													<reference key="NSNextResponder" ref="742349994"/>
+													<int key="NSvFlags">268</int>
+													<string key="NSFrame">{{5, 145}, {38, 18}}</string>
+													<reference key="NSSuperview" ref="742349994"/>
+													<bool key="NSEnabled">YES</bool>
+													<object class="NSTextFieldCell" key="NSCell" id="550407880">
+														<int key="NSCellFlags">68288064</int>
+														<int key="NSCellFlags2">272630784</int>
+														<string key="NSContents">2</string>
+														<reference key="NSSupport" ref="924602638"/>
+														<reference key="NSControlView" ref="309420534"/>
+														<reference key="NSBackgroundColor" ref="732614369"/>
+														<reference key="NSTextColor" ref="566706284"/>
+													</object>
+												</object>
+												<object class="NSTextField" id="720096794">
+													<reference key="NSNextResponder" ref="742349994"/>
+													<int key="NSvFlags">268</int>
+													<string key="NSFrame">{{5, 235}, {38, 18}}</string>
+													<reference key="NSSuperview" ref="742349994"/>
+													<bool key="NSEnabled">YES</bool>
+													<object class="NSTextFieldCell" key="NSCell" id="238731696">
+														<int key="NSCellFlags">68288064</int>
+														<int key="NSCellFlags2">272630784</int>
+														<string key="NSContents">1</string>
+														<reference key="NSSupport" ref="924602638"/>
+														<reference key="NSControlView" ref="720096794"/>
+														<reference key="NSBackgroundColor" ref="732614369"/>
+														<reference key="NSTextColor" ref="566706284"/>
+													</object>
+												</object>
+												<object class="NSTextField" id="779307242">
+													<reference key="NSNextResponder" ref="742349994"/>
+													<int key="NSvFlags">268</int>
+													<string key="NSFrame">{{8, 75}, {106, 19}}</string>
+													<reference key="NSSuperview" ref="742349994"/>
+													<int key="NSTag">2</int>
+													<bool key="NSEnabled">YES</bool>
+													<object class="NSTextFieldCell" key="NSCell" id="261840922">
+														<int key="NSCellFlags">347209281</int>
+														<int key="NSCellFlags2">4195328</int>
+														<string key="NSContents"/>
+														<reference key="NSSupport" ref="805179197"/>
+														<reference key="NSControlView" ref="779307242"/>
+														<bool key="NSDrawsBackground">YES</bool>
+														<object class="NSColor" key="NSBackgroundColor" id="496634227">
+															<int key="NSColorSpace">6</int>
+															<string key="NSCatalogName">System</string>
+															<string key="NSColorName">textBackgroundColor</string>
+															<object class="NSColor" key="NSColor" id="532031260">
+																<int key="NSColorSpace">3</int>
+																<bytes key="NSWhite">MQA</bytes>
+															</object>
+														</object>
+														<object class="NSColor" key="NSTextColor" id="785139692">
+															<int key="NSColorSpace">6</int>
+															<string key="NSCatalogName">System</string>
+															<string key="NSColorName">textColor</string>
+															<reference key="NSColor" ref="244079666"/>
+														</object>
+													</object>
+												</object>
+												<object class="NSScrollView" id="132824868">
+													<reference key="NSNextResponder" ref="742349994"/>
+													<int key="NSvFlags">264</int>
+													<object class="NSMutableArray" key="NSSubviews">
+														<bool key="EncodedWithXMLCoder">YES</bool>
+														<object class="NSClipView" id="380416964">
+															<reference key="NSNextResponder" ref="132824868"/>
+															<int key="NSvFlags">2304</int>
+															<object class="NSMutableArray" key="NSSubviews">
+																<bool key="EncodedWithXMLCoder">YES</bool>
+																<object class="NSTextView" id="927784634">
+																	<reference key="NSNextResponder" ref="380416964"/>
+																	<int key="NSvFlags">2322</int>
+																	<object class="NSMutableSet" key="NSDragTypes">
+																		<bool key="EncodedWithXMLCoder">YES</bool>
+																		<object class="NSArray" key="set.sortedObjects">
+																			<bool key="EncodedWithXMLCoder">YES</bool>
+																			<string>Apple HTML pasteboard type</string>
+																			<string>Apple PDF pasteboard type</string>
+																			<string>Apple PICT pasteboard type</string>
+																			<string>Apple PNG pasteboard type</string>
+																			<string>Apple URL pasteboard type</string>
+																			<string>CorePasteboardFlavorType 0x6D6F6F76</string>
+																			<string>NSColor pasteboard type</string>
+																			<string>NSFilenamesPboardType</string>
+																			<string>NSStringPboardType</string>
+																			<string>NeXT Encapsulated PostScript v1.2 pasteboard type</string>
+																			<string>NeXT RTFD pasteboard type</string>
+																			<string>NeXT Rich Text Format v1.0 pasteboard type</string>
+																			<string>NeXT TIFF v4.0 pasteboard type</string>
+																			<string>NeXT font pasteboard type</string>
+																			<string>NeXT ruler pasteboard type</string>
+																			<string>WebURLsWithTitlesPboardType</string>
+																			<string>public.url</string>
+																		</object>
+																	</object>
+																	<string key="NSFrameSize">{221, 14}</string>
+																	<reference key="NSSuperview" ref="380416964"/>
+																	<object class="NSTextContainer" key="NSTextContainer" id="246525550">
+																		<object class="NSLayoutManager" key="NSLayoutManager">
+																			<object class="NSTextStorage" key="NSTextStorage">
+																				<object class="NSMutableString" key="NSString">
+																					<characters key="NS.bytes"/>
+																				</object>
+																				<nil key="NSDelegate"/>
+																			</object>
+																			<object class="NSMutableArray" key="NSTextContainers">
+																				<bool key="EncodedWithXMLCoder">YES</bool>
+																				<reference ref="246525550"/>
+																			</object>
+																			<int key="NSLMFlags">134</int>
+																			<nil key="NSDelegate"/>
+																		</object>
+																		<reference key="NSTextView" ref="927784634"/>
+																		<double key="NSWidth">221</double>
+																		<int key="NSTCFlags">1</int>
+																	</object>
+																	<object class="NSTextViewSharedData" key="NSSharedData">
+																		<int key="NSFlags">12263</int>
+																		<int key="NSTextCheckingTypes">0</int>
+																		<nil key="NSMarkedAttributes"/>
+																		<reference key="NSBackgroundColor" ref="532031260"/>
+																		<object class="NSDictionary" key="NSSelectedAttributes">
+																			<bool key="EncodedWithXMLCoder">YES</bool>
+																			<object class="NSArray" key="dict.sortedKeys">
+																				<bool key="EncodedWithXMLCoder">YES</bool>
+																				<string>NSBackgroundColor</string>
+																				<string>NSColor</string>
+																			</object>
+																			<object class="NSMutableArray" key="dict.values">
+																				<bool key="EncodedWithXMLCoder">YES</bool>
+																				<object class="NSColor" id="468151756">
+																					<int key="NSColorSpace">6</int>
+																					<string key="NSCatalogName">System</string>
+																					<string key="NSColorName">selectedTextBackgroundColor</string>
+																					<reference key="NSColor" ref="637125748"/>
+																				</object>
+																				<object class="NSColor" id="373847115">
+																					<int key="NSColorSpace">6</int>
+																					<string key="NSCatalogName">System</string>
+																					<string key="NSColorName">selectedTextColor</string>
+																					<reference key="NSColor" ref="244079666"/>
+																				</object>
+																			</object>
+																		</object>
+																		<reference key="NSInsertionColor" ref="244079666"/>
+																		<object class="NSDictionary" key="NSLinkAttributes">
+																			<bool key="EncodedWithXMLCoder">YES</bool>
+																			<object class="NSArray" key="dict.sortedKeys">
+																				<bool key="EncodedWithXMLCoder">YES</bool>
+																				<string>NSColor</string>
+																				<string>NSCursor</string>
+																				<string>NSUnderline</string>
+																			</object>
+																			<object class="NSMutableArray" key="dict.values">
+																				<bool key="EncodedWithXMLCoder">YES</bool>
+																				<object class="NSColor" id="189651400">
+																					<int key="NSColorSpace">1</int>
+																					<bytes key="NSRGB">MCAwIDEAA</bytes>
+																				</object>
+																				<object class="NSCursor" id="239271223">
+																					<string key="NSHotSpot">{8, -8}</string>
+																					<int key="NSCursorType">13</int>
+																				</object>
+																				<integer value="1"/>
+																			</object>
+																		</object>
+																		<nil key="NSDefaultParagraphStyle"/>
+																	</object>
+																	<int key="NSTVFlags">6</int>
+																	<string key="NSMaxSize">{463, 1e+07}</string>
+																	<string key="NSMinize">{209, 0}</string>
+																	<nil key="NSDelegate"/>
+																</object>
+															</object>
+															<string key="NSFrame">{{1, 1}, {221, 82}}</string>
+															<reference key="NSSuperview" ref="132824868"/>
+															<reference key="NSNextKeyView" ref="927784634"/>
+															<reference key="NSDocView" ref="927784634"/>
+															<reference key="NSBGColor" ref="532031260"/>
+															<object class="NSCursor" key="NSCursor" id="774228618">
+																<string key="NSHotSpot">{4, -5}</string>
+																<int key="NSCursorType">1</int>
+															</object>
+															<int key="NScvFlags">4</int>
+														</object>
+														<object class="NSScroller" id="591193087">
+															<reference key="NSNextResponder" ref="132824868"/>
+															<int key="NSvFlags">256</int>
+															<string key="NSFrame">{{222, 1}, {11, 82}}</string>
+															<reference key="NSSuperview" ref="132824868"/>
+															<int key="NSsFlags">256</int>
+															<reference key="NSTarget" ref="132824868"/>
+															<string key="NSAction">_doScroller:</string>
+															<double key="NSCurValue">1</double>
+															<double key="NSPercent">0.85256409645080566</double>
+														</object>
+														<object class="NSScroller" id="591856633">
+															<reference key="NSNextResponder" ref="132824868"/>
+															<int key="NSvFlags">-2147483392</int>
+															<string key="NSFrame">{{-100, -100}, {87, 18}}</string>
+															<reference key="NSSuperview" ref="132824868"/>
+															<int key="NSsFlags">1</int>
+															<reference key="NSTarget" ref="132824868"/>
+															<string key="NSAction">_doScroller:</string>
+															<double key="NSCurValue">1</double>
+															<double key="NSPercent">0.94565218687057495</double>
+														</object>
+													</object>
+													<string key="NSFrame">{{122, 10}, {234, 84}}</string>
+													<reference key="NSSuperview" ref="742349994"/>
+													<reference key="NSNextKeyView" ref="380416964"/>
+													<int key="NSsFlags">18</int>
+													<reference key="NSVScroller" ref="591193087"/>
+													<reference key="NSHScroller" ref="591856633"/>
+													<reference key="NSContentView" ref="380416964"/>
+												</object>
+												<object class="NSTextField" id="859307186">
+													<reference key="NSNextResponder" ref="742349994"/>
+													<int key="NSvFlags">268</int>
+													<string key="NSFrame">{{8, 255}, {106, 19}}</string>
+													<reference key="NSSuperview" ref="742349994"/>
+													<int key="NSTag">1</int>
+													<bool key="NSEnabled">YES</bool>
+													<object class="NSTextFieldCell" key="NSCell" id="137476226">
+														<int key="NSCellFlags">-1800274367</int>
+														<int key="NSCellFlags2">4195328</int>
+														<string key="NSContents"/>
+														<reference key="NSSupport" ref="805179197"/>
+														<reference key="NSControlView" ref="859307186"/>
+														<bool key="NSDrawsBackground">YES</bool>
+														<reference key="NSBackgroundColor" ref="496634227"/>
+														<reference key="NSTextColor" ref="785139692"/>
+													</object>
+												</object>
+												<object class="NSScrollView" id="760437132">
+													<reference key="NSNextResponder" ref="742349994"/>
+													<int key="NSvFlags">264</int>
+													<object class="NSMutableArray" key="NSSubviews">
+														<bool key="EncodedWithXMLCoder">YES</bool>
+														<object class="NSClipView" id="670991011">
+															<reference key="NSNextResponder" ref="760437132"/>
+															<int key="NSvFlags">2304</int>
+															<object class="NSMutableArray" key="NSSubviews">
+																<bool key="EncodedWithXMLCoder">YES</bool>
+																<object class="NSTextView" id="594590807">
+																	<reference key="NSNextResponder" ref="670991011"/>
+																	<int key="NSvFlags">2322</int>
+																	<object class="NSMutableSet" key="NSDragTypes">
+																		<bool key="EncodedWithXMLCoder">YES</bool>
+																		<object class="NSArray" key="set.sortedObjects">
+																			<bool key="EncodedWithXMLCoder">YES</bool>
+																			<string>Apple HTML pasteboard type</string>
+																			<string>Apple PDF pasteboard type</string>
+																			<string>Apple PICT pasteboard type</string>
+																			<string>Apple PNG pasteboard type</string>
+																			<string>Apple URL pasteboard type</string>
+																			<string>CorePasteboardFlavorType 0x6D6F6F76</string>
+																			<string>NSColor pasteboard type</string>
+																			<string>NSFilenamesPboardType</string>
+																			<string>NSStringPboardType</string>
+																			<string>NeXT Encapsulated PostScript v1.2 pasteboard type</string>
+																			<string>NeXT RTFD pasteboard type</string>
+																			<string>NeXT Rich Text Format v1.0 pasteboard type</string>
+																			<string>NeXT TIFF v4.0 pasteboard type</string>
+																			<string>NeXT font pasteboard type</string>
+																			<string>NeXT ruler pasteboard type</string>
+																			<string>WebURLsWithTitlesPboardType</string>
+																			<string>public.url</string>
+																		</object>
+																	</object>
+																	<string key="NSFrameSize">{221, 14}</string>
+																	<reference key="NSSuperview" ref="670991011"/>
+																	<object class="NSTextContainer" key="NSTextContainer" id="3097573">
+																		<object class="NSLayoutManager" key="NSLayoutManager">
+																			<object class="NSTextStorage" key="NSTextStorage">
+																				<object class="NSMutableString" key="NSString">
+																					<characters key="NS.bytes"/>
+																				</object>
+																				<nil key="NSDelegate"/>
+																			</object>
+																			<object class="NSMutableArray" key="NSTextContainers">
+																				<bool key="EncodedWithXMLCoder">YES</bool>
+																				<reference ref="3097573"/>
+																			</object>
+																			<int key="NSLMFlags">134</int>
+																			<nil key="NSDelegate"/>
+																		</object>
+																		<reference key="NSTextView" ref="594590807"/>
+																		<double key="NSWidth">221</double>
+																		<int key="NSTCFlags">1</int>
+																	</object>
+																	<object class="NSTextViewSharedData" key="NSSharedData">
+																		<int key="NSFlags">12263</int>
+																		<int key="NSTextCheckingTypes">0</int>
+																		<nil key="NSMarkedAttributes"/>
+																		<reference key="NSBackgroundColor" ref="532031260"/>
+																		<object class="NSDictionary" key="NSSelectedAttributes">
+																			<bool key="EncodedWithXMLCoder">YES</bool>
+																			<object class="NSArray" key="dict.sortedKeys">
+																				<bool key="EncodedWithXMLCoder">YES</bool>
+																				<string>NSBackgroundColor</string>
+																				<string>NSColor</string>
+																			</object>
+																			<object class="NSMutableArray" key="dict.values">
+																				<bool key="EncodedWithXMLCoder">YES</bool>
+																				<reference ref="468151756"/>
+																				<reference ref="373847115"/>
+																			</object>
+																		</object>
+																		<reference key="NSInsertionColor" ref="244079666"/>
+																		<object class="NSDictionary" key="NSLinkAttributes">
+																			<bool key="EncodedWithXMLCoder">YES</bool>
+																			<object class="NSArray" key="dict.sortedKeys">
+																				<bool key="EncodedWithXMLCoder">YES</bool>
+																				<string>NSColor</string>
+																				<string>NSCursor</string>
+																				<string>NSUnderline</string>
+																			</object>
+																			<object class="NSMutableArray" key="dict.values">
+																				<bool key="EncodedWithXMLCoder">YES</bool>
+																				<reference ref="189651400"/>
+																				<reference ref="239271223"/>
+																				<integer value="1"/>
+																			</object>
+																		</object>
+																		<nil key="NSDefaultParagraphStyle"/>
+																	</object>
+																	<int key="NSTVFlags">6</int>
+																	<string key="NSMaxSize">{463, 1e+07}</string>
+																	<string key="NSMinize">{209, 0}</string>
+																	<nil key="NSDelegate"/>
+																</object>
+															</object>
+															<string key="NSFrame">{{1, 1}, {221, 82}}</string>
+															<reference key="NSSuperview" ref="760437132"/>
+															<reference key="NSNextKeyView" ref="594590807"/>
+															<reference key="NSDocView" ref="594590807"/>
+															<reference key="NSBGColor" ref="532031260"/>
+															<reference key="NSCursor" ref="774228618"/>
+															<int key="NScvFlags">4</int>
+														</object>
+														<object class="NSScroller" id="361114795">
+															<reference key="NSNextResponder" ref="760437132"/>
+															<int key="NSvFlags">256</int>
+															<string key="NSFrame">{{222, 1}, {11, 82}}</string>
+															<reference key="NSSuperview" ref="760437132"/>
+															<int key="NSsFlags">256</int>
+															<reference key="NSTarget" ref="760437132"/>
+															<string key="NSAction">_doScroller:</string>
+															<double key="NSCurValue">1</double>
+															<double key="NSPercent">0.85256409645080566</double>
+														</object>
+														<object class="NSScroller" id="404114693">
+															<reference key="NSNextResponder" ref="760437132"/>
+															<int key="NSvFlags">-2147483392</int>
+															<string key="NSFrame">{{-100, -100}, {87, 18}}</string>
+															<reference key="NSSuperview" ref="760437132"/>
+															<int key="NSsFlags">1</int>
+															<reference key="NSTarget" ref="760437132"/>
+															<string key="NSAction">_doScroller:</string>
+															<double key="NSCurValue">1</double>
+															<double key="NSPercent">0.94565218687057495</double>
+														</object>
+													</object>
+													<string key="NSFrame">{{122, 190}, {234, 84}}</string>
+													<reference key="NSSuperview" ref="742349994"/>
+													<reference key="NSNextKeyView" ref="670991011"/>
+													<int key="NSsFlags">18</int>
+													<reference key="NSVScroller" ref="361114795"/>
+													<reference key="NSHScroller" ref="404114693"/>
+													<reference key="NSContentView" ref="670991011"/>
+												</object>
+												<object class="NSTextField" id="866736403">
+													<reference key="NSNextResponder" ref="742349994"/>
+													<int key="NSvFlags">268</int>
+													<string key="NSFrame">{{8, 165}, {106, 19}}</string>
+													<reference key="NSSuperview" ref="742349994"/>
+													<int key="NSTag">1</int>
+													<bool key="NSEnabled">YES</bool>
+													<object class="NSTextFieldCell" key="NSCell" id="571702380">
+														<int key="NSCellFlags">-1800274367</int>
+														<int key="NSCellFlags2">4195328</int>
+														<string key="NSContents"/>
+														<reference key="NSSupport" ref="805179197"/>
+														<reference key="NSControlView" ref="866736403"/>
+														<bool key="NSDrawsBackground">YES</bool>
+														<reference key="NSBackgroundColor" ref="496634227"/>
+														<reference key="NSTextColor" ref="785139692"/>
+													</object>
+												</object>
+												<object class="NSScrollView" id="505734812">
+													<reference key="NSNextResponder" ref="742349994"/>
+													<int key="NSvFlags">264</int>
+													<object class="NSMutableArray" key="NSSubviews">
+														<bool key="EncodedWithXMLCoder">YES</bool>
+														<object class="NSClipView" id="861653916">
+															<reference key="NSNextResponder" ref="505734812"/>
+															<int key="NSvFlags">2304</int>
+															<object class="NSMutableArray" key="NSSubviews">
+																<bool key="EncodedWithXMLCoder">YES</bool>
+																<object class="NSTextView" id="494893614">
+																	<reference key="NSNextResponder" ref="861653916"/>
+																	<int key="NSvFlags">2322</int>
+																	<object class="NSMutableSet" key="NSDragTypes">
+																		<bool key="EncodedWithXMLCoder">YES</bool>
+																		<object class="NSArray" key="set.sortedObjects">
+																			<bool key="EncodedWithXMLCoder">YES</bool>
+																			<string>Apple HTML pasteboard type</string>
+																			<string>Apple PDF pasteboard type</string>
+																			<string>Apple PICT pasteboard type</string>
+																			<string>Apple PNG pasteboard type</string>
+																			<string>Apple URL pasteboard type</string>
+																			<string>CorePasteboardFlavorType 0x6D6F6F76</string>
+																			<string>NSColor pasteboard type</string>
+																			<string>NSFilenamesPboardType</string>
+																			<string>NSStringPboardType</string>
+																			<string>NeXT Encapsulated PostScript v1.2 pasteboard type</string>
+																			<string>NeXT RTFD pasteboard type</string>
+																			<string>NeXT Rich Text Format v1.0 pasteboard type</string>
+																			<string>NeXT TIFF v4.0 pasteboard type</string>
+																			<string>NeXT font pasteboard type</string>
+																			<string>NeXT ruler pasteboard type</string>
+																			<string>WebURLsWithTitlesPboardType</string>
+																			<string>public.url</string>
+																		</object>
+																	</object>
+																	<string key="NSFrameSize">{221, 14}</string>
+																	<reference key="NSSuperview" ref="861653916"/>
+																	<object class="NSTextContainer" key="NSTextContainer" id="807920920">
+																		<object class="NSLayoutManager" key="NSLayoutManager">
+																			<object class="NSTextStorage" key="NSTextStorage">
+																				<object class="NSMutableString" key="NSString">
+																					<characters key="NS.bytes"/>
+																				</object>
+																				<nil key="NSDelegate"/>
+																			</object>
+																			<object class="NSMutableArray" key="NSTextContainers">
+																				<bool key="EncodedWithXMLCoder">YES</bool>
+																				<reference ref="807920920"/>
+																			</object>
+																			<int key="NSLMFlags">134</int>
+																			<nil key="NSDelegate"/>
+																		</object>
+																		<reference key="NSTextView" ref="494893614"/>
+																		<double key="NSWidth">221</double>
+																		<int key="NSTCFlags">1</int>
+																	</object>
+																	<object class="NSTextViewSharedData" key="NSSharedData">
+																		<int key="NSFlags">12263</int>
+																		<int key="NSTextCheckingTypes">0</int>
+																		<nil key="NSMarkedAttributes"/>
+																		<reference key="NSBackgroundColor" ref="532031260"/>
+																		<object class="NSDictionary" key="NSSelectedAttributes">
+																			<bool key="EncodedWithXMLCoder">YES</bool>
+																			<object class="NSArray" key="dict.sortedKeys">
+																				<bool key="EncodedWithXMLCoder">YES</bool>
+																				<string>NSBackgroundColor</string>
+																				<string>NSColor</string>
+																			</object>
+																			<object class="NSMutableArray" key="dict.values">
+																				<bool key="EncodedWithXMLCoder">YES</bool>
+																				<reference ref="468151756"/>
+																				<reference ref="373847115"/>
+																			</object>
+																		</object>
+																		<reference key="NSInsertionColor" ref="244079666"/>
+																		<object class="NSDictionary" key="NSLinkAttributes">
+																			<bool key="EncodedWithXMLCoder">YES</bool>
+																			<object class="NSArray" key="dict.sortedKeys">
+																				<bool key="EncodedWithXMLCoder">YES</bool>
+																				<string>NSColor</string>
+																				<string>NSCursor</string>
+																				<string>NSUnderline</string>
+																			</object>
+																			<object class="NSMutableArray" key="dict.values">
+																				<bool key="EncodedWithXMLCoder">YES</bool>
+																				<reference ref="189651400"/>
+																				<reference ref="239271223"/>
+																				<integer value="1"/>
+																			</object>
+																		</object>
+																		<nil key="NSDefaultParagraphStyle"/>
+																	</object>
+																	<int key="NSTVFlags">6</int>
+																	<string key="NSMaxSize">{463, 1e+07}</string>
+																	<string key="NSMinize">{209, 0}</string>
+																	<nil key="NSDelegate"/>
+																</object>
+															</object>
+															<string key="NSFrame">{{1, 1}, {221, 82}}</string>
+															<reference key="NSSuperview" ref="505734812"/>
+															<reference key="NSNextKeyView" ref="494893614"/>
+															<reference key="NSDocView" ref="494893614"/>
+															<reference key="NSBGColor" ref="532031260"/>
+															<reference key="NSCursor" ref="774228618"/>
+															<int key="NScvFlags">4</int>
+														</object>
+														<object class="NSScroller" id="872396394">
+															<reference key="NSNextResponder" ref="505734812"/>
+															<int key="NSvFlags">256</int>
+															<string key="NSFrame">{{222, 1}, {11, 82}}</string>
+															<reference key="NSSuperview" ref="505734812"/>
+															<int key="NSsFlags">256</int>
+															<reference key="NSTarget" ref="505734812"/>
+															<string key="NSAction">_doScroller:</string>
+															<double key="NSCurValue">1</double>
+															<double key="NSPercent">0.85256409645080566</double>
+														</object>
+														<object class="NSScroller" id="319869594">
+															<reference key="NSNextResponder" ref="505734812"/>
+															<int key="NSvFlags">-2147483392</int>
+															<string key="NSFrame">{{-100, -100}, {87, 18}}</string>
+															<reference key="NSSuperview" ref="505734812"/>
+															<int key="NSsFlags">1</int>
+															<reference key="NSTarget" ref="505734812"/>
+															<string key="NSAction">_doScroller:</string>
+															<double key="NSCurValue">1</double>
+															<double key="NSPercent">0.94565218687057495</double>
+														</object>
+													</object>
+													<string key="NSFrame">{{122, 100}, {234, 84}}</string>
+													<reference key="NSSuperview" ref="742349994"/>
+													<reference key="NSNextKeyView" ref="861653916"/>
+													<int key="NSsFlags">18</int>
+													<reference key="NSVScroller" ref="872396394"/>
+													<reference key="NSHScroller" ref="319869594"/>
+													<reference key="NSContentView" ref="861653916"/>
+												</object>
+											</object>
+											<string key="NSFrame">{{-25, 0}, {364, 278}}</string>
+											<reference key="NSSuperview" ref="585692497"/>
+											<string key="NSClassName">NSView</string>
+										</object>
+									</object>
+									<string key="NSFrame">{{1, 1}, {363, 278}}</string>
+									<string key="NSBounds">{{-24, 0}, {363, 278}}</string>
+									<reference key="NSSuperview" ref="10745476"/>
+									<reference key="NSNextKeyView" ref="742349994"/>
+									<reference key="NSDocView" ref="742349994"/>
+									<reference key="NSBGColor" ref="732614369"/>
+									<int key="NScvFlags">4</int>
+								</object>
+								<object class="NSScroller" id="163499785">
+									<reference key="NSNextResponder" ref="10745476"/>
+									<int key="NSvFlags">256</int>
+									<string key="NSFrame">{{364, 1}, {15, 278}}</string>
+									<reference key="NSSuperview" ref="10745476"/>
+									<reference key="NSTarget" ref="10745476"/>
+									<string key="NSAction">_doScroller:</string>
+									<double key="NSCurValue">1</double>
+									<double key="NSPercent">0.99285715818405151</double>
+								</object>
+								<object class="NSScroller" id="945686027">
+									<reference key="NSNextResponder" ref="10745476"/>
+									<int key="NSvFlags">-2147483392</int>
+									<string key="NSFrame">{{-100, -100}, {388, 15}}</string>
+									<reference key="NSSuperview" ref="10745476"/>
+									<bool key="NSEnabled">YES</bool>
+									<int key="NSsFlags">1</int>
+									<reference key="NSTarget" ref="10745476"/>
+									<string key="NSAction">_doScroller:</string>
+									<double key="NSPercent">0.50602412223815918</double>
+								</object>
+							</object>
+							<string key="NSFrame">{{6, 69}, {380, 280}}</string>
+							<reference key="NSSuperview" ref="116036800"/>
+							<reference key="NSNextKeyView" ref="585692497"/>
+							<int key="NSsFlags">146</int>
+							<reference key="NSVScroller" ref="163499785"/>
+							<reference key="NSHScroller" ref="945686027"/>
+							<reference key="NSContentView" ref="585692497"/>
+						</object>
+					</object>
+					<string key="NSFrameSize">{392, 355}</string>
+					<reference key="NSSuperview"/>
+				</object>
+				<string key="NSScreenRect">{{0, 0}, {1920, 1178}}</string>
+				<string key="NSMinSize">{392, 348}</string>
+				<string key="NSMaxSize">{392, 916}</string>
+			</object>
+			<object class="NSCustomObject" id="19768577">
+				<string key="NSClassName">GFWDController</string>
+			</object>
+		</object>
+		<object class="IBObjectContainer" key="IBDocument.Objects">
+			<object class="NSMutableArray" key="connectionRecords">
+				<bool key="EncodedWithXMLCoder">YES</bool>
+				<object class="IBConnectionRecord">
+					<object class="IBOutletConnection" key="connection">
+						<string key="label">gfwdEditorPanel</string>
+						<reference key="source" ref="19768577"/>
+						<reference key="destination" ref="422893191"/>
+					</object>
+					<int key="connectionID">36</int>
+				</object>
+				<object class="IBConnectionRecord">
+					<object class="IBOutletConnection" key="connection">
+						<string key="label">gfwdController</string>
+						<reference key="source" ref="1001"/>
+						<reference key="destination" ref="19768577"/>
+					</object>
+					<int key="connectionID">51</int>
+				</object>
+				<object class="IBConnectionRecord">
+					<object class="IBActionConnection" key="connection">
+						<string key="label">addGFWD:</string>
+						<reference key="source" ref="19768577"/>
+						<reference key="destination" ref="453156101"/>
+					</object>
+					<int key="connectionID">57</int>
+				</object>
+				<object class="IBConnectionRecord">
+					<object class="IBActionConnection" key="connection">
+						<string key="label">close:</string>
+						<reference key="source" ref="19768577"/>
+						<reference key="destination" ref="982635966"/>
+					</object>
+					<int key="connectionID">61</int>
+				</object>
+				<object class="IBConnectionRecord">
+					<object class="IBOutletConnection" key="connection">
+						<string key="label">delegate</string>
+						<reference key="source" ref="422893191"/>
+						<reference key="destination" ref="19768577"/>
+					</object>
+					<int key="connectionID">63</int>
+				</object>
+				<object class="IBConnectionRecord">
+					<object class="IBOutletConnection" key="connection">
+						<string key="label">nextKeyView</string>
+						<reference key="source" ref="866736403"/>
+						<reference key="destination" ref="505734812"/>
+					</object>
+					<int key="connectionID">99</int>
+				</object>
+				<object class="IBConnectionRecord">
+					<object class="IBOutletConnection" key="connection">
+						<string key="label">nextKeyView</string>
+						<reference key="source" ref="779307242"/>
+						<reference key="destination" ref="505734812"/>
+					</object>
+					<int key="connectionID">109</int>
+				</object>
+				<object class="IBConnectionRecord">
+					<object class="IBOutletConnection" key="connection">
+						<string key="label">gfwdScrollView</string>
+						<reference key="source" ref="19768577"/>
+						<reference key="destination" ref="10745476"/>
+					</object>
+					<int key="connectionID">110</int>
+				</object>
+				<object class="IBConnectionRecord">
+					<object class="IBOutletConnection" key="connection">
+						<string key="label">gf1</string>
+						<reference key="source" ref="19768577"/>
+						<reference key="destination" ref="866736403"/>
+					</object>
+					<int key="connectionID">112</int>
+				</object>
+				<object class="IBConnectionRecord">
+					<object class="IBOutletConnection" key="connection">
+						<string key="label">gf2</string>
+						<reference key="source" ref="19768577"/>
+						<reference key="destination" ref="779307242"/>
+					</object>
+					<int key="connectionID">113</int>
+				</object>
+				<object class="IBConnectionRecord">
+					<object class="IBOutletConnection" key="connection">
+						<string key="label">gs1</string>
+						<reference key="source" ref="19768577"/>
+						<reference key="destination" ref="505734812"/>
+					</object>
+					<int key="connectionID">115</int>
+				</object>
+				<object class="IBConnectionRecord">
+					<object class="IBOutletConnection" key="connection">
+						<string key="label">gs2</string>
+						<reference key="source" ref="19768577"/>
+						<reference key="destination" ref="132824868"/>
+					</object>
+					<int key="connectionID">116</int>
+				</object>
+				<object class="IBConnectionRecord">
+					<object class="IBOutletConnection" key="connection">
+						<string key="label">nextKeyView</string>
+						<reference key="source" ref="859307186"/>
+						<reference key="destination" ref="505734812"/>
+					</object>
+					<int key="connectionID">134</int>
+				</object>
+				<object class="IBConnectionRecord">
+					<object class="IBOutletConnection" key="connection">
+						<string key="label">gf0</string>
+						<reference key="source" ref="19768577"/>
+						<reference key="destination" ref="859307186"/>
+					</object>
+					<int key="connectionID">135</int>
+				</object>
+				<object class="IBConnectionRecord">
+					<object class="IBOutletConnection" key="connection">
+						<string key="label">gs0</string>
+						<reference key="source" ref="19768577"/>
+						<reference key="destination" ref="760437132"/>
+					</object>
+					<int key="connectionID">136</int>
+				</object>
+				<object class="IBConnectionRecord">
+					<object class="IBActionConnection" key="connection">
+						<string key="label">load:</string>
+						<reference key="source" ref="19768577"/>
+						<reference key="destination" ref="146817690"/>
+					</object>
+					<int key="connectionID">143</int>
+				</object>
+				<object class="IBConnectionRecord">
+					<object class="IBActionConnection" key="connection">
+						<string key="label">save:</string>
+						<reference key="source" ref="19768577"/>
+						<reference key="destination" ref="80035012"/>
+					</object>
+					<int key="connectionID">144</int>
+				</object>
+				<object class="IBConnectionRecord">
+					<object class="IBActionConnection" key="connection">
+						<string key="label">clear:</string>
+						<reference key="source" ref="19768577"/>
+						<reference key="destination" ref="217686195"/>
+					</object>
+					<int key="connectionID">148</int>
+				</object>
+				<object class="IBConnectionRecord">
+					<object class="IBActionConnection" key="connection">
+						<string key="label">addMacro:</string>
+						<reference key="source" ref="19768577"/>
+						<reference key="destination" ref="532264819"/>
+					</object>
+					<int key="connectionID">155</int>
+				</object>
+				<object class="IBConnectionRecord">
+					<object class="IBActionConnection" key="connection">
+						<string key="label">deleteOne:</string>
+						<reference key="source" ref="19768577"/>
+						<reference key="destination" ref="600892594"/>
+					</object>
+					<int key="connectionID">159</int>
+				</object>
+			</object>
+			<object class="IBMutableOrderedSet" key="objectRecords">
+				<object class="NSArray" key="orderedObjects">
+					<bool key="EncodedWithXMLCoder">YES</bool>
+					<object class="IBObjectRecord">
+						<int key="objectID">0</int>
+						<reference key="object" ref="0"/>
+						<reference key="children" ref="1000"/>
+						<nil key="parent"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">-2</int>
+						<reference key="object" ref="1001"/>
+						<reference key="parent" ref="0"/>
+						<string key="objectName">File's Owner</string>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">-1</int>
+						<reference key="object" ref="1003"/>
+						<reference key="parent" ref="0"/>
+						<string key="objectName">First Responder</string>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">-3</int>
+						<reference key="object" ref="1004"/>
+						<reference key="parent" ref="0"/>
+						<string key="objectName">Application</string>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">3</int>
+						<reference key="object" ref="422893191"/>
+						<object class="NSMutableArray" key="children">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<reference ref="116036800"/>
+						</object>
+						<reference key="parent" ref="0"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">4</int>
+						<reference key="object" ref="116036800"/>
+						<object class="NSMutableArray" key="children">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<reference ref="10745476"/>
+							<reference ref="453156101"/>
+							<reference ref="600892594"/>
+							<reference ref="217686195"/>
+							<reference ref="532264819"/>
+							<reference ref="80035012"/>
+							<reference ref="146817690"/>
+							<reference ref="982635966"/>
+						</object>
+						<reference key="parent" ref="422893191"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">24</int>
+						<reference key="object" ref="19768577"/>
+						<reference key="parent" ref="0"/>
+						<string key="objectName">GWDController</string>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">52</int>
+						<reference key="object" ref="982635966"/>
+						<object class="NSMutableArray" key="children">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<reference ref="796204783"/>
+						</object>
+						<reference key="parent" ref="116036800"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">53</int>
+						<reference key="object" ref="796204783"/>
+						<reference key="parent" ref="982635966"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">93</int>
+						<reference key="object" ref="10745476"/>
+						<object class="NSMutableArray" key="children">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<reference ref="163499785"/>
+							<reference ref="945686027"/>
+							<reference ref="742349994"/>
+						</object>
+						<reference key="parent" ref="116036800"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">94</int>
+						<reference key="object" ref="163499785"/>
+						<reference key="parent" ref="10745476"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">95</int>
+						<reference key="object" ref="945686027"/>
+						<reference key="parent" ref="10745476"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">92</int>
+						<reference key="object" ref="742349994"/>
+						<object class="NSMutableArray" key="children">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<reference ref="760437132"/>
+							<reference ref="505734812"/>
+							<reference ref="866736403"/>
+							<reference ref="859307186"/>
+							<reference ref="779307242"/>
+							<reference ref="720096794"/>
+							<reference ref="309420534"/>
+							<reference ref="262929481"/>
+							<reference ref="132824868"/>
+						</object>
+						<reference key="parent" ref="10745476"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">81</int>
+						<reference key="object" ref="866736403"/>
+						<object class="NSMutableArray" key="children">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<reference ref="571702380"/>
+						</object>
+						<reference key="parent" ref="742349994"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">80</int>
+						<reference key="object" ref="505734812"/>
+						<object class="NSMutableArray" key="children">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<reference ref="494893614"/>
+							<reference ref="319869594"/>
+							<reference ref="872396394"/>
+						</object>
+						<reference key="parent" ref="742349994"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">83</int>
+						<reference key="object" ref="494893614"/>
+						<reference key="parent" ref="505734812"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">84</int>
+						<reference key="object" ref="319869594"/>
+						<reference key="parent" ref="505734812"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">85</int>
+						<reference key="object" ref="872396394"/>
+						<reference key="parent" ref="505734812"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">82</int>
+						<reference key="object" ref="571702380"/>
+						<reference key="parent" ref="866736403"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">102</int>
+						<reference key="object" ref="132824868"/>
+						<object class="NSMutableArray" key="children">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<reference ref="591193087"/>
+							<reference ref="591856633"/>
+							<reference ref="927784634"/>
+						</object>
+						<reference key="parent" ref="742349994"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">103</int>
+						<reference key="object" ref="779307242"/>
+						<object class="NSMutableArray" key="children">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<reference ref="261840922"/>
+						</object>
+						<reference key="parent" ref="742349994"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">104</int>
+						<reference key="object" ref="261840922"/>
+						<reference key="parent" ref="779307242"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">105</int>
+						<reference key="object" ref="591193087"/>
+						<reference key="parent" ref="132824868"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">106</int>
+						<reference key="object" ref="591856633"/>
+						<reference key="parent" ref="132824868"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">107</int>
+						<reference key="object" ref="927784634"/>
+						<reference key="parent" ref="132824868"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">117</int>
+						<reference key="object" ref="720096794"/>
+						<object class="NSMutableArray" key="children">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<reference ref="238731696"/>
+						</object>
+						<reference key="parent" ref="742349994"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">118</int>
+						<reference key="object" ref="238731696"/>
+						<reference key="parent" ref="720096794"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">119</int>
+						<reference key="object" ref="309420534"/>
+						<object class="NSMutableArray" key="children">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<reference ref="550407880"/>
+						</object>
+						<reference key="parent" ref="742349994"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">120</int>
+						<reference key="object" ref="550407880"/>
+						<reference key="parent" ref="309420534"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">121</int>
+						<reference key="object" ref="262929481"/>
+						<object class="NSMutableArray" key="children">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<reference ref="579608342"/>
+						</object>
+						<reference key="parent" ref="742349994"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">122</int>
+						<reference key="object" ref="579608342"/>
+						<reference key="parent" ref="262929481"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">127</int>
+						<reference key="object" ref="760437132"/>
+						<object class="NSMutableArray" key="children">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<reference ref="361114795"/>
+							<reference ref="404114693"/>
+							<reference ref="594590807"/>
+						</object>
+						<reference key="parent" ref="742349994"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">128</int>
+						<reference key="object" ref="859307186"/>
+						<object class="NSMutableArray" key="children">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<reference ref="137476226"/>
+						</object>
+						<reference key="parent" ref="742349994"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">129</int>
+						<reference key="object" ref="137476226"/>
+						<reference key="parent" ref="859307186"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">130</int>
+						<reference key="object" ref="361114795"/>
+						<reference key="parent" ref="760437132"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">131</int>
+						<reference key="object" ref="404114693"/>
+						<reference key="parent" ref="760437132"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">132</int>
+						<reference key="object" ref="594590807"/>
+						<reference key="parent" ref="760437132"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">137</int>
+						<reference key="object" ref="146817690"/>
+						<object class="NSMutableArray" key="children">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<reference ref="500112161"/>
+						</object>
+						<reference key="parent" ref="116036800"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">138</int>
+						<reference key="object" ref="500112161"/>
+						<reference key="parent" ref="146817690"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">140</int>
+						<reference key="object" ref="80035012"/>
+						<object class="NSMutableArray" key="children">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<reference ref="699665578"/>
+						</object>
+						<reference key="parent" ref="116036800"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">141</int>
+						<reference key="object" ref="699665578"/>
+						<reference key="parent" ref="80035012"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">145</int>
+						<reference key="object" ref="217686195"/>
+						<object class="NSMutableArray" key="children">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<reference ref="1017419528"/>
+						</object>
+						<reference key="parent" ref="116036800"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">146</int>
+						<reference key="object" ref="1017419528"/>
+						<reference key="parent" ref="217686195"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">55</int>
+						<reference key="object" ref="453156101"/>
+						<object class="NSMutableArray" key="children">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<reference ref="268594594"/>
+						</object>
+						<reference key="parent" ref="116036800"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">56</int>
+						<reference key="object" ref="268594594"/>
+						<reference key="parent" ref="453156101"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">152</int>
+						<reference key="object" ref="532264819"/>
+						<object class="NSMutableArray" key="children">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<reference ref="169794573"/>
+						</object>
+						<reference key="parent" ref="116036800"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">153</int>
+						<reference key="object" ref="169794573"/>
+						<reference key="parent" ref="532264819"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">156</int>
+						<reference key="object" ref="600892594"/>
+						<object class="NSMutableArray" key="children">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<reference ref="164822873"/>
+						</object>
+						<reference key="parent" ref="116036800"/>
+					</object>
+					<object class="IBObjectRecord">
+						<int key="objectID">157</int>
+						<reference key="object" ref="164822873"/>
+						<reference key="parent" ref="600892594"/>
+					</object>
+				</object>
+			</object>
+			<object class="NSMutableDictionary" key="flattenedProperties">
+				<bool key="EncodedWithXMLCoder">YES</bool>
+				<object class="NSArray" key="dict.sortedKeys">
+					<bool key="EncodedWithXMLCoder">YES</bool>
+					<string>-1.IBPluginDependency</string>
+					<string>-2.IBPluginDependency</string>
+					<string>-3.IBPluginDependency</string>
+					<string>102.IBPluginDependency</string>
+					<string>103.IBPluginDependency</string>
+					<string>104.IBPluginDependency</string>
+					<string>105.IBPluginDependency</string>
+					<string>106.IBPluginDependency</string>
+					<string>107.IBPluginDependency</string>
+					<string>117.IBPluginDependency</string>
+					<string>118.IBPluginDependency</string>
+					<string>119.IBPluginDependency</string>
+					<string>120.IBPluginDependency</string>
+					<string>121.IBPluginDependency</string>
+					<string>122.IBPluginDependency</string>
+					<string>127.IBPluginDependency</string>
+					<string>128.IBPluginDependency</string>
+					<string>129.IBPluginDependency</string>
+					<string>130.IBPluginDependency</string>
+					<string>131.IBPluginDependency</string>
+					<string>132.IBPluginDependency</string>
+					<string>137.IBAttributePlaceholdersKey</string>
+					<string>137.IBPluginDependency</string>
+					<string>138.IBPluginDependency</string>
+					<string>140.IBAttributePlaceholdersKey</string>
+					<string>140.IBPluginDependency</string>
+					<string>141.IBPluginDependency</string>
+					<string>145.IBAttributePlaceholdersKey</string>
+					<string>145.IBPluginDependency</string>
+					<string>146.IBPluginDependency</string>
+					<string>152.IBAttributePlaceholdersKey</string>
+					<string>152.IBPluginDependency</string>
+					<string>153.IBPluginDependency</string>
+					<string>156.IBAttributePlaceholdersKey</string>
+					<string>156.IBPluginDependency</string>
+					<string>157.IBPluginDependency</string>
+					<string>24.IBPluginDependency</string>
+					<string>3.IBEditorWindowLastContentRect</string>
+					<string>3.IBPluginDependency</string>
+					<string>3.IBWindowTemplateEditedContentRect</string>
+					<string>3.NSWindowTemplate.visibleAtLaunch</string>
+					<string>3.windowTemplate.hasMaxSize</string>
+					<string>3.windowTemplate.hasMinSize</string>
+					<string>3.windowTemplate.maxSize</string>
+					<string>3.windowTemplate.minSize</string>
+					<string>4.IBPluginDependency</string>
+					<string>52.IBAttributePlaceholdersKey</string>
+					<string>52.IBPluginDependency</string>
+					<string>53.IBPluginDependency</string>
+					<string>55.IBAttributePlaceholdersKey</string>
+					<string>55.IBPluginDependency</string>
+					<string>56.IBPluginDependency</string>
+					<string>80.IBPluginDependency</string>
+					<string>81.IBPluginDependency</string>
+					<string>82.IBPluginDependency</string>
+					<string>83.IBPluginDependency</string>
+					<string>84.IBPluginDependency</string>
+					<string>85.IBPluginDependency</string>
+				</object>
+				<object class="NSMutableArray" key="dict.values">
+					<bool key="EncodedWithXMLCoder">YES</bool>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<object class="NSMutableDictionary">
+						<string key="NS.key.0">ToolTip</string>
+						<object class="IBToolTipAttribute" key="NS.object.0">
+							<string key="name">ToolTip</string>
+							<reference key="object" ref="146817690"/>
+							<string key="toolTip">Load GFWD data from file</string>
+						</object>
+					</object>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<object class="NSMutableDictionary">
+						<string key="NS.key.0">ToolTip</string>
+						<object class="IBToolTipAttribute" key="NS.object.0">
+							<string key="name">ToolTip</string>
+							<reference key="object" ref="80035012"/>
+							<string key="toolTip">Save GFWD data to file</string>
+						</object>
+					</object>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<object class="NSMutableDictionary">
+						<string key="NS.key.0">ToolTip</string>
+						<object class="IBToolTipAttribute" key="NS.object.0">
+							<string key="name">ToolTip</string>
+							<reference key="object" ref="217686195"/>
+							<string key="toolTip">Load GFWD data from file</string>
+						</object>
+					</object>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<object class="NSMutableDictionary">
+						<string key="NS.key.0">ToolTip</string>
+						<object class="IBToolTipAttribute" key="NS.object.0">
+							<string key="name">ToolTip</string>
+							<reference key="object" ref="532264819"/>
+							<string key="toolTip">Add a blank GFWD row</string>
+						</object>
+					</object>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<object class="NSMutableDictionary">
+						<string key="NS.key.0">ToolTip</string>
+						<object class="IBToolTipAttribute" key="NS.object.0">
+							<string key="name">ToolTip</string>
+							<reference key="object" ref="600892594"/>
+							<string key="toolTip">Load GFWD data from file</string>
+						</object>
+					</object>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>{{116, 388}, {392, 355}}</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>{{116, 388}, {392, 355}}</string>
+					<boolean value="NO"/>
+					<boolean value="YES"/>
+					<boolean value="YES"/>
+					<string>{392, 900}</string>
+					<string>{392, 332}</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<object class="NSMutableDictionary">
+						<string key="NS.key.0">ToolTip</string>
+						<object class="IBToolTipAttribute" key="NS.object.0">
+							<string key="name">ToolTip</string>
+							<reference key="object" ref="982635966"/>
+							<string key="toolTip">Close window</string>
+						</object>
+					</object>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<object class="NSMutableDictionary">
+						<string key="NS.key.0">ToolTip</string>
+						<object class="IBToolTipAttribute" key="NS.object.0">
+							<string key="name">ToolTip</string>
+							<reference key="object" ref="453156101"/>
+							<string key="toolTip">Add a blank GFWD row</string>
+						</object>
+					</object>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+					<string>com.apple.InterfaceBuilder.CocoaPlugin</string>
+				</object>
+			</object>
+			<object class="NSMutableDictionary" key="unlocalizedProperties">
+				<bool key="EncodedWithXMLCoder">YES</bool>
+				<reference key="dict.sortedKeys" ref="0"/>
+				<object class="NSMutableArray" key="dict.values">
+					<bool key="EncodedWithXMLCoder">YES</bool>
+				</object>
+			</object>
+			<nil key="activeLocalization"/>
+			<object class="NSMutableDictionary" key="localizations">
+				<bool key="EncodedWithXMLCoder">YES</bool>
+				<reference key="dict.sortedKeys" ref="0"/>
+				<object class="NSMutableArray" key="dict.values">
+					<bool key="EncodedWithXMLCoder">YES</bool>
+				</object>
+			</object>
+			<nil key="sourceID"/>
+			<int key="maxID">159</int>
+		</object>
+		<object class="IBClassDescriber" key="IBDocument.Classes">
+			<object class="NSMutableArray" key="referencedPartialClassDescriptions">
+				<bool key="EncodedWithXMLCoder">YES</bool>
+				<object class="IBPartialClassDescription">
+					<string key="className">Controller</string>
+					<string key="superclassName">NSObject</string>
+					<object class="NSMutableDictionary" key="actions">
+						<bool key="EncodedWithXMLCoder">YES</bool>
+						<object class="NSArray" key="dict.sortedKeys">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<string>addAccidental:</string>
+							<string>addArticulation:</string>
+							<string>addBrace:</string>
+							<string>addCautionaryTS:</string>
+							<string>addCautionaryTSDoc:</string>
+							<string>addCurrentArticulation:</string>
+							<string>addDots:</string>
+							<string>addGraceSlash:</string>
+							<string>addNatDots:</string>
+							<string>addRemoveBeginRepeat:</string>
+							<string>addStaff:</string>
+							<string>addTextFrame:</string>
+							<string>addThisAccidental:</string>
+							<string>addTremolo:</string>
+							<string>adjustStems:</string>
+							<string>adjustTremolo:</string>
+							<string>alignHorizontal:</string>
+							<string>alignVertical:</string>
+							<string>allNotesOff:</string>
+							<string>alterImageSize:</string>
+							<string>alterNoteDuration:</string>
+							<string>alterSubviews:</string>
+							<string>applyPatches:</string>
+							<string>beamGroups:</string>
+							<string>beamNotes:</string>
+							<string>beamOnBeat:</string>
+							<string>blBreakAbove:</string>
+							<string>blJoinAbove:</string>
+							<string>blankUpdateMeasures:</string>
+							<string>blankUpdateSystems:</string>
+							<string>bringToFront:</string>
+							<string>buildChord:</string>
+							<string>buildCresc:</string>
+							<string>buildDecresc:</string>
+							<string>buildGraceChord:</string>
+							<string>cReturn:</string>
+							<string>calcIntervalString:</string>
+							<string>calcTransDirection:</string>
+							<string>cancelBlankPage:</string>
+							<string>cancelMidiMap:</string>
+							<string>cancelQTInstrument:</string>
+							<string>cancelRegister:</string>
+							<string>cancelTranspose:</string>
+							<string>centreTextOnPage:</string>
+							<string>changeArtPosition:</string>
+							<string>changeArticHeight:</string>
+							<string>changeAudioFileType:</string>
+							<string>changeBrace:</string>
+							<string>changeClef:</string>
+							<string>changeDocSize:</string>
+							<string>changeDot:</string>
+							<string>changeFileType:</string>
+							<string>changeGlissLineType:</string>
+							<string>changeGlissType:</string>
+							<string>changeKeySig:</string>
+							<string>changeLabels:</string>
+							<string>changeLineType:</string>
+							<string>changeLineWidth:</string>
+							<string>changeMNumFont:</string>
+							<string>changeNotehead:</string>
+							<string>changePNumFont:</string>
+							<string>changeRelDur:</string>
+							<string>changeRhythm:</string>
+							<string>changeSpacing:</string>
+							<string>changeStaffAssociation:</string>
+							<string>changeStaffSize:</string>
+							<string>changeStaffType:</string>
+							<string>changeTextFont:</string>
+							<string>changeTheLyric:</string>
+							<string>changeTheLyricFont:</string>
+							<string>changeTheStaffFont:</string>
+							<string>changeVoice:</string>
+							<string>chooseDLSPatch:</string>
+							<string>chooseMidiMap:</string>
+							<string>chooseQTPatch:</string>
+							<string>clearAllFeatheredBeams:</string>
+							<string>clearAllStaffLabels:</string>
+							<string>clearAntescofo:</string>
+							<string>clearArticulation:</string>
+							<string>clearMeterForm:</string>
+							<string>clearPercussionMap:</string>
+							<string>clearPlaybackOptions:</string>
+							<string>clearSmartSlurs:</string>
+							<string>clearSoundMessage:</string>
+							<string>clearStaffTypes:</string>
+							<string>clearTheStaffLabels:</string>
+							<string>clearTuplets:</string>
+							<string>close:</string>
+							<string>closeDLSDrawer:</string>
+							<string>closeMidiSetup:</string>
+							<string>closeNetDrawer:</string>
+							<string>closePatch:</string>
+							<string>closePercussion:</string>
+							<string>convertFromGraphicNote:</string>
+							<string>convertFromNathan:</string>
+							<string>convertNotesToRests:</string>
+							<string>convertRestsToNotes:</string>
+							<string>convertToGraphicNote:</string>
+							<string>convertToNathan:</string>
+							<string>convertToTablature:</string>
+							<string>copy:</string>
+							<string>copyAll:</string>
+							<string>createCresc:</string>
+							<string>createDocument:</string>
+							<string>createFeatheredBeams:</string>
+							<string>createMeters:</string>
+							<string>createNWDocument:</string>
+							<string>createPartialMeasure:</string>
+							<string>customizeScore:</string>
+							<string>cut:</string>
+							<string>delete:</string>
+							<string>deleteLastPage:</string>
+							<string>deleteThisMeasure:</string>
+							<string>deleteThisPage:</string>
+							<string>deleteTimeSigs:</string>
+							<string>displayPreview:</string>
+							<string>doBarline:</string>
+							<string>doBlankPage:</string>
+							<string>doClose:</string>
+							<string>doExtract:</string>
+							<string>doGliss:</string>
+							<string>doGraphics:</string>
+							<string>doHotButton:</string>
+							<string>doLineWidth:</string>
+							<string>doMTimeSignature:</string>
+							<string>doMeasureNumbers:</string>
+							<string>doMeasuresInSystem:</string>
+							<string>doNWAccPos:</string>
+							<string>doNWAccidental:</string>
+							<string>doNWMenu:</string>
+							<string>doPageLayout:</string>
+							<string>doPageNumbers:</string>
+							<string>doSoundMessage:</string>
+							<string>doSystemsOnPage:</string>
+							<string>doTimeSignature:</string>
+							<string>doTranspose:</string>
+							<string>doubleAllTimeSigs:</string>
+							<string>doubleRhythm:</string>
+							<string>dulcimerEvent:</string>
+							<string>enharmonic:</string>
+							<string>enterText:</string>
+							<string>exCalcDistance:</string>
+							<string>exImageSize:</string>
+							<string>exSetOrientation:</string>
+							<string>exSetPaperSize:</string>
+							<string>exSetPrintReduction:</string>
+							<string>exStavesPer:</string>
+							<string>excludeMeasure:</string>
+							<string>extractPanel:</string>
+							<string>fermAddImage:</string>
+							<string>fermChangePos:</string>
+							<string>fermRemoveImage:</string>
+							<string>fillAcross:</string>
+							<string>fillDown:</string>
+							<string>filterClearChecks:</string>
+							<string>filterImages:</string>
+							<string>filterSetP1:</string>
+							<string>filterSetP2:</string>
+							<string>filterSetPC1:</string>
+							<string>filterSetPC2:</string>
+							<string>filterSetType:</string>
+							<string>finalizeMidiMap:</string>
+							<string>findNextImage:</string>
+							<string>flipSlurDirection:</string>
+							<string>flipStem:</string>
+							<string>flipTie:</string>
+							<string>flipTuplet:</string>
+							<string>forceAccidental:</string>
+							<string>forceSharpsFlats:</string>
+							<string>forceTremolo:</string>
+							<string>formTuplet:</string>
+							<string>formatMeasures:</string>
+							<string>formatPage:</string>
+							<string>formatSystem:</string>
+							<string>guitarEvent:</string>
+							<string>guitarFormSlur:</string>
+							<string>guitarFormTie:</string>
+							<string>halveAllTimeSigs:</string>
+							<string>halveRhythm:</string>
+							<string>hideAccidental:</string>
+							<string>hideBracket:</string>
+							<string>hideKeySig:</string>
+							<string>hideKeySigOneStaff:</string>
+							<string>hidePNumber:</string>
+							<string>hidePageNumber:</string>
+							<string>hideShowBarline:</string>
+							<string>hideShowLedgers:</string>
+							<string>hideShowRests:</string>
+							<string>hideShowStems:</string>
+							<string>hideSystemDividers:</string>
+							<string>hideThisStaffOnly:</string>
+							<string>hideThisTimeSig:</string>
+							<string>hideTuplets:</string>
+							<string>hitPause:</string>
+							<string>hitPlay:</string>
+							<string>hitStop:</string>
+							<string>hotAction:</string>
+							<string>importGuido:</string>
+							<string>importNoteWriter:</string>
+							<string>includeMeasure:</string>
+							<string>infoPanel:</string>
+							<string>insert:</string>
+							<string>insertBlankMeasure:</string>
+							<string>insertBlankPage:</string>
+							<string>insertBlankSystemAfter:</string>
+							<string>insertBlankSystemBefore:</string>
+							<string>insertClef:</string>
+							<string>insertRest:</string>
+							<string>insertRests:</string>
+							<string>insertStaff:</string>
+							<string>intervalFromKey:</string>
+							<string>linkLyrics:</string>
+							<string>loadAllRemotePatches:</string>
+							<string>loadLibrary:</string>
+							<string>loadPercussion:</string>
+							<string>loadRemotePatch:</string>
+							<string>loadSpacing:</string>
+							<string>loadSpeechSettings:</string>
+							<string>luteEvent:</string>
+							<string>luteInsertFlag:</string>
+							<string>luteShiftLeft:</string>
+							<string>luteShiftRight:</string>
+							<string>lyricPanel:</string>
+							<string>makeHeader:</string>
+							<string>makeTextGlobal:</string>
+							<string>makeTextLarger:</string>
+							<string>makeTextSmaller:</string>
+							<string>makeTiesDashed:</string>
+							<string>makeTiesSolid:</string>
+							<string>mapMidiPorts:</string>
+							<string>mapPercussion:</string>
+							<string>mapPitches:</string>
+							<string>measureRests:</string>
+							<string>mergeNotes:</string>
+							<string>midiReset:</string>
+							<string>musicImagesPreset:</string>
+							<string>networkPortOnOff:</string>
+							<string>newDocument:</string>
+							<string>newHeight:</string>
+							<string>newWidth:</string>
+							<string>nextAntescofo:</string>
+							<string>nextSubBeat:</string>
+							<string>nextVoice:</string>
+							<string>offsetEndNote:</string>
+							<string>offsetHeight:</string>
+							<string>offsetStartNote:</string>
+							<string>openDocument:</string>
+							<string>openNetDrawer:</string>
+							<string>openTheTemplate:</string>
+							<string>pageSetup:</string>
+							<string>passCommand:</string>
+							<string>paste:</string>
+							<string>pasteAndSelect:</string>
+							<string>pasteExact:</string>
+							<string>pasteOver:</string>
+							<string>pausePlayback:</string>
+							<string>playFrom:</string>
+							<string>playScore:</string>
+							<string>playSelection:</string>
+							<string>prefsPanel:</string>
+							<string>printAll:</string>
+							<string>printDocument:</string>
+							<string>processControlMenu:</string>
+							<string>rebuildSpine:</string>
+							<string>rebuildSpineOnSystem:</string>
+							<string>recordToDisk:</string>
+							<string>recordToDiskFromCursor:</string>
+							<string>recorderPanel:</string>
+							<string>redo:</string>
+							<string>refreshPage:</string>
+							<string>reloadPorts:</string>
+							<string>removeBrace:</string>
+							<string>removeClef:</string>
+							<string>removeControlPane:</string>
+							<string>removeDash:</string>
+							<string>removeGliss:</string>
+							<string>removeGraceSlash:</string>
+							<string>removeGraphicClef:</string>
+							<string>removeHeader:</string>
+							<string>removeSelectedRests:</string>
+							<string>removeThisSubview:</string>
+							<string>removeTremolo:</string>
+							<string>removeTuplet:</string>
+							<string>removeUnderscore:</string>
+							<string>resetNestedTuplet:</string>
+							<string>resetPositions:</string>
+							<string>resetTempo:</string>
+							<string>resetTuplet:</string>
+							<string>restoreAutoSavedFiles:</string>
+							<string>restoreImageColour:</string>
+							<string>restoreImageSize:</string>
+							<string>revertToSaved:</string>
+							<string>sISChangeStaff:</string>
+							<string>sISHideStaff:</string>
+							<string>sISRemoveStaff:</string>
+							<string>sISSetBarline:</string>
+							<string>sISSetBrace:</string>
+							<string>sISShowStaff:</string>
+							<string>saveAntescofo:</string>
+							<string>saveAsAntescofoFile:</string>
+							<string>saveAsCsoundFile:</string>
+							<string>saveAsDocument:</string>
+							<string>saveAsEPSFile:</string>
+							<string>saveAsGuidoFile:</string>
+							<string>saveAsMaxExplodeFile:</string>
+							<string>saveAsMaxQListFile:</string>
+							<string>saveAsMidiFile2:</string>
+							<string>saveAsMidiFile:</string>
+							<string>saveAsNoteWriterFile:</string>
+							<string>saveAsOMFile:</string>
+							<string>saveAsPDFFile:</string>
+							<string>saveAsScoreFile:</string>
+							<string>saveAsTIFFFile:</string>
+							<string>saveDocument:</string>
+							<string>saveLibrary:</string>
+							<string>savePercussion:</string>
+							<string>saveSelectionAsEPS:</string>
+							<string>saveSelectionAsPDF:</string>
+							<string>saveSpeechSettings:</string>
+							<string>saveTheTemplate:</string>
+							<string>saveToDocument:</string>
+							<string>scoreStructurePreset:</string>
+							<string>selectDocument:</string>
+							<string>selectLyricFont:</string>
+							<string>selectNextImage:</string>
+							<string>selectPage:</string>
+							<string>selectQTInstrument:</string>
+							<string>selectStaffFont:</string>
+							<string>sendBPFsToMax:</string>
+							<string>sendPatch:</string>
+							<string>sendScoreToSuivi:</string>
+							<string>sendToBack:</string>
+							<string>setBeatGrouping:</string>
+							<string>setCustomSystem:</string>
+							<string>setDensity:</string>
+							<string>setDocTempo:</string>
+							<string>setDulcimerRhythm:</string>
+							<string>setDynamic:</string>
+							<string>setEighthToneAccidental:</string>
+							<string>setFollowMethod:</string>
+							<string>setGuitarRhythm:</string>
+							<string>setImageColour:</string>
+							<string>setJustification:</string>
+							<string>setLatency:</string>
+							<string>setLeading:</string>
+							<string>setMNumAbove:</string>
+							<string>setMNumDistance:</string>
+							<string>setMNumFont:</string>
+							<string>setMNumLocation:</string>
+							<string>setMNumOffset:</string>
+							<string>setMNumStyle:</string>
+							<string>setMNumType:</string>
+							<string>setMNumWhich:</string>
+							<string>setMeasureNumberTo:</string>
+							<string>setMidiPort:</string>
+							<string>setMinTrackingTime:</string>
+							<string>setMuteNotes:</string>
+							<string>setNatNote:</string>
+							<string>setNoteKind:</string>
+							<string>setPNumFont:</string>
+							<string>setPatch:</string>
+							<string>setPercussion:</string>
+							<string>setRelDur:</string>
+							<string>setScale:</string>
+							<string>setSpacing:</string>
+							<string>setSpacingDistance:</string>
+							<string>setSpeech:</string>
+							<string>setStaffClef:</string>
+							<string>setTempoMapPath:</string>
+							<string>setThisBarline:</string>
+							<string>setThisPageOnly:</string>
+							<string>setThisStaffOnly:</string>
+							<string>setToVoice:</string>
+							<string>setTransposeDir:</string>
+							<string>setTuplet:</string>
+							<string>setVelocity:</string>
+							<string>setVerse:</string>
+							<string>setVoice:</string>
+							<string>setWhat:</string>
+							<string>shiftAccidental:</string>
+							<string>shiftCourse:</string>
+							<string>shiftCourseUp:</string>
+							<string>shiftDot:</string>
+							<string>shiftGlissEnd:</string>
+							<string>shiftGlissStart:</string>
+							<string>shiftImages:</string>
+							<string>shiftTextH:</string>
+							<string>shiftTextV:</string>
+							<string>showAccidental:</string>
+							<string>showAntescofoPanel:</string>
+							<string>showAudioUnits:</string>
+							<string>showBreakPointPanel:</string>
+							<string>showCommandList:</string>
+							<string>showControlPanel:</string>
+							<string>showCopyTypesPanel:</string>
+							<string>showCustomKeySigPanel:</string>
+							<string>showDocSizePanel:</string>
+							<string>showDulcimer:</string>
+							<string>showExtendedNotePanel:</string>
+							<string>showGFWDEditor:</string>
+							<string>showGuidoPanel:</string>
+							<string>showGuitar:</string>
+							<string>showHelp:</string>
+							<string>showHideButtons:</string>
+							<string>showHideCP:</string>
+							<string>showHideGraphics:</string>
+							<string>showHideNotePar:</string>
+							<string>showImageInfoPanel:</string>
+							<string>showImageLibrary:</string>
+							<string>showInspectorPanel:</string>
+							<string>showKeySig:</string>
+							<string>showLutePanel:</string>
+							<string>showMeterMap:</string>
+							<string>showMidiPatchDrawer:</string>
+							<string>showMidiPortPanel:</string>
+							<string>showMidiPorts:</string>
+							<string>showMidiSetupPanel:</string>
+							<string>showNetworkActivity:</string>
+							<string>showNetworkPortPanel:</string>
+							<string>showNoteRatio:</string>
+							<string>showNoteWriterPanel:</string>
+							<string>showOverview:</string>
+							<string>showPDFHelp:</string>
+							<string>showPageNumber:</string>
+							<string>showPanicPanel:</string>
+							<string>showPerfMapPanel:</string>
+							<string>showQListPanel:</string>
+							<string>showQTPanel:</string>
+							<string>showRatio:</string>
+							<string>showRemoteMaxPatches:</string>
+							<string>showRuler:</string>
+							<string>showSpacingPanel:</string>
+							<string>showSpeechPanel:</string>
+							<string>showTempoPanel:</string>
+							<string>showTextLibrary:</string>
+							<string>showThisTimeSig:</string>
+							<string>showToolBar:</string>
+							<string>showTransportPanel:</string>
+							<string>showTupletPanel:</string>
+							<string>showWebHelp:</string>
+							<string>slurNotes:</string>
+							<string>sortTempoMap:</string>
+							<string>stepBack:</string>
+							<string>straightenAllBeams:</string>
+							<string>straightenTuplets:</string>
+							<string>swallowTie:</string>
+							<string>symbolAddImage:</string>
+							<string>symbolChangePos:</string>
+							<string>symbolRemoveImage:</string>
+							<string>tabFormSlur:</string>
+							<string>tabFormTie:</string>
+							<string>takeDLSKeyFrom:</string>
+							<string>takeKeyValueFrom:</string>
+							<string>tempoJumpDown:</string>
+							<string>tempoJumpUp:</string>
+							<string>tieGroups:</string>
+							<string>tieHeight:</string>
+							<string>tieNotes:</string>
+							<string>toTop:</string>
+							<string>toggleAccBrackets:</string>
+							<string>toggleAlignment:</string>
+							<string>toggleCommandList:</string>
+							<string>toggleCopyTypes:</string>
+							<string>toggleDocSizePanel:</string>
+							<string>toggleExtractPanel:</string>
+							<string>toggleFicta:</string>
+							<string>toggleGrid:</string>
+							<string>toggleGuido:</string>
+							<string>toggleImageLibrary:</string>
+							<string>toggleIncrement:</string>
+							<string>toggleKeyboard:</string>
+							<string>toggleLyrics:</string>
+							<string>toggleMeasureNumber:</string>
+							<string>toggleMensur:</string>
+							<string>toggleMidi:</string>
+							<string>toggleMultiPageDisplay:</string>
+							<string>toggleOverview:</string>
+							<string>togglePageTurn:</string>
+							<string>togglePanic:</string>
+							<string>togglePlayBPF:</string>
+							<string>togglePlaybackMap:</string>
+							<string>togglePreferences:</string>
+							<string>toggleRecorder:</string>
+							<string>toggleSpacingPanel:</string>
+							<string>toggleSpeechOn:</string>
+							<string>toggleTempoMap:</string>
+							<string>toggleTextAnnotation:</string>
+							<string>toggleTextLibrary:</string>
+							<string>toggleTick:</string>
+							<string>toggleTool:</string>
+							<string>tracksOff:</string>
+							<string>tracksOn:</string>
+							<string>transposePlayback:</string>
+							<string>unbeamNotes:</string>
+							<string>underscoreLyrics:</string>
+							<string>undo:</string>
+							<string>unforceAccidental:</string>
+							<string>untieNotes:</string>
+							<string>updateTuplet:</string>
+							<string>updateVolume:</string>
+							<string>wrapBackward:</string>
+							<string>wrapForward:</string>
+							<string>wrapSysBackward:</string>
+							<string>wrapSysForward:</string>
+							<string>yesRegister:</string>
+						</object>
+						<object class="NSMutableArray" key="dict.values">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+						</object>
+					</object>
+					<object class="NSMutableDictionary" key="outlets">
+						<bool key="EncodedWithXMLCoder">YES</bool>
+						<object class="NSArray" key="dict.sortedKeys">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<string>aboveOrBelow</string>
+							<string>aboveSystemOutlet</string>
+							<string>accSubview</string>
+							<string>accentDownbeatOutlet</string>
+							<string>accidentalOutlet</string>
+							<string>action1Subview</string>
+							<string>action2Subview</string>
+							<string>activityText</string>
+							<string>alignmentOutlet</string>
+							<string>allInstancesOutlet</string>
+							<string>allowPitchBendOutlet</string>
+							<string>antescofoBasicOutlet</string>
+							<string>antescofoBeatOutlet</string>
+							<string>antescofoImageOutlet</string>
+							<string>antescofoPanel</string>
+							<string>antescofoTextOutlet</string>
+							<string>articulationOffset</string>
+							<string>articulationOutlet</string>
+							<string>articulationPos</string>
+							<string>asExtractFromOutlet</string>
+							<string>asExtractStaffOutlet</string>
+							<string>asExtractStavesOutlet</string>
+							<string>asForceMonophonicOutlet</string>
+							<string>asIncludeHeader</string>
+							<string>asIncludeTempoOutlet</string>
+							<string>asVerboseOutlet</string>
+							<string>attachedView</string>
+							<string>audioFileMenu</string>
+							<string>audioFileMenuView</string>
+							<string>autoPageTurnOutlet</string>
+							<string>barlineSubview</string>
+							<string>beamView</string>
+							<string>beatGroupView</string>
+							<string>blFormatOutlet</string>
+							<string>blTypeOutlet</string>
+							<string>blWhereOutlet</string>
+							<string>blankMeasuresOutlet</string>
+							<string>blankMeasuresSlider</string>
+							<string>blankSystemOutlet</string>
+							<string>blankSystemSlider</string>
+							<string>blankTotalOutlet</string>
+							<string>blankWhereOutlet</string>
+							<string>braceEndOutlet</string>
+							<string>braceStartOutlet</string>
+							<string>braceTypeOutlet</string>
+							<string>braceWhereOutlet</string>
+							<string>centreStaves2Outlet</string>
+							<string>centreStavesOutlet</string>
+							<string>changeFromCursorOutlet</string>
+							<string>changeSpacingType</string>
+							<string>changeSpineMOutlet</string>
+							<string>changeSpineOutlet</string>
+							<string>changeThisBarlineOutlet</string>
+							<string>changeThisBraceOutlet</string>
+							<string>clavier</string>
+							<string>clefAdjustOutlet</string>
+							<string>clefBeatsOutlet</string>
+							<string>clefKeySubview</string>
+							<string>clefTypeOutlet</string>
+							<string>commandList</string>
+							<string>commandOutlet</string>
+							<string>controlInspectorView</string>
+							<string>controlMenuOutlet</string>
+							<string>controlPointOutlet</string>
+							<string>controllerOutlet</string>
+							<string>controllerRedoOutlet</string>
+							<string>controllerUndoOutlet</string>
+							<string>copyTypes</string>
+							<string>copyTypesPanel</string>
+							<string>crescOutlet</string>
+							<string>customPanel</string>
+							<string>dString1Outlet</string>
+							<string>dString2Outlet</string>
+							<string>dString3Outlet</string>
+							<string>dString4Outlet</string>
+							<string>deltaTimeOutlet</string>
+							<string>densityField</string>
+							<string>densitySlider</string>
+							<string>distanceOutlet</string>
+							<string>distanceSlider</string>
+							<string>docSetup</string>
+							<string>docSizeOutlet</string>
+							<string>docSizePanel</string>
+							<string>dotButtons</string>
+							<string>dottedLineOutlet</string>
+							<string>dulcimerIncrement</string>
+							<string>dulcimerPanel</string>
+							<string>dulcimerPosOutlet</string>
+							<string>dulcimerStemOutlet</string>
+							<string>dulcimerStringOutlet</string>
+							<string>editInspectorView</string>
+							<string>editMenuOutlet</string>
+							<string>editPanel</string>
+							<string>editSubview</string>
+							<string>emptyMeasuresOutlet</string>
+							<string>errorButton</string>
+							<string>evenText</string>
+							<string>everyMOutlet</string>
+							<string>ex1Text</string>
+							<string>ex2Text</string>
+							<string>exBraceOutlet</string>
+							<string>exCalcMeasuresOutlet</string>
+							<string>exCompressRestsOutlet</string>
+							<string>exCreateOutlet</string>
+							<string>exDensityOutlet</string>
+							<string>exDistanceOutlet</string>
+							<string>exFileNameOutlet</string>
+							<string>exImageSizeOutlet</string>
+							<string>exLabelOutlet</string>
+							<string>exLandscapeButton</string>
+							<string>exMarginOutlet</string>
+							<string>exPageSizeOutlet</string>
+							<string>exPaperOutlet</string>
+							<string>exPortraitButton</string>
+							<string>exPrintDisplay</string>
+							<string>exSPPOutlet</string>
+							<string>exSPSOutlet</string>
+							<string>exStaffIDOutlet</string>
+							<string>extendStemsOutlet</string>
+							<string>extendedNoteController</string>
+							<string>extractMultiple</string>
+							<string>fermAboveOutlet</string>
+							<string>fermDistOutlet</string>
+							<string>fermHorOutlet</string>
+							<string>fermTextOutlet</string>
+							<string>fermTypeOutlet</string>
+							<string>fermataSubview</string>
+							<string>fileTypeOutlet</string>
+							<string>fillAcrossOutlet</string>
+							<string>fillColor</string>
+							<string>fillDownOutlet</string>
+							<string>filterOct1Outlet</string>
+							<string>filterOct2Outlet</string>
+							<string>filterP1Outlet</string>
+							<string>filterP1Slider</string>
+							<string>filterP2Outlet</string>
+							<string>filterP2Slider</string>
+							<string>filterPC1Outlet</string>
+							<string>filterPC1Slider</string>
+							<string>filterPC2Outlet</string>
+							<string>filterPC2Slider</string>
+							<string>filterTypeOutlet</string>
+							<string>firstMeasureOutlet</string>
+							<string>firstPageOutlet</string>
+							<string>fixedSizeOutlet</string>
+							<string>fromKeyDisplay</string>
+							<string>gString1Outlet</string>
+							<string>gString2Outlet</string>
+							<string>gString3Outlet</string>
+							<string>gString4Outlet</string>
+							<string>gString5Outlet</string>
+							<string>gString6Outlet</string>
+							<string>gdExportOutlet</string>
+							<string>gdImportOutlet</string>
+							<string>gdIncludeGraphics</string>
+							<string>gdShouldUseCROutlet</string>
+							<string>generateExplode</string>
+							<string>gfwdController</string>
+							<string>glissLineTypeOutlet</string>
+							<string>glissTypeOutlet</string>
+							<string>graphicNatButton</string>
+							<string>graphicsSubview</string>
+							<string>gridMenu</string>
+							<string>guidoDataTypeOutlet</string>
+							<string>guidoLevel</string>
+							<string>guidoPanel</string>
+							<string>guitarExtendStemOutlet</string>
+							<string>guitarIncrement</string>
+							<string>guitarPanel</string>
+							<string>guitarPosOutlet</string>
+							<string>guitarStemOutlet</string>
+							<string>hideButtonsMenu</string>
+							<string>hideCPMenu</string>
+							<string>hideImageList</string>
+							<string>hideStaffIDOutlet</string>
+							<string>hideStaffWhereOutlet</string>
+							<string>horizontalOutlet</string>
+							<string>horizontalSlider</string>
+							<string>hotButton0</string>
+							<string>hotButton1</string>
+							<string>hotButton10</string>
+							<string>hotButton100</string>
+							<string>hotButton101</string>
+							<string>hotButton102</string>
+							<string>hotButton103</string>
+							<string>hotButton104</string>
+							<string>hotButton105</string>
+							<string>hotButton106</string>
+							<string>hotButton107</string>
+							<string>hotButton108</string>
+							<string>hotButton109</string>
+							<string>hotButton11</string>
+							<string>hotButton110</string>
+							<string>hotButton111</string>
+							<string>hotButton112</string>
+							<string>hotButton113</string>
+							<string>hotButton114</string>
+							<string>hotButton115</string>
+							<string>hotButton116</string>
+							<string>hotButton117</string>
+							<string>hotButton118</string>
+							<string>hotButton119</string>
+							<string>hotButton120</string>
+							<string>hotButton121</string>
+							<string>hotButton122</string>
+							<string>hotButton123</string>
+							<string>hotButton124</string>
+							<string>hotButton125</string>
+							<string>hotButton126</string>
+							<string>hotButton127</string>
+							<string>hotButton128</string>
+							<string>hotButton129</string>
+							<string>hotButton130</string>
+							<string>hotButton131</string>
+							<string>hotButton132</string>
+							<string>hotButton133</string>
+							<string>hotButton134</string>
+							<string>hotButton135</string>
+							<string>hotButton136</string>
+							<string>hotButton137</string>
+							<string>hotButton138</string>
+							<string>hotButton139</string>
+							<string>hotButton14</string>
+							<string>hotButton140</string>
+							<string>hotButton141</string>
+							<string>hotButton142</string>
+							<string>hotButton143</string>
+							<string>hotButton144</string>
+							<string>hotButton145</string>
+							<string>hotButton146</string>
+							<string>hotButton147</string>
+							<string>hotButton148</string>
+							<string>hotButton149</string>
+							<string>hotButton15</string>
+							<string>hotButton150</string>
+							<string>hotButton151</string>
+							<string>hotButton152</string>
+							<string>hotButton16</string>
+							<string>hotButton161</string>
+							<string>hotButton17</string>
+							<string>hotButton18</string>
+							<string>hotButton19</string>
+							<string>hotButton2</string>
+							<string>hotButton20</string>
+							<string>hotButton21</string>
+							<string>hotButton25</string>
+							<string>hotButton26</string>
+							<string>hotButton27</string>
+							<string>hotButton28</string>
+							<string>hotButton29</string>
+							<string>hotButton3</string>
+							<string>hotButton34</string>
+							<string>hotButton35</string>
+							<string>hotButton36</string>
+							<string>hotButton37</string>
+							<string>hotButton38</string>
+							<string>hotButton39</string>
+							<string>hotButton4</string>
+							<string>hotButton40</string>
+							<string>hotButton41</string>
+							<string>hotButton42</string>
+							<string>hotButton43</string>
+							<string>hotButton44</string>
+							<string>hotButton45</string>
+							<string>hotButton46</string>
+							<string>hotButton47</string>
+							<string>hotButton48</string>
+							<string>hotButton49</string>
+							<string>hotButton5</string>
+							<string>hotButton50</string>
+							<string>hotButton51</string>
+							<string>hotButton52</string>
+							<string>hotButton53</string>
+							<string>hotButton54</string>
+							<string>hotButton55</string>
+							<string>hotButton56</string>
+							<string>hotButton57</string>
+							<string>hotButton58</string>
+							<string>hotButton59</string>
+							<string>hotButton6</string>
+							<string>hotButton60</string>
+							<string>hotButton61</string>
+							<string>hotButton62</string>
+							<string>hotButton63</string>
+							<string>hotButton64</string>
+							<string>hotButton65</string>
+							<string>hotButton66</string>
+							<string>hotButton67</string>
+							<string>hotButton68</string>
+							<string>hotButton69</string>
+							<string>hotButton7</string>
+							<string>hotButton70</string>
+							<string>hotButton71</string>
+							<string>hotButton72</string>
+							<string>hotButton73</string>
+							<string>hotButton74</string>
+							<string>hotButton75</string>
+							<string>hotButton76</string>
+							<string>hotButton77</string>
+							<string>hotButton78</string>
+							<string>hotButton79</string>
+							<string>hotButton8</string>
+							<string>hotButton80</string>
+							<string>hotButton81</string>
+							<string>hotButton82</string>
+							<string>hotButton83</string>
+							<string>hotButton84</string>
+							<string>hotButton85</string>
+							<string>hotButton86</string>
+							<string>hotButton87</string>
+							<string>hotButton88</string>
+							<string>hotButton89</string>
+							<string>hotButton9</string>
+							<string>hotButton90</string>
+							<string>hotButton91</string>
+							<string>hotButton92</string>
+							<string>hotButton93</string>
+							<string>hotButton94</string>
+							<string>hotButton95</string>
+							<string>hotButton96</string>
+							<string>hotButton97</string>
+							<string>hotButton98</string>
+							<string>hotButton99</string>
+							<string>howardButton</string>
+							<string>imageColourOutlet</string>
+							<string>imageForm</string>
+							<string>imageInfoPanel</string>
+							<string>imageLibraryController</string>
+							<string>imageLibraryPathDisplay</string>
+							<string>imageTypeOutlet</string>
+							<string>imageView</string>
+							<string>inch10Outlet</string>
+							<string>inch7Outlet</string>
+							<string>inch8Outlet</string>
+							<string>inch9Outlet</string>
+							<string>incrementOutlet</string>
+							<string>insetOutlet</string>
+							<string>inspectorPanel</string>
+							<string>justifyOutlet</string>
+							<string>kSViewOutlet</string>
+							<string>keySigMeasureOutlet</string>
+							<string>keySigPanel</string>
+							<string>keySigStaffOutlet</string>
+							<string>lCourse10Outlet</string>
+							<string>lCourse1Outlet</string>
+							<string>lCourse2Outlet</string>
+							<string>lCourse3Outlet</string>
+							<string>lCourse4Outlet</string>
+							<string>lCourse5Outlet</string>
+							<string>lCourse6Outlet</string>
+							<string>lCourse7Outlet</string>
+							<string>lCourse8Outlet</string>
+							<string>lCourse9Outlet</string>
+							<string>lMarginText</string>
+							<string>lastMeasureOutlet</string>
+							<string>lastPageOutlet</string>
+							<string>layoutView</string>
+							<string>leadingForm</string>
+							<string>libraryScrollView</string>
+							<string>licenseOutlet</string>
+							<string>lineColor</string>
+							<string>lineTypeOutlet</string>
+							<string>lineWidthField</string>
+							<string>lineWidthSlider</string>
+							<string>loadingOutlet</string>
+							<string>luteChordOutlet</string>
+							<string>luteIncrement</string>
+							<string>lutePanel</string>
+							<string>lyricButtonOutlet</string>
+							<string>lyricSubview</string>
+							<string>mInSWhereOutlet</string>
+							<string>mInSystemOutlet</string>
+							<string>mNumAbove1Outlet</string>
+							<string>mNumAbove2Outlet</string>
+							<string>mNumBarlineOutlet</string>
+							<string>mNumStyleOutlet</string>
+							<string>mNumTypeOutlet</string>
+							<string>mNumView2Outlet</string>
+							<string>mNumViewOutlet</string>
+							<string>mNumWhichOutlet</string>
+							<string>mPDirOutlet</string>
+							<string>mPFromOutlet</string>
+							<string>mPToOutlet</string>
+							<string>measuresSubview</string>
+							<string>meterMapData</string>
+							<string>meterMapHideTS</string>
+							<string>midiInPorts</string>
+							<string>midiInput</string>
+							<string>midiOutButtons</string>
+							<string>midiOutPorts</string>
+							<string>midiPortMatrix</string>
+							<string>midiPortsPanel</string>
+							<string>midiRecorder</string>
+							<string>midiScrollView</string>
+							<string>midiSetupForm</string>
+							<string>midiSetupPanel</string>
+							<string>midiToggle</string>
+							<string>mtsAdjustOutlet</string>
+							<string>mtsBeamOutlet</string>
+							<string>mtsThisMeasure</string>
+							<string>mtsToMeasureOutlet</string>
+							<string>mtsViewOutlet</string>
+							<string>multiPageMenu</string>
+							<string>natDotButtons</string>
+							<string>natNoteButtons</string>
+							<string>networkPortPanel</string>
+							<string>newHeightSlider</string>
+							<string>newStaffClefOutlet</string>
+							<string>newStaffLabelSizeOutlet</string>
+							<string>newStaffLabelsOutlet</string>
+							<string>newStaffNumberOutlet</string>
+							<string>newStaffSizeOutlet</string>
+							<string>newStaffSliderOutlet</string>
+							<string>newStaffView</string>
+							<string>newStaffWhereOutlet</string>
+							<string>newWidthSlider</string>
+							<string>noteButtons</string>
+							<string>noteForm</string>
+							<string>noteheadOutlet</string>
+							<string>numLedgersOutlet</string>
+							<string>numbersSubview</string>
+							<string>nwButton1</string>
+							<string>nwMenu1</string>
+							<string>oddEvenForm</string>
+							<string>oddText</string>
+							<string>originForm</string>
+							<string>overView</string>
+							<string>overviewPanel</string>
+							<string>ownerOutlet</string>
+							<string>pMShouldExclude</string>
+							<string>pMTSView</string>
+							<string>pNumCornerOutlet</string>
+							<string>pNumLocOutlet</string>
+							<string>pageLayoutView</string>
+							<string>pagePositionOutlet</string>
+							<string>pageSetupButton</string>
+							<string>panicPanel</string>
+							<string>panningOutlet</string>
+							<string>patchBank</string>
+							<string>patchChannel</string>
+							<string>patchNumber</string>
+							<string>pauseButtonOutlet</string>
+							<string>percussionBank</string>
+							<string>percussionChannel</string>
+							<string>percussionData</string>
+							<string>percussionSet</string>
+							<string>perfMapData</string>
+							<string>perfMapUse</string>
+							<string>performanceSubview</string>
+							<string>pianoScrollView</string>
+							<string>pitchBendRangeOutlet</string>
+							<string>playButtonOutlet</string>
+							<string>playFromOutlet</string>
+							<string>playMenu</string>
+							<string>playThisStaffOutlet</string>
+							<string>playbackForm1</string>
+							<string>playbackForm2</string>
+							<string>pnoOctave1</string>
+							<string>pnoOctave2</string>
+							<string>pnoOctave3</string>
+							<string>pnoOctave4</string>
+							<string>pnoOctaveD1</string>
+							<string>pnoOctaveD2</string>
+							<string>pnoOctaveD3</string>
+							<string>pnoOctaveD4</string>
+							<string>previewView</string>
+							<string>previewWindow</string>
+							<string>previousSelImage</string>
+							<string>qlistPanel</string>
+							<string>qlistTimeOutlet</string>
+							<string>qlistWhatOutlet</string>
+							<string>qtNumberOutlet</string>
+							<string>qtTableView</string>
+							<string>quintOutlet</string>
+							<string>recalcHowOutlet</string>
+							<string>rectMethodOutlet</string>
+							<string>redoMenu</string>
+							<string>registerPanel</string>
+							<string>relDurOutlet</string>
+							<string>relDurScroller</string>
+							<string>rhythmOutlet</string>
+							<string>sISImageSizeOutlet</string>
+							<string>sISStaffLabels</string>
+							<string>sISTextSizeOutlet</string>
+							<string>sInSystemOutlet</string>
+							<string>scaleButton</string>
+							<string>scalingFactor</string>
+							<string>scheduler</string>
+							<string>scoreMenu</string>
+							<string>scrollOnPlaybackOutlet</string>
+							<string>serialOutlet</string>
+							<string>shiftClearImages</string>
+							<string>shiftDirection</string>
+							<string>shiftDistance</string>
+							<string>shiftWhich</string>
+							<string>showFirstOutlet</string>
+							<string>showRulerButton</string>
+							<string>showStaffBarlineOutlet</string>
+							<string>showStaffBraceOutlet</string>
+							<string>showStaffIDOutlet</string>
+							<string>showStaffWhereOutlet</string>
+							<string>solo2FormOutlet</string>
+							<string>solo2Outlet</string>
+							<string>soloFormOutlet</string>
+							<string>soloOutlet</string>
+							<string>spacingForm</string>
+							<string>spacingForm2</string>
+							<string>spacingHowOutlet</string>
+							<string>spacingWhereOutlet</string>
+							<string>speech1Checks</string>
+							<string>speech1Outlet</string>
+							<string>speech2Checks</string>
+							<string>speech2Outlet</string>
+							<string>speechOnOutlet</string>
+							<string>speechPanel</string>
+							<string>staffAttributesSubview</string>
+							<string>staffLabelsNumOutlet</string>
+							<string>staffLabelsSlider</string>
+							<string>staffLabelsWhereOutlet</string>
+							<string>staffLineDashOutlet</string>
+							<string>staffNumberOutlet</string>
+							<string>staffSizeChangeAllOutlet</string>
+							<string>staffSizeNumOutlet</string>
+							<string>staffSizeSizeOutlet</string>
+							<string>staffSizeSlider</string>
+							<string>staffSizeWhereOutlet</string>
+							<string>staffSliderOutlet</string>
+							<string>staffSubview</string>
+							<string>staffView</string>
+							<string>staffWhereOutlet</string>
+							<string>stopButtonOutlet</string>
+							<string>subviewsOutlet</string>
+							<string>symbolAboveOutlet</string>
+							<string>symbolAccOutlet</string>
+							<string>symbolDistOutlet</string>
+							<string>symbolHorOutlet</string>
+							<string>symbolTextOutlet</string>
+							<string>symbolTypeOutlet</string>
+							<string>sysOnPageOutlet</string>
+							<string>tMarginText</string>
+							<string>tSAdjustOutlet</string>
+							<string>tSBeamOutlet</string>
+							<string>tSThisMeasureOutlet</string>
+							<string>tSToMeasureOutlet</string>
+							<string>tSViewOutlet</string>
+							<string>tbpAll</string>
+							<string>tempoAll2Outlet</string>
+							<string>tempoAll3Outlet</string>
+							<string>tempoAllOutlet</string>
+							<string>tempoBeatForm</string>
+							<string>tempoMapPath2Outlet</string>
+							<string>tempoMapPath3Outlet</string>
+							<string>tempoMapPathOutlet</string>
+							<string>tempoMeasureForm</string>
+							<string>tempoOutlet</string>
+							<string>tempoSlider</string>
+							<string>tempoTempoForm</string>
+							<string>text10Outlet</string>
+							<string>text11Outlet</string>
+							<string>text12Outlet</string>
+							<string>text13Outlet</string>
+							<string>text14Outlet</string>
+							<string>text15Outlet</string>
+							<string>text16Outlet</string>
+							<string>text17Outlet</string>
+							<string>text18Outlet</string>
+							<string>text19Outlet</string>
+							<string>text1Outlet</string>
+							<string>text20Outlet</string>
+							<string>text21Outlet</string>
+							<string>text22Outlet</string>
+							<string>text23Outlet</string>
+							<string>text24Outlet</string>
+							<string>text25Outlet</string>
+							<string>text26Outlet</string>
+							<string>text27Outlet</string>
+							<string>text28Outlet</string>
+							<string>text29Outlet</string>
+							<string>text2Outlet</string>
+							<string>text30Outlet</string>
+							<string>text31Outlet</string>
+							<string>text32Outlet</string>
+							<string>text33Outlet</string>
+							<string>text34Outlet</string>
+							<string>text35Outlet</string>
+							<string>text36Outlet</string>
+							<string>text37Outlet</string>
+							<string>text38Outlet</string>
+							<string>text39Outlet</string>
+							<string>text3Outlet</string>
+							<string>text40Outlet</string>
+							<string>text41Outlet</string>
+							<string>text42Outlet</string>
+							<string>text43Outlet</string>
+							<string>text44Outlet</string>
+							<string>text45Outlet</string>
+							<string>text46Outlet</string>
+							<string>text47Outlet</string>
+							<string>text48Outlet</string>
+							<string>text49Outlet</string>
+							<string>text4Outlet</string>
+							<string>text50Outlet</string>
+							<string>text5Outlet</string>
+							<string>text6Outlet</string>
+							<string>text7Outlet</string>
+							<string>text8Outlet</string>
+							<string>text9Outlet</string>
+							<string>textFillColor</string>
+							<string>textLibraryPathDisplay</string>
+							<string>tieAnything</string>
+							<string>timeSigSubview</string>
+							<string>toKeyDisplay</string>
+							<string>toolPanel</string>
+							<string>toolbarSubview</string>
+							<string>tools</string>
+							<string>tracksOutlet</string>
+							<string>transportController</string>
+							<string>transposeDisplay</string>
+							<string>tremTypeOutlet</string>
+							<string>tripletOutlet</string>
+							<string>tuplet1Form</string>
+							<string>tuplet2Form</string>
+							<string>tupletController</string>
+							<string>tupletOutlet</string>
+							<string>undoMenu</string>
+							<string>useNaturalsOutlet</string>
+							<string>useScoreTempo</string>
+							<string>useTempoMap</string>
+							<string>userOutlet</string>
+							<string>velOutlet</string>
+							<string>velScroller</string>
+							<string>verseForm</string>
+							<string>voiceIDOutlet</string>
+							<string>voiceOutlet</string>
+							<string>whichTextLibrary</string>
+						</object>
+						<object class="NSMutableArray" key="dict.values">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>NSView</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>GFWDController</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>NSMatrix</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+						</object>
+					</object>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBProjectSource</string>
+						<string key="minorKey">../SRC/Controller.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">GFWDController</string>
+					<string key="superclassName">NSObject</string>
+					<object class="NSMutableDictionary" key="actions">
+						<bool key="EncodedWithXMLCoder">YES</bool>
+						<object class="NSArray" key="dict.sortedKeys">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<string>addGFWD:</string>
+							<string>addMacro:</string>
+							<string>clear:</string>
+							<string>close:</string>
+							<string>deleteOne:</string>
+							<string>load:</string>
+							<string>save:</string>
+						</object>
+						<object class="NSMutableArray" key="dict.values">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+							<string>id</string>
+						</object>
+					</object>
+					<object class="NSMutableDictionary" key="outlets">
+						<bool key="EncodedWithXMLCoder">YES</bool>
+						<object class="NSArray" key="dict.sortedKeys">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<string>gf0</string>
+							<string>gf1</string>
+							<string>gf2</string>
+							<string>gfwdEditorPanel</string>
+							<string>gfwdScrollView</string>
+							<string>gs0</string>
+							<string>gs1</string>
+							<string>gs2</string>
+						</object>
+						<object class="NSMutableArray" key="dict.values">
+							<bool key="EncodedWithXMLCoder">YES</bool>
+							<string>NSTextField</string>
+							<string>NSTextField</string>
+							<string>NSTextField</string>
+							<string>NSPanel</string>
+							<string>NSScrollView</string>
+							<string>NSScrollView</string>
+							<string>NSScrollView</string>
+							<string>NSScrollView</string>
+						</object>
+					</object>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBProjectSource</string>
+						<string key="minorKey">../SRC/GFWDController.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBProjectSource</string>
+						<string key="minorKey">../SRC/Socket.h</string>
+					</object>
+				</object>
+			</object>
+			<object class="NSMutableArray" key="referencedPartialClassDescriptionsV3.2+">
+				<bool key="EncodedWithXMLCoder">YES</bool>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSActionCell</string>
+					<string key="superclassName">NSCell</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSActionCell.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSApplication</string>
+					<string key="superclassName">NSResponder</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier" id="944138201">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSApplication.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSApplication</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier" id="629808663">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSApplicationScripting.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSApplication</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier" id="623505253">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSColorPanel.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSApplication</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSHelpManager.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSApplication</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSPageLayout.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSApplication</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSUserInterfaceItemSearching.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSButton</string>
+					<string key="superclassName">NSControl</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSButton.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSButtonCell</string>
+					<string key="superclassName">NSActionCell</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSButtonCell.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSCell</string>
+					<string key="superclassName">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSCell.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSControl</string>
+					<string key="superclassName">NSView</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier" id="1012451179">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSControl.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSFormatter</string>
+					<string key="superclassName">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">Foundation.framework/Headers/NSFormatter.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSMatrix</string>
+					<string key="superclassName">NSControl</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSMatrix.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSMenu</string>
+					<string key="superclassName">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier" id="202422269">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSMenu.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSAccessibility.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<reference key="sourceIdentifier" ref="944138201"/>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<reference key="sourceIdentifier" ref="629808663"/>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<reference key="sourceIdentifier" ref="623505253"/>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<reference key="sourceIdentifier" ref="1012451179"/>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSDictionaryController.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSDragging.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSFontManager.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSFontPanel.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSKeyValueBinding.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<reference key="sourceIdentifier" ref="202422269"/>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSNibLoading.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSOutlineView.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSPasteboard.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSSavePanel.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSTableView.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSToolbarItem.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier" id="669152941">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSView.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">Foundation.framework/Headers/NSArchiver.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">Foundation.framework/Headers/NSClassDescription.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">Foundation.framework/Headers/NSError.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">Foundation.framework/Headers/NSFileManager.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">Foundation.framework/Headers/NSKeyValueCoding.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">Foundation.framework/Headers/NSKeyValueObserving.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">Foundation.framework/Headers/NSKeyedArchiver.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">Foundation.framework/Headers/NSObject.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">Foundation.framework/Headers/NSObjectScripting.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">Foundation.framework/Headers/NSPortCoder.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">Foundation.framework/Headers/NSRunLoop.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">Foundation.framework/Headers/NSScriptClassDescription.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">Foundation.framework/Headers/NSScriptKeyValueCoding.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">Foundation.framework/Headers/NSScriptObjectSpecifiers.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">Foundation.framework/Headers/NSScriptWhoseTests.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">Foundation.framework/Headers/NSThread.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">Foundation.framework/Headers/NSURL.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">Foundation.framework/Headers/NSURLConnection.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">Foundation.framework/Headers/NSURLDownload.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">PrintCore.framework/Headers/PDEPluginInterface.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSPanel</string>
+					<string key="superclassName">NSWindow</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSPanel.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSResponder</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSInterfaceStyle.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSResponder</string>
+					<string key="superclassName">NSObject</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSResponder.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSScrollView</string>
+					<string key="superclassName">NSView</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSScrollView.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSScroller</string>
+					<string key="superclassName">NSControl</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSScroller.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSText</string>
+					<string key="superclassName">NSView</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSText.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSTextField</string>
+					<string key="superclassName">NSControl</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSTextField.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSTextFieldCell</string>
+					<string key="superclassName">NSActionCell</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSTextFieldCell.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSTextView</string>
+					<string key="superclassName">NSText</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSTextView.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSView</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSClipView.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSView</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSMenuItem.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSView</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSRulerView.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSView</string>
+					<string key="superclassName">NSResponder</string>
+					<reference key="sourceIdentifier" ref="669152941"/>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSWindow</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSDrawer.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSWindow</string>
+					<string key="superclassName">NSResponder</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSWindow.h</string>
+					</object>
+				</object>
+				<object class="IBPartialClassDescription">
+					<string key="className">NSWindow</string>
+					<object class="IBClassDescriptionSource" key="sourceIdentifier">
+						<string key="majorKey">IBFrameworkSource</string>
+						<string key="minorKey">AppKit.framework/Headers/NSWindowScripting.h</string>
+					</object>
+				</object>
+			</object>
+		</object>
+		<int key="IBDocument.localizationMode">0</int>
+		<object class="NSMutableDictionary" key="IBDocument.PluginDeclaredDependencyDefaults">
+			<string key="NS.key.0">com.apple.InterfaceBuilder.CocoaPlugin.macosx</string>
+			<integer value="1040" key="NS.object.0"/>
+		</object>
+		<object class="NSMutableDictionary" key="IBDocument.PluginDeclaredDevelopmentDependencies">
+			<string key="NS.key.0">com.apple.InterfaceBuilder.CocoaPlugin.InterfaceBuilder3</string>
+			<integer value="3000" key="NS.object.0"/>
+		</object>
+		<bool key="IBDocument.PluginDeclaredDependenciesTrackSystemTargetVersion">YES</bool>
+		<string key="IBDocument.LastKnownRelativeProjectPath">../NoteAbility.xcodeproj</string>
+		<int key="IBDocument.defaultPropertyAccessControl">3</int>
+	</data>
+</archive>

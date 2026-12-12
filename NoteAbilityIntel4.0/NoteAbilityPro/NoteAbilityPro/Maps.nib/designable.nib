@@ -1,0 +1,1483 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="20037" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES">
+    <dependencies>
+        <deployment identifier="macosx"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="20037"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <customObject id="-2" userLabel="File's Owner" customClass="Controller">
+            <connections>
+                <outlet property="meterMapData" destination="1699" id="1870"/>
+                <outlet property="meterMapHideTS" destination="1621" id="1869"/>
+                <outlet property="meterMapPanel" destination="1602" id="1868"/>
+                <outlet property="spacingForm" destination="208" id="226"/>
+                <outlet property="spacingForm2" destination="276" id="322"/>
+                <outlet property="spacingForm3" destination="8226" id="8278"/>
+                <outlet property="spacingForm4" destination="8250" id="8279"/>
+                <outlet property="spacingHowOutlet" destination="75" id="227"/>
+                <outlet property="spacingPanel" destination="186" id="225"/>
+            </connections>
+        </customObject>
+        <customObject id="-1" userLabel="First Responder" customClass="FirstResponder"/>
+        <customObject id="-3" userLabel="Application" customClass="NSObject"/>
+        <window title="Staff Spacing" allowsToolTipsWhenApplicationIsInactive="NO" autorecalculatesKeyViewLoop="NO" hidesOnDeactivate="YES" releasedWhenClosed="NO" visibleAtLaunch="NO" animationBehavior="default" id="186" userLabel="Staff Spacing" customClass="NSPanel">
+            <windowStyleMask key="styleMask" titled="YES" closable="YES" utility="YES"/>
+            <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
+            <rect key="contentRect" x="360" y="193" width="426" height="537"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="1728" height="1079"/>
+            <value key="minSize" type="size" width="59" height="1"/>
+            <view key="contentView" id="201">
+                <rect key="frame" x="0.0" y="0.0" width="426" height="537"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="23" translatesAutoresizingMaskIntoConstraints="NO" id="147">
+                        <rect key="frame" x="0.0" y="5372" width="27" height="20"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <textFieldCell key="cell" alignment="center" title="1" id="4560">
+                            <font key="font" size="16" name="Helvetica"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="23" translatesAutoresizingMaskIntoConstraints="NO" id="69">
+                        <rect key="frame" x="0.0" y="5347" width="27" height="20"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <textFieldCell key="cell" alignment="center" title="2" id="4559">
+                            <font key="font" size="16" name="Helvetica"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <matrix toolTip="Displays distance between staves" verticalHuggingPriority="750" fixedFrame="YES" mode="track" allowsEmptySelection="NO" autosizesCells="NO" translatesAutoresizingMaskIntoConstraints="NO" id="208">
+                        <rect key="frame" x="49" y="87" width="49" height="397"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <size key="cellSize" width="49" height="19"/>
+                        <size key="intercellSpacing" width="4" height="2"/>
+                        <textFieldCell key="prototype" selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" title="0.0" drawsBackground="YES" id="4581">
+                            <font key="font" metaFont="smallSystem"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                        <cells>
+                            <column>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" title="0.0" drawsBackground="YES" id="188">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="1" title="0.0" drawsBackground="YES" id="61">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="2" title="0.0" drawsBackground="YES" id="191">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="3" title="0.0" drawsBackground="YES" id="105">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="4" title="0.0" drawsBackground="YES" id="48">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="5" title="0.0" drawsBackground="YES" id="72">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="6" title="0.0" drawsBackground="YES" id="123">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="7" title="0.0" drawsBackground="YES" id="28">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="8" title="0.0" drawsBackground="YES" id="100">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="9" title="0.0" drawsBackground="YES" id="140">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="10" title="0.0" drawsBackground="YES" id="133">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="11" title="0.0" drawsBackground="YES" id="41">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="12" title="0.0" drawsBackground="YES" id="95">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="13" title="0.0" drawsBackground="YES" id="136">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="14" title="0.0" drawsBackground="YES" id="46">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="15" title="0.0" drawsBackground="YES" id="45">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="16" title="0.0" drawsBackground="YES" id="146">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="17" title="0.0" drawsBackground="YES" id="173">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="18" title="0.0" drawsBackground="YES" id="150">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                            </column>
+                        </cells>
+                        <connections>
+                            <outlet property="nextKeyView" destination="276" id="323"/>
+                        </connections>
+                    </matrix>
+                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="96" translatesAutoresizingMaskIntoConstraints="NO" id="14">
+                        <rect key="frame" x="12" y="499" width="100" height="16"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <textFieldCell key="cell" alignment="center" title="Staff #   Spacing" id="4558">
+                            <font key="font" size="12" name="Helvetica"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <matrix toolTip="Act on single of subsequent systems" verticalHuggingPriority="750" fixedFrame="YES" allowsEmptySelection="NO" autosizesCells="NO" translatesAutoresizingMaskIntoConstraints="NO" id="75">
+                        <rect key="frame" x="20" y="17" width="156" height="40"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <size key="cellSize" width="156" height="18"/>
+                        <size key="intercellSpacing" width="0.0" height="3"/>
+                        <buttonCell key="prototype" type="radio" title="Radio" imagePosition="left" alignment="left" inset="2" id="4580">
+                            <behavior key="behavior" pushIn="YES" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                            <font key="font" size="12" name="Helvetica"/>
+                        </buttonCell>
+                        <cells>
+                            <column>
+                                <buttonCell type="radio" title="This System Only" imagePosition="left" alignment="left" controlSize="small" state="on" inset="2" id="106">
+                                    <behavior key="behavior" pushIn="YES" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                    <font key="font" size="12" name="Helvetica"/>
+                                </buttonCell>
+                                <buttonCell type="radio" title="All Subsequent Systems" bezelStyle="regularSquare" imagePosition="left" alignment="left" controlSize="small" tag="1" inset="2" id="178">
+                                    <behavior key="behavior" pushIn="YES" changeContents="YES" lightByContents="YES"/>
+                                    <font key="font" size="12" name="Helvetica"/>
+                                </buttonCell>
+                            </column>
+                        </cells>
+                    </matrix>
+                    <button toolTip="Load spacing from current system" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="196">
+                        <rect key="frame" x="283" y="40" width="130" height="32"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <buttonCell key="cell" type="push" title="Load Spacing" bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="4561">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" size="12" name="Helvetica"/>
+                        </buttonCell>
+                        <connections>
+                            <action selector="loadSpacing:" target="-2" id="224"/>
+                        </connections>
+                    </button>
+                    <button toolTip="Set spacing in current score" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="207">
+                        <rect key="frame" x="283" y="8" width="129" height="32"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <buttonCell key="cell" type="push" title="Set Spacing" bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="4562">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" size="12" name="Helvetica"/>
+                        </buttonCell>
+                        <connections>
+                            <action selector="setSpacing:" target="-2" id="223"/>
+                        </connections>
+                    </button>
+                    <matrix toolTip="Displays distance between staves" verticalHuggingPriority="750" fixedFrame="YES" mode="track" allowsEmptySelection="NO" autosizesCells="NO" translatesAutoresizingMaskIntoConstraints="NO" id="276">
+                        <rect key="frame" x="154" y="87" width="49" height="418"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <size key="cellSize" width="49" height="19"/>
+                        <size key="intercellSpacing" width="4" height="2"/>
+                        <textFieldCell key="prototype" selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" title="0.0" drawsBackground="YES" id="4582">
+                            <font key="font" metaFont="smallSystem"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                        <cells>
+                            <column>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" title="0.0" drawsBackground="YES" id="300">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="1" title="0.0" drawsBackground="YES" id="301">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="2" title="0.0" drawsBackground="YES" id="302">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="3" title="0.0" drawsBackground="YES" id="303">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="4" title="0.0" drawsBackground="YES" id="304">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="5" title="0.0" drawsBackground="YES" id="305">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="6" title="0.0" drawsBackground="YES" id="306">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="7" title="0.0" drawsBackground="YES" id="307">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="8" title="0.0" drawsBackground="YES" id="308">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="9" title="0.0" drawsBackground="YES" id="309">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="10" title="0.0" drawsBackground="YES" id="310">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="11" title="0.0" drawsBackground="YES" id="311">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="12" title="0.0" drawsBackground="YES" id="312">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="13" title="0.0" drawsBackground="YES" id="313">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="14" title="0.0" drawsBackground="YES" id="314">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="15" title="0.0" drawsBackground="YES" id="315">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="16" title="0.0" drawsBackground="YES" id="316">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="17" title="0.0" drawsBackground="YES" id="317">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="18" title="0.0" drawsBackground="YES" id="318">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" title="0.0" drawsBackground="YES" id="319">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                            </column>
+                        </cells>
+                    </matrix>
+                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="96" translatesAutoresizingMaskIntoConstraints="NO" id="321">
+                        <rect key="frame" x="114" y="515" width="100" height="16"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <textFieldCell key="cell" alignment="center" title="Staff #   Spacing" id="4563">
+                            <font key="font" size="12" name="Helvetica"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="96" translatesAutoresizingMaskIntoConstraints="NO" id="8274">
+                        <rect key="frame" x="215" y="515" width="100" height="16"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <textFieldCell key="cell" alignment="center" title="Staff #   Spacing" id="8277">
+                            <font key="font" size="12" name="Helvetica"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="96" translatesAutoresizingMaskIntoConstraints="NO" id="8275">
+                        <rect key="frame" x="317" y="515" width="100" height="16"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <textFieldCell key="cell" alignment="center" title="Staff #   Spacing" id="8276">
+                            <font key="font" size="12" name="Helvetica"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="23" translatesAutoresizingMaskIntoConstraints="NO" id="1873">
+                        <rect key="frame" x="125" y="74" width="27" height="441"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" id="4564">
+                            <font key="font" metaFont="system" size="17"/>
+                            <string key="title">20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40</string>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <matrix toolTip="Displays distance between staves" verticalHuggingPriority="750" fixedFrame="YES" mode="track" allowsEmptySelection="NO" autosizesCells="NO" translatesAutoresizingMaskIntoConstraints="NO" id="8226">
+                        <rect key="frame" x="256" y="87" width="49" height="418"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <size key="cellSize" width="49" height="19"/>
+                        <size key="intercellSpacing" width="4" height="2"/>
+                        <textFieldCell key="prototype" selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" title="0.0" drawsBackground="YES" id="8229">
+                            <font key="font" metaFont="smallSystem"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                        <cells>
+                            <column>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" title="0.0" drawsBackground="YES" id="8249">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="1" title="0.0" drawsBackground="YES" id="8248">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="2" title="0.0" drawsBackground="YES" id="8247">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="3" title="0.0" drawsBackground="YES" id="8246">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="4" title="0.0" drawsBackground="YES" id="8245">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="5" title="0.0" drawsBackground="YES" id="8244">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="6" title="0.0" drawsBackground="YES" id="8243">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="7" title="0.0" drawsBackground="YES" id="8242">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="8" title="0.0" drawsBackground="YES" id="8241">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="9" title="0.0" drawsBackground="YES" id="8240">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="10" title="0.0" drawsBackground="YES" id="8239">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="11" title="0.0" drawsBackground="YES" id="8238">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="12" title="0.0" drawsBackground="YES" id="8237">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="13" title="0.0" drawsBackground="YES" id="8236">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="14" title="0.0" drawsBackground="YES" id="8235">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="15" title="0.0" drawsBackground="YES" id="8234">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="16" title="0.0" drawsBackground="YES" id="8233">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="17" title="0.0" drawsBackground="YES" id="8232">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="18" title="0.0" drawsBackground="YES" id="8231">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" title="0.0" drawsBackground="YES" id="8230">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                            </column>
+                        </cells>
+                    </matrix>
+                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="23" translatesAutoresizingMaskIntoConstraints="NO" id="8227">
+                        <rect key="frame" x="227" y="69" width="27" height="446"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" id="8228">
+                            <font key="font" metaFont="system" size="17"/>
+                            <string key="title">40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60</string>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <matrix toolTip="Displays distance between staves" verticalHuggingPriority="750" fixedFrame="YES" mode="track" allowsEmptySelection="NO" autosizesCells="NO" translatesAutoresizingMaskIntoConstraints="NO" id="8250">
+                        <rect key="frame" x="357" y="87" width="49" height="418"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <size key="cellSize" width="49" height="19"/>
+                        <size key="intercellSpacing" width="4" height="2"/>
+                        <textFieldCell key="prototype" selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" title="0.0" drawsBackground="YES" id="8273">
+                            <font key="font" metaFont="smallSystem"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                        <cells>
+                            <column>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" title="0.0" drawsBackground="YES" id="8253">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="1" title="0.0" drawsBackground="YES" id="8254">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="2" title="0.0" drawsBackground="YES" id="8255">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="3" title="0.0" drawsBackground="YES" id="8256">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="4" title="0.0" drawsBackground="YES" id="8257">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="5" title="0.0" drawsBackground="YES" id="8258">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="6" title="0.0" drawsBackground="YES" id="8259">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="7" title="0.0" drawsBackground="YES" id="8260">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="8" title="0.0" drawsBackground="YES" id="8261">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="9" title="0.0" drawsBackground="YES" id="8262">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="10" title="0.0" drawsBackground="YES" id="8263">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="11" title="0.0" drawsBackground="YES" id="8264">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="12" title="0.0" drawsBackground="YES" id="8265">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="13" title="0.0" drawsBackground="YES" id="8266">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="14" title="0.0" drawsBackground="YES" id="8267">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="15" title="0.0" drawsBackground="YES" id="8268">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="16" title="0.0" drawsBackground="YES" id="8269">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="17" title="0.0" drawsBackground="YES" id="8270">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="18" title="0.0" drawsBackground="YES" id="8271">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                                <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" title="0.0" drawsBackground="YES" id="8272">
+                                    <font key="font" metaFont="smallSystem"/>
+                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                            </column>
+                        </cells>
+                    </matrix>
+                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="23" translatesAutoresizingMaskIntoConstraints="NO" id="8251">
+                        <rect key="frame" x="328" y="74" width="27" height="441"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" id="8252">
+                            <font key="font" metaFont="system" size="17"/>
+                            <string key="title">60
+61
+62
+63
+64
+65
+66
+67
+68
+69
+70
+71
+72
+73
+74
+75
+76
+77
+78
+79
+80</string>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="23" translatesAutoresizingMaskIntoConstraints="NO" id="1874">
+                        <rect key="frame" x="17" y="69" width="27" height="427"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" id="4565">
+                            <font key="font" metaFont="system" size="17"/>
+                            <string key="title">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20</string>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <matrix verticalHuggingPriority="750" fixedFrame="YES" mode="highlight" allowsEmptySelection="NO" autosizesCells="NO" translatesAutoresizingMaskIntoConstraints="NO" id="2008">
+                        <rect key="frame" x="289" y="56" width="13" height="14"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        <size key="cellSize" width="12" height="14"/>
+                        <size key="intercellSpacing" width="4" height="2"/>
+                        <buttonCell key="prototype" type="bevel" title="Cell" bezelStyle="regularSquare" image="tinyButton2" imagePosition="overlaps" alignment="center" alternateImage="tinyButtonH" continuous="YES" tag="-1" inset="2" id="4583">
+                            <behavior key="behavior" pushIn="YES" changeContents="YES" lightByContents="YES"/>
+                            <font key="font" metaFont="cellTitle"/>
+                        </buttonCell>
+                        <cells>
+                            <column>
+                                <buttonCell type="bevel" title="Cell" bezelStyle="regularSquare" image="tinyButton2" imagePosition="only" alignment="center" alternateImage="tinyButtonRedH" tag="130" inset="2" id="2006" customClass="RollingButtonCell">
+                                    <behavior key="behavior" pushIn="YES" changeContents="YES" lightByContents="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                            </column>
+                        </cells>
+                        <connections>
+                            <action selector="doHotButton:" target="-2" id="2015"/>
+                        </connections>
+                    </matrix>
+                    <matrix verticalHuggingPriority="750" fixedFrame="YES" mode="highlight" allowsEmptySelection="NO" autosizesCells="NO" translatesAutoresizingMaskIntoConstraints="NO" id="2011">
+                        <rect key="frame" x="289" y="24" width="13" height="14"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        <size key="cellSize" width="12" height="14"/>
+                        <size key="intercellSpacing" width="4" height="2"/>
+                        <buttonCell key="prototype" type="bevel" title="Cell" bezelStyle="regularSquare" image="tinyButton2" imagePosition="overlaps" alignment="center" alternateImage="tinyButtonH" continuous="YES" tag="-1" inset="2" id="4584">
+                            <behavior key="behavior" pushIn="YES" changeContents="YES" lightByContents="YES"/>
+                            <font key="font" metaFont="cellTitle"/>
+                        </buttonCell>
+                        <cells>
+                            <column>
+                                <buttonCell type="bevel" title="Cell" bezelStyle="regularSquare" image="tinyButton2" imagePosition="only" alignment="center" alternateImage="tinyButtonRedH" tag="131" inset="2" id="2010" customClass="RollingButtonCell">
+                                    <behavior key="behavior" pushIn="YES" changeContents="YES" lightByContents="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                            </column>
+                        </cells>
+                        <connections>
+                            <action selector="doHotButton:" target="-2" id="2014"/>
+                        </connections>
+                    </matrix>
+                </subviews>
+            </view>
+            <point key="canvasLocation" x="140" y="150"/>
+        </window>
+        <window title="Meter Map" allowsToolTipsWhenApplicationIsInactive="NO" autorecalculatesKeyViewLoop="NO" hidesOnDeactivate="YES" releasedWhenClosed="NO" visibleAtLaunch="NO" animationBehavior="default" id="1602" userLabel="meterMap" customClass="NSPanel">
+            <windowStyleMask key="styleMask" titled="YES" closable="YES" utility="YES"/>
+            <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
+            <rect key="contentRect" x="352" y="335" width="159" height="395"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="1728" height="1079"/>
+            <value key="minSize" type="size" width="150" height="113"/>
+            <view key="contentView" id="1603">
+                <rect key="frame" x="0.0" y="0.0" width="159" height="395"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="2213" customClass="BackgroundView">
+                        <rect key="frame" x="-7" y="-12" width="173" height="416"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <scrollView fixedFrame="YES" horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" hasHorizontalScroller="NO" usesPredominantAxisScrolling="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1629">
+                                <rect key="frame" x="25" y="119" width="123" height="268"/>
+                                <autoresizingMask key="autoresizingMask"/>
+                                <clipView key="contentView" id="LQ8-P4-F8L">
+                                    <rect key="frame" x="1" y="1" width="110" height="266"/>
+                                    <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                    <subviews>
+                                        <matrix toolTip="Set measure and time signature" verticalHuggingPriority="750" fixedFrame="YES" mode="track" allowsEmptySelection="NO" autosizesCells="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1699">
+                                            <rect key="frame" x="0.0" y="0.0" width="109" height="879"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                                            <size key="cellSize" width="35" height="21"/>
+                                            <size key="intercellSpacing" width="2" height="1"/>
+                                            <textFieldCell key="prototype" selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" title="Text" drawsBackground="YES" id="4586">
+                                                <font key="font" metaFont="smallSystem"/>
+                                                <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                            </textFieldCell>
+                                            <cells>
+                                                <column>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" title="0" drawsBackground="YES" id="1697">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.045679200439999998" blue="0.74273902179999995" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="3" title="0" drawsBackground="YES" id="1694">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.045679200439999998" blue="0.74273902179999995" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="6" title="0" drawsBackground="YES" id="1618">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="9" title="0" drawsBackground="YES" id="1684">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="12" title="0" drawsBackground="YES" id="1689">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="15" title="0" drawsBackground="YES" id="1687">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="18" title="0" drawsBackground="YES" id="1607">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="21" title="0" drawsBackground="YES" id="1667">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="24" title="0" drawsBackground="YES" id="1655">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="27" title="0" drawsBackground="YES" id="1627">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="30" title="0" drawsBackground="YES" id="1725">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="33" title="0" drawsBackground="YES" id="1701">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="36" title="0" drawsBackground="YES" id="1604">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="39" title="0" drawsBackground="YES" id="1712">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="42" title="0" drawsBackground="YES" id="1668">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="45" title="0" drawsBackground="YES" id="1658">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="48" title="0" drawsBackground="YES" id="1654">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="51" title="0" drawsBackground="YES" id="1663">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="54" title="0" drawsBackground="YES" id="1674">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="57" title="0" drawsBackground="YES" id="1608">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="60" title="0" drawsBackground="YES" id="1726">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="63" title="0" drawsBackground="YES" id="1669">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="66" title="0" drawsBackground="YES" id="1713">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="69" title="0" drawsBackground="YES" id="1642">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="72" title="0" drawsBackground="YES" id="1606">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="75" title="0" drawsBackground="YES" id="1622">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="78" title="0" drawsBackground="YES" id="1645">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="81" title="0" drawsBackground="YES" id="1704">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="84" title="0" drawsBackground="YES" id="1731">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="87" title="0" drawsBackground="YES" id="1728">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="90" title="0" drawsBackground="YES" id="1664">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="93" title="0" drawsBackground="YES" id="1715">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="96" title="0" drawsBackground="YES" id="1619">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="99" title="0" drawsBackground="YES" id="1620">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="102" title="0" drawsBackground="YES" id="1679">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="105" title="0" drawsBackground="YES" id="1657">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="108" title="0" drawsBackground="YES" id="1681">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="111" title="0" drawsBackground="YES" id="1727">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="114" title="0" drawsBackground="YES" id="1717">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="117" title="0" drawsBackground="YES" id="1690">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                </column>
+                                                <column>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="1" title="0" drawsBackground="YES" id="1615">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="4" title="0" drawsBackground="YES" id="1698">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="7" title="0" drawsBackground="YES" id="1636">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="10" title="0" drawsBackground="YES" id="1673">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="13" title="0" drawsBackground="YES" id="1662">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="16" title="0" drawsBackground="YES" id="1635">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="19" title="0" drawsBackground="YES" id="1653">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="22" title="0" drawsBackground="YES" id="1656">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="25" title="0" drawsBackground="YES" id="1693">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="28" title="0" drawsBackground="YES" id="1722">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="31" title="0" drawsBackground="YES" id="1672">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="34" title="0" drawsBackground="YES" id="1649">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="37" title="0" drawsBackground="YES" id="1639">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="40" title="0" drawsBackground="YES" id="1660">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="43" title="0" drawsBackground="YES" id="1637">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="46" title="0" drawsBackground="YES" id="1723">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="49" title="0" drawsBackground="YES" id="1631">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="52" title="0" drawsBackground="YES" id="1616">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="55" title="0" drawsBackground="YES" id="1700">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="58" title="0" drawsBackground="YES" id="1634">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="61" title="0" drawsBackground="YES" id="1678">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="64" title="0" drawsBackground="YES" id="1612">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="67" title="0" drawsBackground="YES" id="1623">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="70" title="0" drawsBackground="YES" id="1651">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="73" title="0" drawsBackground="YES" id="1692">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="76" title="0" drawsBackground="YES" id="1671">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="79" title="0" drawsBackground="YES" id="1640">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="82" title="0" drawsBackground="YES" id="1710">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="85" title="0" drawsBackground="YES" id="1650">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="88" title="0" drawsBackground="YES" id="1706">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="91" title="0" drawsBackground="YES" id="1695">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="94" title="0" drawsBackground="YES" id="1716">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="97" title="0" drawsBackground="YES" id="1730">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="100" title="0" drawsBackground="YES" id="1711">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="103" title="0" drawsBackground="YES" id="1624">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="106" title="0" drawsBackground="YES" id="1659">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="109" title="0" drawsBackground="YES" id="1652">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="112" title="0" drawsBackground="YES" id="1632">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="115" title="0" drawsBackground="YES" id="1688">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="118" title="0" drawsBackground="YES" id="1646">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                </column>
+                                                <column>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="2" title="0" drawsBackground="YES" id="1644">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="5" title="0" drawsBackground="YES" id="1677">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="8" title="0" drawsBackground="YES" id="1641">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="11" title="0" drawsBackground="YES" id="1682">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="14" title="0" drawsBackground="YES" id="1670">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="17" title="0" drawsBackground="YES" id="1643">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="20" title="0" drawsBackground="YES" id="1605">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="23" title="0" drawsBackground="YES" id="1729">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="26" title="0" drawsBackground="YES" id="1626">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="29" title="0" drawsBackground="YES" id="1696">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="32" title="0" drawsBackground="YES" id="1611">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="35" title="0" drawsBackground="YES" id="1614">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="38" title="0" drawsBackground="YES" id="1628">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="41" title="0" drawsBackground="YES" id="1661">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="44" title="0" drawsBackground="YES" id="1630">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="47" title="0" drawsBackground="YES" id="1703">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="50" title="0" drawsBackground="YES" id="1691">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="53" title="0" drawsBackground="YES" id="1609">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="56" title="0" drawsBackground="YES" id="1720">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="59" title="0" drawsBackground="YES" id="1680">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="62" title="0" drawsBackground="YES" id="1638">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="65" title="0" drawsBackground="YES" id="1685">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="68" title="0" drawsBackground="YES" id="1705">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="71" title="0" drawsBackground="YES" id="1625">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="74" title="0" drawsBackground="YES" id="1648">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="77" title="0" drawsBackground="YES" id="1708">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="80" title="0" drawsBackground="YES" id="1633">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="83" title="0" drawsBackground="YES" id="1714">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="86" title="0" drawsBackground="YES" id="1683">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="89" title="0" drawsBackground="YES" id="1617">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="92" title="0" drawsBackground="YES" id="1665">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="95" title="0" drawsBackground="YES" id="1647">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="98" title="0" drawsBackground="YES" id="1666">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="101" title="0" drawsBackground="YES" id="1686">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="104" title="0" drawsBackground="YES" id="1721">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="107" title="0" drawsBackground="YES" id="1610">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="110" title="0" drawsBackground="YES" id="1719">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="113" title="0" drawsBackground="YES" id="1676">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="116" title="0" drawsBackground="YES" id="1718">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                    <textFieldCell selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" tag="119" title="0" drawsBackground="YES" id="1707">
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                    </textFieldCell>
+                                                </column>
+                                            </cells>
+                                        </matrix>
+                                    </subviews>
+                                </clipView>
+                                <scroller key="horizontalScroller" hidden="YES" verticalHuggingPriority="750" doubleValue="0.29357796907424927" controlSize="small" horizontal="YES" id="4592">
+                                    <rect key="frame" x="-100" y="-100" width="109" height="15"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                </scroller>
+                                <scroller key="verticalScroller" verticalHuggingPriority="750" controlSize="small" horizontal="NO" id="4591">
+                                    <rect key="frame" x="111" y="1" width="11" height="266"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                </scroller>
+                            </scrollView>
+                        </subviews>
+                    </customView>
+                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="43" translatesAutoresizingMaskIntoConstraints="NO" id="1613">
+                        <rect key="frame" x="44" y="371" width="47" height="23"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <textFieldCell key="cell" alignment="center" title="num" id="4568">
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <button toolTip="Click to make time signatures invisible" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1621">
+                        <rect key="frame" x="3" y="46" width="147" height="26"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <buttonCell key="cell" type="check" title="Hide Time Signatures" imagePosition="right" alignment="right" inset="2" id="4569">
+                            <behavior key="behavior" pushIn="YES" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                            <font key="font" metaFont="smallSystem"/>
+                        </buttonCell>
+                    </button>
+                    <button fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1675">
+                        <rect key="frame" x="18" y="78" width="124" height="21"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <buttonCell key="cell" type="square" title="Clear All Settings" bezelStyle="shadowlessSquare" alignment="center" borderStyle="border" inset="2" id="4570">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="system" size="10"/>
+                        </buttonCell>
+                        <connections>
+                            <action selector="clearMeterForm:" target="-2" id="1872"/>
+                        </connections>
+                    </button>
+                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="41" translatesAutoresizingMaskIntoConstraints="NO" id="1709">
+                        <rect key="frame" x="11" y="377" width="45" height="17"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <textFieldCell key="cell" alignment="center" title="mm" id="4571">
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" red="0.0" green="0.052662301809999999" blue="0.57918500900000003" alpha="1" colorSpace="calibratedRGB"/>
+                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="62" translatesAutoresizingMaskIntoConstraints="NO" id="1724">
+                        <rect key="frame" x="79" y="372" width="66" height="22"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <textFieldCell key="cell" alignment="center" title="denom" id="4572">
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1866">
+                        <rect key="frame" x="-1" y="9" width="160" height="32"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <buttonCell key="cell" type="push" title="Create These Meters" bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="4573">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="cellTitle"/>
+                        </buttonCell>
+                        <connections>
+                            <action selector="createMeters:" target="-2" id="1871"/>
+                        </connections>
+                    </button>
+                </subviews>
+            </view>
+            <point key="canvasLocation" x="140" y="712"/>
+        </window>
+    </objects>
+    <resources>
+        <image name="tinyButton2" width="6" height="6"/>
+        <image name="tinyButtonH" width="6" height="6"/>
+        <image name="tinyButtonRedH" width="6" height="6"/>
+    </resources>
+</document>

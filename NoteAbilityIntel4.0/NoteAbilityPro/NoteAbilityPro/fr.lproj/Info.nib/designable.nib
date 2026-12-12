@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="20037" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES">
+    <dependencies>
+        <deployment identifier="macosx"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="20037"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <customObject id="-2" userLabel="File's Owner" customClass="Controller">
+            <connections>
+                <outlet property="bitSizeOutlet" destination="4l3-gd-vEE" id="zk7-gz-7do"/>
+                <outlet property="fileVersionOutlet" destination="7i8-Aq-XdY" id="frg-Jk-F0K"/>
+                <outlet property="infoPanel" destination="17" id="21"/>
+                <outlet property="infoVersionOutlet" destination="49" id="75"/>
+                <outlet property="loadingOutlet" destination="62" id="63"/>
+                <outlet property="ownerOutlet" destination="6" id="58"/>
+                <outlet property="serialOutlet" destination="60" id="61"/>
+            </connections>
+        </customObject>
+        <customObject id="-1" userLabel="First Responder" customClass="FirstResponder"/>
+        <customObject id="-3" userLabel="Application" customClass="NSObject"/>
+        <window title="NoteAbility Info" allowsToolTipsWhenApplicationIsInactive="NO" autorecalculatesKeyViewLoop="NO" restorable="NO" hidesOnDeactivate="YES" releasedWhenClosed="NO" visibleAtLaunch="NO" animationBehavior="default" id="17" userLabel="InfoPanel" customClass="NSPanel">
+            <windowStyleMask key="styleMask" titled="YES" closable="YES" utility="YES"/>
+            <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
+            <rect key="contentRect" x="405" y="560" width="616" height="396"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="1728" height="1079"/>
+            <value key="minSize" type="size" width="618" height="397"/>
+            <value key="maxSize" type="size" width="618" height="397"/>
+            <view key="contentView" id="15">
+                <rect key="frame" x="0.0" y="0.0" width="616" height="396"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <imageView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="76">
+                        <rect key="frame" x="0.0" y="0.0" width="616" height="396"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                        <imageCell key="cell" refusesFirstResponder="YES" alignment="left" image="splash2" id="77"/>
+                    </imageView>
+                    <textField verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="81">
+                        <rect key="frame" x="237" y="362" width="120" height="17"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                        <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" sendsActionOnEndEditing="YES" title="Version française" id="82">
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="6">
+                        <rect key="frame" x="28" y="291" width="328" height="23"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <textFieldCell key="cell" state="on" alignment="left" title="Unregistered" id="67">
+                            <font key="font" size="18" name="Helvetica-Light"/>
+                            <color key="textColor" red="0.094117656349999995" green="0.26666668059999998" blue="0.43921571970000001" alpha="1" colorSpace="deviceRGB"/>
+                            <color key="backgroundColor" red="0.79370599990000001" green="0.77984833720000002" blue="0.79024159910000003" alpha="1" colorSpace="calibratedRGB"/>
+                        </textFieldCell>
+                    </textField>
+                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="49">
+                        <rect key="frame" x="28" y="352" width="162" height="23"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="left" title="Version 2.480" id="69">
+                            <font key="font" size="18" name="Helvetica-Light"/>
+                            <color key="textColor" red="0.31935715679999999" green="0.31147179009999998" blue="0.31147179009999998" alpha="1" colorSpace="calibratedRGB"/>
+                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="78">
+                        <rect key="frame" x="28" y="313" width="106" height="23"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <textFieldCell key="cell" enabled="NO" state="on" alignment="left" title="Serial No:" id="79">
+                            <font key="font" size="18" name="Helvetica-Light"/>
+                            <color key="textColor" red="0.31935715679999999" green="0.31147179009999998" blue="0.31147179009999998" alpha="1" colorSpace="calibratedRGB"/>
+                            <color key="backgroundColor" red="0.70433300730000004" green="0.59500598910000002" blue="0.79370599990000001" alpha="1" colorSpace="calibratedRGB"/>
+                        </textFieldCell>
+                    </textField>
+                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="62">
+                        <rect key="frame" x="210" y="22" width="197" height="17"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <textFieldCell key="cell" enabled="NO" state="on" alignment="left" id="72">
+                            <font key="font" size="12" name="Helvetica-Light"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
+                        </textFieldCell>
+                    </textField>
+                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="4l3-gd-vEE">
+                        <rect key="frame" x="458" y="358" width="140" height="23"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <textFieldCell key="cell" state="on" alignment="right" title="Version 64-bit  " id="oqg-Z6-M2V">
+                            <font key="font" size="18" name="Helvetica"/>
+                            <color key="textColor" red="0.13219223769999999" green="0.21737329229999999" blue="0.71468183289999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            <color key="backgroundColor" red="0.79370599990000001" green="0.77984833720000002" blue="0.79024159910000003" alpha="1" colorSpace="calibratedRGB"/>
+                            <connections>
+                                <binding destination="-2" name="displayPatternValue1" keyPath="self.bitSizeOutlet" id="oLm-bM-hcs">
+                                    <dictionary key="options">
+                                        <string key="NSDisplayPattern">%{value1}@</string>
+                                    </dictionary>
+                                </binding>
+                            </connections>
+                        </textFieldCell>
+                    </textField>
+                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="7i8-Aq-XdY">
+                        <rect key="frame" x="28" y="339" width="192" height="14"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <textFieldCell key="cell" state="on" alignment="left" title="File Version: 100" id="ksO-Si-0Aj">
+                            <font key="font" size="14" name="Helvetica-Light"/>
+                            <color key="textColor" red="0.31935715679999999" green="0.31147179009999998" blue="0.31147179009999998" alpha="1" colorSpace="custom" customColorSpace="calibratedRGB"/>
+                            <color key="backgroundColor" red="0.79370599990000001" green="0.77984833720000002" blue="0.79024159910000003" alpha="1" colorSpace="calibratedRGB"/>
+                        </textFieldCell>
+                    </textField>
+                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="60">
+                        <rect key="frame" x="112" y="313" width="101" height="23"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <textFieldCell key="cell" enabled="NO" state="on" alignment="left" id="71">
+                            <numberFormatter key="formatter" formatterBehavior="default10_4" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="0" maximumIntegerDigits="42" id="80"/>
+                            <font key="font" size="18" name="Helvetica-Light"/>
+                            <color key="textColor" red="0.31935715679999999" green="0.31147179009999998" blue="0.31147179009999998" alpha="1" colorSpace="calibratedRGB"/>
+                            <color key="backgroundColor" red="0.70433300730000004" green="0.59500598910000002" blue="0.79370599990000001" alpha="1" colorSpace="calibratedRGB"/>
+                        </textFieldCell>
+                    </textField>
+                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="HLP-d5-omT">
+                        <rect key="frame" x="345" y="329" width="253" height="28"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <textFieldCell key="cell" state="on" alignment="right" title="pour les processeurs Intel et Silicon" id="ePp-fc-T2k">
+                            <font key="font" size="13" name="Helvetica"/>
+                            <color key="textColor" red="0.13219223769999999" green="0.21737329229999999" blue="0.71468183289999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            <color key="backgroundColor" red="0.79370599990000001" green="0.77984833720000002" blue="0.79024159910000003" alpha="1" colorSpace="calibratedRGB"/>
+                        </textFieldCell>
+                    </textField>
+                </subviews>
+            </view>
+            <point key="canvasLocation" x="141" y="150"/>
+        </window>
+    </objects>
+    <resources>
+        <image name="splash2" width="616" height="396"/>
+    </resources>
+</document>

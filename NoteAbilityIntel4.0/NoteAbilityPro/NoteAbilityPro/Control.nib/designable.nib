@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="20037" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES">
+    <dependencies>
+        <deployment identifier="macosx"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="20037"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <customObject id="-2" userLabel="File's Owner" customClass="NAApp">
+            <connections>
+                <outlet property="controlInspectorView" destination="533" id="595"/>
+                <outlet property="controlMenuOutlet" destination="699" id="732"/>
+                <outlet property="controlPanel" destination="528" id="594"/>
+                <outlet property="editInspectorView" destination="740" id="772"/>
+                <outlet property="editMenuOutlet" destination="744" id="804"/>
+                <outlet property="editPanel" destination="746" id="773"/>
+                <outlet property="musicPresets" destination="817" id="823"/>
+                <outlet property="scorePresets" destination="812" id="824"/>
+            </connections>
+        </customObject>
+        <customObject id="-1" userLabel="First Responder" customClass="FirstResponder"/>
+        <customObject id="-3" userLabel="Application" customClass="NSObject"/>
+        <window title="Music Images" allowsToolTipsWhenApplicationIsInactive="NO" autorecalculatesKeyViewLoop="NO" deferred="NO" hidesOnDeactivate="YES" releasedWhenClosed="NO" visibleAtLaunch="NO" animationBehavior="default" id="528" userLabel="MUSIC IMAGES" customClass="NSPanel">
+            <windowStyleMask key="styleMask" titled="YES" closable="YES" miniaturizable="YES"/>
+            <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
+            <rect key="contentRect" x="869" y="660" width="263" height="161"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="1728" height="1079"/>
+            <value key="minSize" type="size" width="263" height="160"/>
+            <value key="maxSize" type="size" width="264" height="161"/>
+            <view key="contentView" id="535">
+                <rect key="frame" x="0.0" y="0.0" width="263" height="161"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="533" customClass="InspectorView">
+                        <rect key="frame" x="-1" y="-1" width="264" height="136"/>
+                        <autoresizingMask key="autoresizingMask" heightSizable="YES"/>
+                        <connections>
+                            <outlet property="collapseButton" destination="540" id="827"/>
+                            <outlet property="controlMenu" destination="699" id="774"/>
+                        </connections>
+                    </customView>
+                    <button verticalHuggingPriority="750" fixedFrame="YES" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="540">
+                        <rect key="frame" x="232" y="136" width="24" height="24"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                        <buttonCell key="cell" type="smallSquare" bezelStyle="smallSquare" image="collapseUp" imagePosition="only" alignment="center" alternateImage="collapseDown" controlSize="small" borderStyle="border" inset="2" id="832">
+                            <behavior key="behavior" pushIn="YES" changeContents="YES" lightByContents="YES"/>
+                            <font key="font" metaFont="smallSystem"/>
+                        </buttonCell>
+                        <connections>
+                            <action selector="collapse:" target="533" id="776"/>
+                        </connections>
+                    </button>
+                    <popUpButton verticalHuggingPriority="750" fixedFrame="YES" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="699">
+                        <rect key="frame" x="2" y="137" width="119" height="22"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                        <popUpButtonCell key="cell" type="push" title="Available Panes" bezelStyle="rounded" alignment="left" controlSize="small" lineBreakMode="clipping" borderStyle="borderAndBezel" inset="2" pullsDown="YES" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="701" id="833">
+                            <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="label"/>
+                            <menu key="menu" title="OtherViews" id="705">
+                                <items>
+                                    <menuItem title="Available Panes" hidden="YES" id="701"/>
+                                    <menuItem title="Playback Controls" id="711">
+                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                    </menuItem>
+                                    <menuItem title="Image Attributes" tag="1" id="709">
+                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                    </menuItem>
+                                    <menuItem title="Note Attributes" tag="2" id="698">
+                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                    </menuItem>
+                                    <menuItem title="Accidentals, Articulations, Ties" tag="3" id="706">
+                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                    </menuItem>
+                                    <menuItem title="Graphics &amp; Lines" tag="4" id="700">
+                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                    </menuItem>
+                                    <menuItem title="Symbols &amp; Glissandi" tag="5" id="710">
+                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                    </menuItem>
+                                    <menuItem title="Lyrics" tag="6" id="739">
+                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                    </menuItem>
+                                    <menuItem title="Performance Settings" tag="7" id="735">
+                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                    </menuItem>
+                                    <menuItem title="Beams, Tremolo Beams, Tremolo" tag="8" id="736">
+                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                    </menuItem>
+                                </items>
+                            </menu>
+                        </popUpButtonCell>
+                        <connections>
+                            <action selector="doClick:" target="533" id="733"/>
+                        </connections>
+                    </popUpButton>
+                    <button verticalHuggingPriority="750" fixedFrame="YES" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="730">
+                        <rect key="frame" x="204" y="136" width="24" height="24"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                        <buttonCell key="cell" type="smallSquare" bezelStyle="smallSquare" image="home" imagePosition="only" alignment="center" controlSize="small" borderStyle="border" inset="2" id="834">
+                            <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="smallSystem"/>
+                        </buttonCell>
+                        <connections>
+                            <action selector="goHome:" target="533" id="731"/>
+                        </connections>
+                    </button>
+                    <matrix toolTip="Click to load preset / Shift-click to store preset" verticalHuggingPriority="750" fixedFrame="YES" autosizesCells="NO" translatesAutoresizingMaskIntoConstraints="NO" id="817">
+                        <rect key="frame" x="122" y="136" width="76" height="23"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        <size key="cellSize" width="16" height="23"/>
+                        <size key="intercellSpacing" width="-1" height="-3"/>
+                        <buttonCell key="prototype" type="squareTextured" title="1" bezelStyle="texturedSquare" alignment="center" borderStyle="border" tag="-1" inset="2" id="838">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="system"/>
+                        </buttonCell>
+                        <cells>
+                            <column>
+                                <buttonCell type="smallSquare" title="1" bezelStyle="smallSquare" alignment="center" controlSize="small" borderStyle="border" inset="2" id="818">
+                                    <behavior key="behavior" lightByBackground="YES" lightByGray="YES" changeBackground="YES" changeGray="YES"/>
+                                    <font key="font" metaFont="smallSystem"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="smallSquare" title="2" bezelStyle="smallSquare" alignment="center" controlSize="small" borderStyle="border" tag="1" inset="2" id="821">
+                                    <behavior key="behavior" lightByBackground="YES" lightByGray="YES" changeBackground="YES" changeGray="YES"/>
+                                    <font key="font" metaFont="smallSystem"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="smallSquare" title="3" bezelStyle="smallSquare" alignment="center" controlSize="small" borderStyle="border" tag="2" inset="2" id="819">
+                                    <behavior key="behavior" lightByBackground="YES" lightByGray="YES" changeBackground="YES" changeGray="YES"/>
+                                    <font key="font" metaFont="smallSystem"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="smallSquare" title="4" bezelStyle="smallSquare" alignment="center" controlSize="small" borderStyle="border" tag="3" inset="2" id="820">
+                                    <behavior key="behavior" lightByBackground="YES" lightByGray="YES" changeBackground="YES" changeGray="YES"/>
+                                    <font key="font" metaFont="smallSystem"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="smallSquare" title="5" bezelStyle="smallSquare" alignment="center" borderStyle="border" tag="4" inset="2" id="822">
+                                    <behavior key="behavior" lightByBackground="YES" lightByGray="YES" changeBackground="YES" changeGray="YES"/>
+                                    <font key="font" metaFont="smallSystem"/>
+                                </buttonCell>
+                            </column>
+                        </cells>
+                        <connections>
+                            <action selector="musicImagesPreset:" target="-2" id="825"/>
+                        </connections>
+                    </matrix>
+                </subviews>
+            </view>
+            <point key="canvasLocation" x="140" y="150"/>
+        </window>
+        <window title="Score Structure" allowsToolTipsWhenApplicationIsInactive="NO" autorecalculatesKeyViewLoop="NO" deferred="NO" hidesOnDeactivate="YES" releasedWhenClosed="NO" visibleAtLaunch="NO" animationBehavior="default" id="746" userLabel="SCORE STRUCTURE" customClass="NSPanel">
+            <windowStyleMask key="styleMask" titled="YES" closable="YES" miniaturizable="YES"/>
+            <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
+            <rect key="contentRect" x="872" y="459" width="263" height="161"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="1728" height="1079"/>
+            <value key="minSize" type="size" width="263" height="160"/>
+            <value key="maxSize" type="size" width="264" height="161"/>
+            <view key="contentView" id="758">
+                <rect key="frame" x="0.0" y="0.0" width="263" height="161"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="740" customClass="InspectorView">
+                        <rect key="frame" x="-1" y="-1" width="264" height="136"/>
+                        <autoresizingMask key="autoresizingMask" heightSizable="YES"/>
+                        <connections>
+                            <outlet property="collapseButton" destination="759" id="828"/>
+                            <outlet property="controlMenu" destination="744" id="775"/>
+                        </connections>
+                    </customView>
+                    <button verticalHuggingPriority="750" fixedFrame="YES" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="759">
+                        <rect key="frame" x="232" y="136" width="24" height="24"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                        <buttonCell key="cell" type="smallSquare" bezelStyle="smallSquare" image="collapseUp" imagePosition="only" alignment="center" alternateImage="collapseDown" controlSize="small" borderStyle="border" inset="2" id="836">
+                            <behavior key="behavior" pushIn="YES" changeContents="YES" lightByContents="YES"/>
+                            <font key="font" metaFont="smallSystem"/>
+                        </buttonCell>
+                        <connections>
+                            <action selector="collapse:" target="740" id="777"/>
+                        </connections>
+                    </button>
+                    <popUpButton verticalHuggingPriority="750" fixedFrame="YES" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="744">
+                        <rect key="frame" x="3" y="137" width="119" height="22"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                        <popUpButtonCell key="cell" type="push" title="Available Panes" bezelStyle="rounded" alignment="left" controlSize="small" lineBreakMode="clipping" borderStyle="borderAndBezel" inset="2" pullsDown="YES" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="755" id="835">
+                            <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="label"/>
+                            <menu key="menu" title="OtherViews" id="741">
+                                <items>
+                                    <menuItem title="Available Panes" hidden="YES" id="755"/>
+                                    <menuItem title="Time Signatures" id="761"/>
+                                    <menuItem title="Clefs &amp; Keys" tag="1" id="764"/>
+                                    <menuItem title="Barlines &amp; Braces" tag="2" id="809">
+                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                    </menuItem>
+                                    <menuItem title="Measure/Page Numbers" tag="3" id="810">
+                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                    </menuItem>
+                                    <menuItem title="Staff Hide / Show / Spacing" tag="4" id="754"/>
+                                    <menuItem title="Staff Attributes" tag="5" id="760"/>
+                                    <menuItem title="Measures &amp; Systems On Page" tag="6" id="749"/>
+                                    <menuItem title="Transpose/Shift Images" tag="7" id="778"/>
+                                    <menuItem title="Edit Filter / Delete pages" tag="8" id="748"/>
+                                    <menuItem title="Panel &amp; Edit buttons" tag="9" id="785"/>
+                                </items>
+                            </menu>
+                        </popUpButtonCell>
+                        <connections>
+                            <action selector="doClick:" target="740" id="765"/>
+                        </connections>
+                    </popUpButton>
+                    <button verticalHuggingPriority="750" fixedFrame="YES" tag="1" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="781">
+                        <rect key="frame" x="204" y="136" width="24" height="24"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                        <buttonCell key="cell" type="smallSquare" bezelStyle="smallSquare" image="home" imagePosition="only" alignment="center" controlSize="small" borderStyle="border" tag="1" inset="2" id="837">
+                            <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="smallSystem"/>
+                        </buttonCell>
+                        <connections>
+                            <action selector="goHome:" target="740" id="782"/>
+                        </connections>
+                    </button>
+                    <matrix toolTip="Click to load preset / Shift-click to store preset" verticalHuggingPriority="750" fixedFrame="YES" autosizesCells="NO" translatesAutoresizingMaskIntoConstraints="NO" id="812">
+                        <rect key="frame" x="122" y="136" width="76" height="22"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        <size key="cellSize" width="16" height="22"/>
+                        <size key="intercellSpacing" width="-1" height="-3"/>
+                        <buttonCell key="prototype" type="squareTextured" title="1" bezelStyle="texturedSquare" alignment="center" borderStyle="border" tag="-1" inset="2" id="839">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="system"/>
+                        </buttonCell>
+                        <cells>
+                            <column>
+                                <buttonCell type="smallSquare" title="1" bezelStyle="smallSquare" alignment="center" controlSize="small" borderStyle="border" inset="2" id="811">
+                                    <behavior key="behavior" lightByBackground="YES" lightByGray="YES" changeBackground="YES" changeGray="YES"/>
+                                    <font key="font" metaFont="smallSystem"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="smallSquare" title="2" bezelStyle="smallSquare" alignment="center" controlSize="small" borderStyle="border" tag="1" inset="2" id="813">
+                                    <behavior key="behavior" lightByBackground="YES" lightByGray="YES" changeBackground="YES" changeGray="YES"/>
+                                    <font key="font" metaFont="smallSystem"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="smallSquare" title="3" bezelStyle="smallSquare" alignment="center" controlSize="small" borderStyle="border" tag="2" inset="2" id="814">
+                                    <behavior key="behavior" lightByBackground="YES" lightByGray="YES" changeBackground="YES" changeGray="YES"/>
+                                    <font key="font" metaFont="smallSystem"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="smallSquare" title="4" bezelStyle="smallSquare" alignment="center" controlSize="small" borderStyle="border" tag="3" inset="2" id="815">
+                                    <behavior key="behavior" lightByBackground="YES" lightByGray="YES" changeBackground="YES" changeGray="YES"/>
+                                    <font key="font" metaFont="smallSystem"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="smallSquare" title="5" bezelStyle="smallSquare" alignment="center" controlSize="small" borderStyle="border" tag="4" inset="2" id="816">
+                                    <behavior key="behavior" lightByBackground="YES" lightByGray="YES" changeBackground="YES" changeGray="YES"/>
+                                    <font key="font" metaFont="smallSystem"/>
+                                </buttonCell>
+                            </column>
+                        </cells>
+                        <connections>
+                            <action selector="scoreStructurePreset:" target="-2" id="826"/>
+                        </connections>
+                    </matrix>
+                </subviews>
+            </view>
+            <point key="canvasLocation" x="140" y="406"/>
+        </window>
+    </objects>
+    <resources>
+        <image name="collapseDown" width="14" height="12"/>
+        <image name="collapseUp" width="14" height="12"/>
+        <image name="home" width="20" height="20"/>
+    </resources>
+</document>

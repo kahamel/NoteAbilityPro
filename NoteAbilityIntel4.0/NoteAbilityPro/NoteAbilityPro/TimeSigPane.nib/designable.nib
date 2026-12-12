@@ -1,0 +1,1309 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="32700.99.1234" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES">
+    <dependencies>
+        <deployment identifier="macosx"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="22690"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <customObject id="-2" userLabel="File's Owner" customClass="Controller">
+            <connections>
+                <outlet property="allInstancesOutlet" destination="1084" id="1089"/>
+                <outlet property="beatGroupView" destination="973" id="1088"/>
+                <outlet property="changeSpineOutlet" destination="614" id="628"/>
+                <outlet property="mtsViewOutlet" destination="630" id="711"/>
+                <outlet property="pMShouldExclude" destination="691" id="714"/>
+                <outlet property="pMTSView" destination="695" id="713"/>
+                <outlet property="tSAdjustOutlet" destination="602" id="620"/>
+                <outlet property="tSBeamOutlet" destination="615" id="621"/>
+                <outlet property="tSThisMeasureOutlet" destination="597" id="618"/>
+                <outlet property="tSToMeasureOutlet" destination="364" id="619"/>
+                <outlet property="tSViewOutlet" destination="587" id="622"/>
+                <outlet property="timeSigSubview" destination="135" id="623"/>
+            </connections>
+        </customObject>
+        <customObject id="-1" userLabel="First Responder" customClass="FirstResponder"/>
+        <customObject id="-3" userLabel="Application" customClass="NSObject"/>
+        <window title="Panel" allowsToolTipsWhenApplicationIsInactive="NO" autorecalculatesKeyViewLoop="NO" releasedWhenClosed="NO" visibleAtLaunch="NO" animationBehavior="default" id="5" userLabel="Panel" customClass="NSPanel">
+            <windowStyleMask key="styleMask" titled="YES" closable="YES"/>
+            <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
+            <rect key="contentRect" x="381" y="516" width="481" height="349"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="1728" height="1079"/>
+            <value key="minSize" type="size" width="213" height="107"/>
+            <view key="contentView" id="6">
+                <rect key="frame" x="0.0" y="0.0" width="481" height="349"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <box fixedFrame="YES" boxType="oldStyle" borderType="none" title="Title" titlePosition="noTitle" translatesAutoresizingMaskIntoConstraints="NO" id="135" customClass="TaggedBox">
+                        <rect key="frame" x="94" y="125" width="264" height="166"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <view key="contentView" id="Zkm-3n-Kcb">
+                            <rect key="frame" x="0.0" y="0.0" width="264" height="166"/>
+                            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                            <subviews>
+                                <tabView fixedFrame="YES" controlSize="small" type="noTabsBezelBorder" translatesAutoresizingMaskIntoConstraints="NO" id="157">
+                                    <rect key="frame" x="-11" y="-18" width="280" height="169"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                    <tabViewItems>
+                                        <tabViewItem label="Time" identifier="1" id="95">
+                                            <view key="view" id="155">
+                                                <rect key="frame" x="10" y="7" width="260" height="149"/>
+                                                <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                <subviews>
+                                                    <button toolTip="Change the time signatures as indicated" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="612">
+                                                        <rect key="frame" x="105" y="8" width="160" height="32"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <buttonCell key="cell" type="push" title="Change Time Signature" bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="1255">
+                                                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                            <font key="font" metaFont="smallSystem"/>
+                                                        </buttonCell>
+                                                        <connections>
+                                                            <action selector="doTimeSignature:" target="-2" id="625"/>
+                                                        </connections>
+                                                    </button>
+                                                    <matrix verticalHuggingPriority="750" fixedFrame="YES" mode="highlight" allowsEmptySelection="NO" autosizesCells="NO" translatesAutoresizingMaskIntoConstraints="NO" id="354">
+                                                        <rect key="frame" x="111" y="22" width="16" height="16"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                        <size key="cellSize" width="16" height="16"/>
+                                                        <size key="intercellSpacing" width="4" height="2"/>
+                                                        <buttonCell key="prototype" type="bevel" title="Cell" bezelStyle="regularSquare" image="tinyButton2" imagePosition="overlaps" alignment="center" alternateImage="tinyButtonH" continuous="YES" tag="-1" inset="2" id="1306">
+                                                            <behavior key="behavior" pushIn="YES" changeContents="YES" lightByContents="YES"/>
+                                                            <font key="font" metaFont="cellTitle"/>
+                                                        </buttonCell>
+                                                        <cells>
+                                                            <column>
+                                                                <buttonCell type="bevel" title="Cell" bezelStyle="regularSquare" image="tinyButton2" imagePosition="only" alignment="center" alternateImage="tinyButtonRedH" tag="48" inset="2" id="356" customClass="RollingButtonCell">
+                                                                    <behavior key="behavior" pushIn="YES" changeContents="YES" lightByContents="YES"/>
+                                                                    <font key="font" metaFont="cellTitle"/>
+                                                                </buttonCell>
+                                                            </column>
+                                                        </cells>
+                                                        <connections>
+                                                            <action selector="doHotButton:" target="-2" id="372"/>
+                                                        </connections>
+                                                    </matrix>
+                                                    <textField focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="364">
+                                                        <rect key="frame" x="108" y="92" width="45" height="20"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" title="1" bezelStyle="round" id="1250">
+                                                            <font key="font" metaFont="label"/>
+                                                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                    <slider toolTip="Set new denominator" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="586">
+                                                        <rect key="frame" x="160" y="94" width="47" height="17"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <sliderCell key="cell" controlSize="small" continuous="YES" alignment="left" maxValue="5" doubleValue="2" tickMarkPosition="below" numberOfTickMarks="6" allowsTickMarkValuesOnly="YES" sliderType="linear" id="1252">
+                                                            <font key="font" size="12" name="Helvetica"/>
+                                                        </sliderCell>
+                                                        <connections>
+                                                            <action selector="drawTS:" target="587" id="595"/>
+                                                        </connections>
+                                                    </slider>
+                                                    <customView toolTip="Displays time signature" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="587" customClass="TSView">
+                                                        <rect key="frame" x="208" y="86" width="51" height="62"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <connections>
+                                                            <outlet property="denomSlider1" destination="586" id="593"/>
+                                                            <outlet property="denominatorOutlet" destination="586" id="596"/>
+                                                            <outlet property="numSlider1" destination="585" id="594"/>
+                                                            <outlet property="numeratorOutlet" destination="585" id="589"/>
+                                                        </connections>
+                                                    </customView>
+                                                    <matrix toolTip="Set which measures have a new time signature" verticalHuggingPriority="750" fixedFrame="YES" allowsEmptySelection="NO" translatesAutoresizingMaskIntoConstraints="NO" id="597">
+                                                        <rect key="frame" x="3" y="96" width="125" height="47"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                        <size key="cellSize" width="125" height="15"/>
+                                                        <size key="intercellSpacing" width="0.0" height="1"/>
+                                                        <buttonCell key="prototype" type="radio" title="Radio" imagePosition="left" alignment="left" inset="2" id="1307">
+                                                            <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                                            <font key="font" metaFont="label"/>
+                                                        </buttonCell>
+                                                        <cells>
+                                                            <column>
+                                                                <buttonCell type="radio" title="This Measure Only" imagePosition="left" alignment="left" controlSize="small" state="on" inset="2" id="599">
+                                                                    <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                                                    <font key="font" metaFont="label"/>
+                                                                </buttonCell>
+                                                                <buttonCell type="radio" title="This Measure To End" imagePosition="left" alignment="left" controlSize="small" tag="1" inset="2" id="600">
+                                                                    <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                                                    <font key="font" metaFont="label"/>
+                                                                </buttonCell>
+                                                                <buttonCell type="radio" title="This Measure To:" bezelStyle="regularSquare" imagePosition="left" alignment="left" controlSize="small" tag="2" inset="2" id="598">
+                                                                    <behavior key="behavior" pushIn="YES" changeContents="YES" lightByContents="YES"/>
+                                                                    <font key="font" metaFont="label"/>
+                                                                </buttonCell>
+                                                            </column>
+                                                        </cells>
+                                                    </matrix>
+                                                    <matrix toolTip="Set whether images are adjusted in the new meter" verticalHuggingPriority="750" fixedFrame="YES" allowsEmptySelection="NO" translatesAutoresizingMaskIntoConstraints="NO" id="602">
+                                                        <rect key="frame" x="3" y="37" width="126" height="52"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                        <size key="cellSize" width="126" height="25"/>
+                                                        <size key="intercellSpacing" width="0.0" height="1"/>
+                                                        <buttonCell key="prototype" type="radio" title="Radio" imagePosition="left" alignment="left" inset="2" id="1308">
+                                                            <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                                            <font key="font" metaFont="label"/>
+                                                        </buttonCell>
+                                                        <cells>
+                                                            <column>
+                                                                <buttonCell type="radio" title="Adjust Images " imagePosition="left" alignment="left" controlSize="small" inset="2" id="605">
+                                                                    <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                                                    <font key="font" metaFont="label"/>
+                                                                </buttonCell>
+                                                                <buttonCell type="radio" title="Keep Images " imagePosition="left" alignment="left" controlSize="small" state="on" tag="1" inset="2" id="603">
+                                                                    <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                                                    <font key="font" metaFont="label"/>
+                                                                </buttonCell>
+                                                            </column>
+                                                        </cells>
+                                                    </matrix>
+                                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="88" translatesAutoresizingMaskIntoConstraints="NO" id="604">
+                                                        <rect key="frame" x="20" y="33" width="92" height="13"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="left" title="in Same Measures" id="1253">
+                                                            <font key="font" metaFont="label"/>
+                                                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="90" translatesAutoresizingMaskIntoConstraints="NO" id="606">
+                                                        <rect key="frame" x="21" y="59" width="94" height="14"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="left" title="to New Measures" id="1254">
+                                                            <font key="font" metaFont="label"/>
+                                                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                    <button toolTip="Set to change only the spine and retain image positions" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="614">
+                                                        <rect key="frame" x="135" y="44" width="122" height="18"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <buttonCell key="cell" type="check" title="Change Spine Only" imagePosition="left" alignment="left" controlSize="small" inset="2" id="1256">
+                                                            <behavior key="behavior" pushIn="YES" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                                            <font key="font" metaFont="label"/>
+                                                        </buttonCell>
+                                                    </button>
+                                                    <button toolTip="Cause beams to be recalculated in new meter" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="615">
+                                                        <rect key="frame" x="135" y="60" width="123" height="24"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <buttonCell key="cell" type="check" title="Recalculate Beams" bezelStyle="regularSquare" imagePosition="left" alignment="left" controlSize="small" state="on" inset="2" id="1257">
+                                                            <behavior key="behavior" pushIn="YES" changeContents="YES" lightByContents="YES"/>
+                                                            <font key="font" metaFont="label"/>
+                                                        </buttonCell>
+                                                    </button>
+                                                    <slider toolTip="Set new numerator" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="585">
+                                                        <rect key="frame" x="127" y="123" width="79" height="17"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <sliderCell key="cell" controlSize="small" continuous="YES" alignment="left" minValue="1" maxValue="34" doubleValue="4" tickMarkPosition="below" numberOfTickMarks="34" allowsTickMarkValuesOnly="YES" sliderType="linear" id="1251">
+                                                            <font key="font" size="12" name="Helvetica"/>
+                                                        </sliderCell>
+                                                        <connections>
+                                                            <action selector="drawTS:" target="587" id="591"/>
+                                                        </connections>
+                                                    </slider>
+                                                </subviews>
+                                            </view>
+                                        </tabViewItem>
+                                        <tabViewItem label="Time+" identifier="2" id="50">
+                                            <view key="view" id="89">
+                                                <rect key="frame" x="10" y="7" width="260" height="149"/>
+                                                <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                <subviews>
+                                                    <customView toolTip="Displays complex time signature" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="630" customClass="MTSView">
+                                                        <rect key="frame" x="7" y="10" width="99" height="62"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <connections>
+                                                            <outlet property="check2Outlet" destination="650" id="660"/>
+                                                            <outlet property="check3Outlet" destination="661" id="670"/>
+                                                            <outlet property="checkOutlet" destination="632" id="639"/>
+                                                            <outlet property="denominator2Outlet" destination="648" id="IY7-f4-zDk"/>
+                                                            <outlet property="denominator3Outlet" destination="664" id="iwL-M4-vzb"/>
+                                                            <outlet property="denominatorOutlet" destination="631" id="643"/>
+                                                            <outlet property="numSlider1" destination="634" id="640"/>
+                                                            <outlet property="numerator2Outlet" destination="653" id="mO0-8w-FWq"/>
+                                                            <outlet property="numerator3Outlet" destination="665" id="V79-kQ-Oom"/>
+                                                            <outlet property="numeratorOutlet" destination="634" id="638"/>
+                                                        </connections>
+                                                    </customView>
+                                                    <box fixedFrame="YES" boxType="oldStyle" borderType="line" title="Title" titlePosition="noTitle" translatesAutoresizingMaskIntoConstraints="NO" id="646">
+                                                        <rect key="frame" x="10" y="82" width="71" height="65"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <view key="contentView" id="7Kp-yT-4To">
+                                                            <rect key="frame" x="1" y="1" width="69" height="63"/>
+                                                            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                            <subviews>
+                                                                <slider toolTip="Set 1st denominator" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="631">
+                                                                    <rect key="frame" x="21" y="2" width="46" height="17"/>
+                                                                    <autoresizingMask key="autoresizingMask"/>
+                                                                    <sliderCell key="cell" controlSize="small" continuous="YES" alignment="left" maxValue="5" doubleValue="2" tickMarkPosition="below" numberOfTickMarks="6" allowsTickMarkValuesOnly="YES" sliderType="linear" id="1234">
+                                                                        <font key="font" size="12" name="Helvetica"/>
+                                                                    </sliderCell>
+                                                                    <connections>
+                                                                        <action selector="drawTS:" target="630" id="645"/>
+                                                                    </connections>
+                                                                </slider>
+                                                                <button toolTip="Engage 1st time signature" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="632">
+                                                                    <rect key="frame" x="0.0" y="7" width="26" height="18"/>
+                                                                    <autoresizingMask key="autoresizingMask"/>
+                                                                    <buttonCell key="cell" type="check" bezelStyle="regularSquare" imagePosition="left" alignment="left" controlSize="small" enabled="NO" state="on" inset="2" id="1235">
+                                                                        <behavior key="behavior" pushIn="YES" changeContents="YES" lightByContents="YES"/>
+                                                                        <font key="font" metaFont="cellTitle"/>
+                                                                    </buttonCell>
+                                                                </button>
+                                                                <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="8" translatesAutoresizingMaskIntoConstraints="NO" id="633">
+                                                                    <rect key="frame" x="1" y="46" width="12" height="18"/>
+                                                                    <autoresizingMask key="autoresizingMask"/>
+                                                                    <textFieldCell key="cell" selectable="YES" sendsActionOnEndEditing="YES" alignment="left" title="1" id="1236">
+                                                                        <font key="font" metaFont="systemBold" size="12"/>
+                                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                                    </textFieldCell>
+                                                                </textField>
+                                                                <slider toolTip="Set 1st numerator" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="634">
+                                                                    <rect key="frame" x="2" y="30" width="67" height="17"/>
+                                                                    <autoresizingMask key="autoresizingMask"/>
+                                                                    <sliderCell key="cell" controlSize="small" continuous="YES" alignment="left" minValue="1" maxValue="34" doubleValue="4" tickMarkPosition="below" numberOfTickMarks="34" allowsTickMarkValuesOnly="YES" sliderType="linear" id="1237">
+                                                                        <font key="font" size="12" name="Helvetica"/>
+                                                                    </sliderCell>
+                                                                    <connections>
+                                                                        <action selector="drawTS:" target="630" id="637"/>
+                                                                    </connections>
+                                                                </slider>
+                                                            </subviews>
+                                                        </view>
+                                                        <font key="titleFont" metaFont="system"/>
+                                                    </box>
+                                                    <box fixedFrame="YES" boxType="oldStyle" borderType="line" title="Title" titlePosition="noTitle" translatesAutoresizingMaskIntoConstraints="NO" id="652">
+                                                        <rect key="frame" x="98" y="82" width="71" height="65"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <view key="contentView" id="nLy-E1-Ga0">
+                                                            <rect key="frame" x="1" y="1" width="69" height="63"/>
+                                                            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                            <subviews>
+                                                                <slider toolTip="Set 2nd denominator" verticalHuggingPriority="750" fixedFrame="YES" tag="1" translatesAutoresizingMaskIntoConstraints="NO" id="648">
+                                                                    <rect key="frame" x="20" y="2" width="46" height="17"/>
+                                                                    <autoresizingMask key="autoresizingMask"/>
+                                                                    <sliderCell key="cell" controlSize="small" continuous="YES" enabled="NO" alignment="left" tag="1" maxValue="5" doubleValue="2" tickMarkPosition="below" numberOfTickMarks="6" allowsTickMarkValuesOnly="YES" sliderType="linear" id="1238">
+                                                                        <font key="font" size="12" name="Helvetica"/>
+                                                                    </sliderCell>
+                                                                    <connections>
+                                                                        <action selector="drawTS:" target="630" id="657"/>
+                                                                    </connections>
+                                                                </slider>
+                                                                <button toolTip="Engage 2nd time signature" tag="1" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="650">
+                                                                    <rect key="frame" x="-1" y="9" width="26" height="18"/>
+                                                                    <autoresizingMask key="autoresizingMask"/>
+                                                                    <buttonCell key="cell" type="check" bezelStyle="regularSquare" imagePosition="left" alignment="left" controlSize="small" tag="1" inset="2" id="1240">
+                                                                        <behavior key="behavior" pushIn="YES" changeContents="YES" lightByContents="YES"/>
+                                                                        <font key="font" metaFont="cellTitle"/>
+                                                                    </buttonCell>
+                                                                    <connections>
+                                                                        <action selector="setCheck:" target="630" id="715"/>
+                                                                    </connections>
+                                                                </button>
+                                                                <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="8" translatesAutoresizingMaskIntoConstraints="NO" id="649">
+                                                                    <rect key="frame" x="2" y="47" width="12" height="18"/>
+                                                                    <autoresizingMask key="autoresizingMask"/>
+                                                                    <textFieldCell key="cell" selectable="YES" sendsActionOnEndEditing="YES" alignment="left" title="2" id="1239">
+                                                                        <font key="font" metaFont="systemBold" size="12"/>
+                                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                                    </textFieldCell>
+                                                                </textField>
+                                                                <slider toolTip="Set 2nd numerator" verticalHuggingPriority="750" fixedFrame="YES" tag="1" translatesAutoresizingMaskIntoConstraints="NO" id="653">
+                                                                    <rect key="frame" x="3" y="30" width="63" height="17"/>
+                                                                    <autoresizingMask key="autoresizingMask"/>
+                                                                    <sliderCell key="cell" controlSize="small" continuous="YES" enabled="NO" alignment="left" tag="1" minValue="1" maxValue="34" doubleValue="4" tickMarkPosition="below" numberOfTickMarks="34" allowsTickMarkValuesOnly="YES" sliderType="linear" id="1241">
+                                                                        <font key="font" size="12" name="Helvetica"/>
+                                                                    </sliderCell>
+                                                                    <connections>
+                                                                        <action selector="drawTS:" target="630" id="717"/>
+                                                                    </connections>
+                                                                </slider>
+                                                            </subviews>
+                                                        </view>
+                                                        <font key="titleFont" metaFont="system"/>
+                                                    </box>
+                                                    <box fixedFrame="YES" boxType="oldStyle" borderType="line" title="Title" titlePosition="noTitle" translatesAutoresizingMaskIntoConstraints="NO" id="662">
+                                                        <rect key="frame" x="185" y="82" width="71" height="64"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <view key="contentView" id="VLC-p7-RTx">
+                                                            <rect key="frame" x="1" y="1" width="69" height="62"/>
+                                                            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                            <subviews>
+                                                                <slider toolTip="Set 3rd denominator" verticalHuggingPriority="750" fixedFrame="YES" tag="1" translatesAutoresizingMaskIntoConstraints="NO" id="664">
+                                                                    <rect key="frame" x="19" y="3" width="47" height="17"/>
+                                                                    <autoresizingMask key="autoresizingMask"/>
+                                                                    <sliderCell key="cell" controlSize="small" continuous="YES" enabled="NO" alignment="left" tag="1" maxValue="5" doubleValue="2" tickMarkPosition="below" numberOfTickMarks="6" allowsTickMarkValuesOnly="YES" sliderType="linear" id="1243">
+                                                                        <font key="font" size="12" name="Helvetica"/>
+                                                                    </sliderCell>
+                                                                    <connections>
+                                                                        <action selector="drawTS:" target="630" id="720"/>
+                                                                    </connections>
+                                                                </slider>
+                                                                <button toolTip="Engage 3rd time signature" tag="2" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="661">
+                                                                    <rect key="frame" x="0.0" y="8" width="26" height="18"/>
+                                                                    <autoresizingMask key="autoresizingMask"/>
+                                                                    <buttonCell key="cell" type="check" bezelStyle="regularSquare" imagePosition="left" alignment="left" controlSize="small" tag="2" inset="2" id="1242">
+                                                                        <behavior key="behavior" pushIn="YES" changeContents="YES" lightByContents="YES"/>
+                                                                        <font key="font" metaFont="cellTitle"/>
+                                                                    </buttonCell>
+                                                                    <connections>
+                                                                        <action selector="setCheck:" target="630" id="716"/>
+                                                                    </connections>
+                                                                </button>
+                                                                <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="8" translatesAutoresizingMaskIntoConstraints="NO" id="666">
+                                                                    <rect key="frame" x="1" y="47" width="12" height="18"/>
+                                                                    <autoresizingMask key="autoresizingMask"/>
+                                                                    <textFieldCell key="cell" selectable="YES" sendsActionOnEndEditing="YES" alignment="left" title="3" id="1245">
+                                                                        <font key="font" metaFont="systemBold" size="12"/>
+                                                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                                    </textFieldCell>
+                                                                </textField>
+                                                                <slider toolTip="Set 3rd numerator" verticalHuggingPriority="750" fixedFrame="YES" tag="1" translatesAutoresizingMaskIntoConstraints="NO" id="665">
+                                                                    <rect key="frame" x="3" y="29" width="64" height="17"/>
+                                                                    <autoresizingMask key="autoresizingMask"/>
+                                                                    <sliderCell key="cell" controlSize="small" continuous="YES" enabled="NO" alignment="left" tag="1" minValue="1" maxValue="34" doubleValue="4" tickMarkPosition="below" numberOfTickMarks="34" allowsTickMarkValuesOnly="YES" sliderType="linear" id="1244">
+                                                                        <font key="font" size="12" name="Helvetica"/>
+                                                                    </sliderCell>
+                                                                    <connections>
+                                                                        <action selector="drawTS:" target="630" id="718"/>
+                                                                    </connections>
+                                                                </slider>
+                                                            </subviews>
+                                                        </view>
+                                                        <font key="titleFont" metaFont="system"/>
+                                                    </box>
+                                                    <button toolTip="Change the time signatures as indicated" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="679">
+                                                        <rect key="frame" x="104" y="9" width="160" height="32"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <buttonCell key="cell" type="push" title="Change Time Signature" bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="1246">
+                                                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                            <font key="font" metaFont="smallSystem"/>
+                                                        </buttonCell>
+                                                        <connections>
+                                                            <action selector="doMTimeSignature:" target="-2" id="686"/>
+                                                        </connections>
+                                                    </button>
+                                                    <matrix verticalHuggingPriority="750" fixedFrame="YES" mode="highlight" allowsEmptySelection="NO" autosizesCells="NO" translatesAutoresizingMaskIntoConstraints="NO" id="681">
+                                                        <rect key="frame" x="111" y="23" width="16" height="16"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                        <size key="cellSize" width="16" height="16"/>
+                                                        <size key="intercellSpacing" width="4" height="2"/>
+                                                        <buttonCell key="prototype" type="bevel" title="Cell" bezelStyle="regularSquare" image="tinyButton2" imagePosition="overlaps" alignment="center" alternateImage="tinyButtonH" continuous="YES" tag="-1" inset="2" id="1305">
+                                                            <behavior key="behavior" pushIn="YES" changeContents="YES" lightByContents="YES"/>
+                                                            <font key="font" metaFont="cellTitle"/>
+                                                        </buttonCell>
+                                                        <cells>
+                                                            <column>
+                                                                <buttonCell type="bevel" title="Cell" bezelStyle="regularSquare" image="tinyButton2" imagePosition="only" alignment="center" alternateImage="tinyButtonRedH" tag="85" inset="2" id="683" customClass="RollingButtonCell">
+                                                                    <behavior key="behavior" pushIn="YES" changeContents="YES" lightByContents="YES"/>
+                                                                    <font key="font" metaFont="cellTitle"/>
+                                                                    <connections>
+                                                                        <action selector="doHotButton:" target="-2" id="685"/>
+                                                                    </connections>
+                                                                </buttonCell>
+                                                            </column>
+                                                        </cells>
+                                                    </matrix>
+                                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="145" translatesAutoresizingMaskIntoConstraints="NO" id="687">
+                                                        <rect key="frame" x="109" y="44" width="149" height="29"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="center" id="1247">
+                                                            <font key="font" metaFont="label"/>
+                                                            <string key="title">Set affected range and other Attributes in Time Tab
+</string>
+                                                            <color key="textColor" white="0.2520329952" alpha="1" colorSpace="calibratedWhite"/>
+                                                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="21" translatesAutoresizingMaskIntoConstraints="NO" id="688">
+                                                        <rect key="frame" x="78" y="103" width="25" height="24"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="center" title="+" id="1248">
+                                                            <font key="font" metaFont="system" size="18"/>
+                                                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="21" translatesAutoresizingMaskIntoConstraints="NO" id="689">
+                                                        <rect key="frame" x="165" y="102" width="25" height="24"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="center" title="+" id="1249">
+                                                            <font key="font" metaFont="system" size="18"/>
+                                                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                </subviews>
+                                            </view>
+                                        </tabViewItem>
+                                        <tabViewItem label="Partial Meas." identifier="" id="445">
+                                            <view key="view" id="446">
+                                                <rect key="frame" x="10" y="7" width="260" height="149"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                                <subviews>
+                                                    <slider toolTip="Set new denominator" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="690">
+                                                        <rect key="frame" x="155" y="87" width="42" height="17"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <sliderCell key="cell" controlSize="small" continuous="YES" alignment="left" maxValue="5" doubleValue="2" tickMarkPosition="below" numberOfTickMarks="6" allowsTickMarkValuesOnly="YES" sliderType="linear" id="1258">
+                                                            <font key="font" size="12" name="Helvetica"/>
+                                                        </sliderCell>
+                                                        <connections>
+                                                            <action selector="drawTS:" target="695" id="702"/>
+                                                        </connections>
+                                                    </slider>
+                                                    <button toolTip="Set to exlude measure from measure number count" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="691">
+                                                        <rect key="frame" x="16" y="48" width="234" height="24"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <buttonCell key="cell" type="check" title="Exclude this Measure from Measure Count" imagePosition="left" alignment="left" controlSize="small" state="on" inset="2" id="1259">
+                                                            <behavior key="behavior" pushIn="YES" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                                            <font key="font" metaFont="label"/>
+                                                        </buttonCell>
+                                                    </button>
+                                                    <button toolTip="Change current measure to have indicated number of beats" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="692">
+                                                        <rect key="frame" x="75" y="7" width="162" height="32"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <buttonCell key="cell" type="push" title="Create Partial Measure" bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="1260">
+                                                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                            <font key="font" metaFont="smallSystem"/>
+                                                        </buttonCell>
+                                                        <connections>
+                                                            <action selector="createPartialMeasure:" target="-2" id="712"/>
+                                                        </connections>
+                                                    </button>
+                                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="129" translatesAutoresizingMaskIntoConstraints="NO" id="693">
+                                                        <rect key="frame" x="3" y="80" width="133" height="50"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="left" id="1261">
+                                                            <font key="font" metaFont="label"/>
+                                                            <string key="title">Change Current Measure
+to have this Metric Spine
+(1 quarter upbeat = 1/4)</string>
+                                                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                    <slider toolTip="Set new numerator" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="694">
+                                                        <rect key="frame" x="131" y="111" width="67" height="17"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <sliderCell key="cell" controlSize="small" continuous="YES" alignment="left" minValue="1" maxValue="34" doubleValue="4" tickMarkPosition="below" numberOfTickMarks="34" allowsTickMarkValuesOnly="YES" sliderType="linear" id="1262">
+                                                            <font key="font" size="12" name="Helvetica"/>
+                                                        </sliderCell>
+                                                        <connections>
+                                                            <action selector="drawTS:" target="695" id="699"/>
+                                                        </connections>
+                                                    </slider>
+                                                    <customView toolTip="Displays time signature" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="695" customClass="TSView">
+                                                        <rect key="frame" x="200" y="80" width="51" height="62"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <connections>
+                                                            <outlet property="denomSlider1" destination="690" id="706"/>
+                                                            <outlet property="denominatorOutlet" destination="690" id="696"/>
+                                                            <outlet property="numSlider1" destination="694" id="697"/>
+                                                            <outlet property="numeratorOutlet" destination="694" id="704"/>
+                                                        </connections>
+                                                    </customView>
+                                                    <matrix verticalHuggingPriority="750" fixedFrame="YES" mode="highlight" allowsEmptySelection="NO" autosizesCells="NO" translatesAutoresizingMaskIntoConstraints="NO" id="710">
+                                                        <rect key="frame" x="84" y="22" width="13" height="14"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                        <size key="cellSize" width="13" height="14"/>
+                                                        <size key="intercellSpacing" width="4" height="2"/>
+                                                        <buttonCell key="prototype" type="bevel" title="Cell" bezelStyle="regularSquare" image="tinyButton2" imagePosition="overlaps" alignment="center" alternateImage="tinyButtonH" continuous="YES" tag="-1" inset="2" id="1309">
+                                                            <behavior key="behavior" pushIn="YES" changeContents="YES" lightByContents="YES"/>
+                                                            <font key="font" metaFont="cellTitle"/>
+                                                        </buttonCell>
+                                                        <cells>
+                                                            <column>
+                                                                <buttonCell type="bevel" title="Cell" bezelStyle="regularSquare" image="tinyButton2" imagePosition="only" alignment="center" alternateImage="tinyButtonRedH" tag="135" inset="2" id="709" customClass="RollingButtonCell">
+                                                                    <behavior key="behavior" pushIn="YES" changeContents="YES" lightByContents="YES"/>
+                                                                    <font key="font" metaFont="cellTitle"/>
+                                                                </buttonCell>
+                                                            </column>
+                                                        </cells>
+                                                    </matrix>
+                                                </subviews>
+                                            </view>
+                                        </tabViewItem>
+                                        <tabViewItem label="Beats" identifier="" id="727">
+                                            <view key="view" id="728">
+                                                <rect key="frame" x="10" y="7" width="260" height="149"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                                <subviews>
+                                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="12" translatesAutoresizingMaskIntoConstraints="NO" id="967">
+                                                        <rect key="frame" x="218" y="91" width="16" height="20"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="center" title="+" id="1263">
+                                                            <font key="font" metaFont="system" size="14"/>
+                                                            <color key="textColor" white="0.0" alpha="1" colorSpace="calibratedWhite"/>
+                                                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                    <slider horizontalHuggingPriority="750" fixedFrame="YES" tag="7" translatesAutoresizingMaskIntoConstraints="NO" id="971">
+                                                        <rect key="frame" x="153" y="54" width="11" height="23"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <sliderCell key="cell" controlSize="mini" continuous="YES" alignment="left" tag="7" minValue="-1" maxValue="4" doubleValue="-1" tickMarkPosition="right" sliderType="linear" id="1264">
+                                                            <font key="font" size="12" name="Helvetica"/>
+                                                        </sliderCell>
+                                                        <connections>
+                                                            <action selector="passDenom:" target="973" id="1031"/>
+                                                        </connections>
+                                                    </slider>
+                                                    <customView toolTip="Displays beat grouping" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="973" customClass="BeatGroupView">
+                                                        <rect key="frame" x="4" y="7" width="175" height="47"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <connections>
+                                                            <outlet property="dSlider0" destination="1022" id="1055"/>
+                                                            <outlet property="dSlider1" destination="1021" id="1033"/>
+                                                            <outlet property="dSlider10" destination="1005" id="1080"/>
+                                                            <outlet property="dSlider11" destination="1020" id="1060"/>
+                                                            <outlet property="dSlider2" destination="991" id="1044"/>
+                                                            <outlet property="dSlider3" destination="1018" id="1042"/>
+                                                            <outlet property="dSlider4" destination="988" id="1037"/>
+                                                            <outlet property="dSlider5" destination="992" id="1048"/>
+                                                            <outlet property="dSlider6" destination="980" id="1032"/>
+                                                            <outlet property="dSlider7" destination="971" id="1049"/>
+                                                            <outlet property="dSlider8" destination="1028" id="1041"/>
+                                                            <outlet property="dSlider9" destination="976" id="1046"/>
+                                                            <outlet property="denomOutlet" destination="975" id="1081"/>
+                                                            <outlet property="nSlider0" destination="1010" id="1068"/>
+                                                            <outlet property="nSlider1" destination="1023" id="1039"/>
+                                                            <outlet property="nSlider10" destination="1024" id="1030"/>
+                                                            <outlet property="nSlider11" destination="1003" id="1078"/>
+                                                            <outlet property="nSlider2" destination="1016" id="1061"/>
+                                                            <outlet property="nSlider3" destination="977" id="1034"/>
+                                                            <outlet property="nSlider4" destination="1006" id="1074"/>
+                                                            <outlet property="nSlider5" destination="999" id="1059"/>
+                                                            <outlet property="nSlider6" destination="997" id="1057"/>
+                                                            <outlet property="nSlider7" destination="994" id="1069"/>
+                                                            <outlet property="nSlider8" destination="982" id="1040"/>
+                                                            <outlet property="nSlider9" destination="974" id="1064"/>
+                                                            <outlet property="numOutlet" destination="1007" id="1038"/>
+                                                        </connections>
+                                                    </customView>
+                                                    <slider horizontalHuggingPriority="750" fixedFrame="YES" tag="9" translatesAutoresizingMaskIntoConstraints="NO" id="974">
+                                                        <rect key="frame" x="191" y="122" width="11" height="26"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <sliderCell key="cell" controlSize="mini" continuous="YES" alignment="left" tag="9" maxValue="7" tickMarkPosition="right" sliderType="linear" id="1265">
+                                                            <font key="font" size="12" name="Helvetica"/>
+                                                        </sliderCell>
+                                                        <connections>
+                                                            <action selector="passNum:" target="973" id="1056"/>
+                                                        </connections>
+                                                    </slider>
+                                                    <matrix toolTip="Displays beat denominators" verticalHuggingPriority="750" fixedFrame="YES" mode="track" allowsEmptySelection="NO" autosizesCells="NO" translatesAutoresizingMaskIntoConstraints="NO" id="975">
+                                                        <rect key="frame" x="8" y="77" width="245" height="18"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                        <size key="cellSize" width="20" height="18"/>
+                                                        <size key="intercellSpacing" width="0.0" height="4"/>
+                                                        <textFieldCell key="prototype" lineBreakMode="clipping" sendsActionOnEndEditing="YES" state="on" borderStyle="border" tag="-1" title="4" drawsBackground="YES" id="1310">
+                                                            <font key="font" metaFont="label"/>
+                                                            <color key="textColor" white="0.33329999449999997" alpha="1" colorSpace="calibratedWhite"/>
+                                                            <color key="backgroundColor" white="0.83670002219999995" alpha="1" colorSpace="calibratedWhite"/>
+                                                        </textFieldCell>
+                                                        <cells>
+                                                            <column>
+                                                                <textFieldCell lineBreakMode="clipping" sendsActionOnEndEditing="YES" borderStyle="border" alignment="center" title="4" drawsBackground="YES" id="978">
+                                                                    <font key="font" metaFont="label"/>
+                                                                    <color key="textColor" white="0.19841299949999999" alpha="1" colorSpace="calibratedWhite"/>
+                                                                    <color key="backgroundColor" white="0.89999997620000005" alpha="1" colorSpace="calibratedWhite"/>
+                                                                </textFieldCell>
+                                                            </column>
+                                                            <column>
+                                                                <textFieldCell lineBreakMode="clipping" sendsActionOnEndEditing="YES" state="on" borderStyle="border" alignment="center" tag="1" title="4" drawsBackground="YES" id="1001">
+                                                                    <font key="font" metaFont="label"/>
+                                                                    <color key="textColor" white="0.19841299949999999" alpha="1" colorSpace="calibratedWhite"/>
+                                                                    <color key="backgroundColor" white="0.89999997620000005" alpha="1" colorSpace="calibratedWhite"/>
+                                                                </textFieldCell>
+                                                            </column>
+                                                            <column>
+                                                                <textFieldCell lineBreakMode="clipping" sendsActionOnEndEditing="YES" state="on" borderStyle="border" alignment="center" tag="2" title="4" drawsBackground="YES" id="987">
+                                                                    <font key="font" metaFont="label"/>
+                                                                    <color key="textColor" white="0.19841299949999999" alpha="1" colorSpace="calibratedWhite"/>
+                                                                    <color key="backgroundColor" white="0.89999997620000005" alpha="1" colorSpace="calibratedWhite"/>
+                                                                </textFieldCell>
+                                                            </column>
+                                                            <column>
+                                                                <textFieldCell lineBreakMode="clipping" sendsActionOnEndEditing="YES" state="on" borderStyle="border" alignment="center" tag="3" title="4" drawsBackground="YES" id="979">
+                                                                    <font key="font" metaFont="label"/>
+                                                                    <color key="textColor" white="0.19841299949999999" alpha="1" colorSpace="calibratedWhite"/>
+                                                                    <color key="backgroundColor" white="0.89999997620000005" alpha="1" colorSpace="calibratedWhite"/>
+                                                                </textFieldCell>
+                                                            </column>
+                                                            <column>
+                                                                <textFieldCell lineBreakMode="clipping" sendsActionOnEndEditing="YES" state="on" borderStyle="border" alignment="center" tag="4" title="0" drawsBackground="YES" id="985">
+                                                                    <font key="font" metaFont="label"/>
+                                                                    <color key="textColor" white="0.19841299949999999" alpha="1" colorSpace="calibratedWhite"/>
+                                                                    <color key="backgroundColor" white="0.89999997620000005" alpha="1" colorSpace="calibratedWhite"/>
+                                                                </textFieldCell>
+                                                            </column>
+                                                            <column>
+                                                                <textFieldCell lineBreakMode="clipping" sendsActionOnEndEditing="YES" state="on" borderStyle="border" alignment="center" tag="5" title="0" drawsBackground="YES" id="1014">
+                                                                    <font key="font" metaFont="label"/>
+                                                                    <color key="textColor" white="0.19841299949999999" alpha="1" colorSpace="calibratedWhite"/>
+                                                                    <color key="backgroundColor" white="0.89999997620000005" alpha="1" colorSpace="calibratedWhite"/>
+                                                                </textFieldCell>
+                                                            </column>
+                                                            <column>
+                                                                <textFieldCell lineBreakMode="clipping" sendsActionOnEndEditing="YES" state="on" borderStyle="border" alignment="center" tag="6" title="0" drawsBackground="YES" id="986">
+                                                                    <font key="font" metaFont="label"/>
+                                                                    <color key="textColor" white="0.19841299949999999" alpha="1" colorSpace="calibratedWhite"/>
+                                                                    <color key="backgroundColor" white="0.89999997620000005" alpha="1" colorSpace="calibratedWhite"/>
+                                                                </textFieldCell>
+                                                            </column>
+                                                            <column>
+                                                                <textFieldCell lineBreakMode="clipping" sendsActionOnEndEditing="YES" state="on" borderStyle="border" alignment="center" tag="7" title="0" drawsBackground="YES" id="998">
+                                                                    <font key="font" metaFont="label"/>
+                                                                    <color key="textColor" white="0.19841299949999999" alpha="1" colorSpace="calibratedWhite"/>
+                                                                    <color key="backgroundColor" white="0.89999997620000005" alpha="1" colorSpace="calibratedWhite"/>
+                                                                </textFieldCell>
+                                                            </column>
+                                                            <column>
+                                                                <textFieldCell lineBreakMode="clipping" sendsActionOnEndEditing="YES" state="on" borderStyle="border" alignment="center" tag="8" title="0" drawsBackground="YES" id="1027">
+                                                                    <font key="font" metaFont="label"/>
+                                                                    <color key="textColor" white="0.19841299949999999" alpha="1" colorSpace="calibratedWhite"/>
+                                                                    <color key="backgroundColor" white="0.89999997620000005" alpha="1" colorSpace="calibratedWhite"/>
+                                                                </textFieldCell>
+                                                            </column>
+                                                            <column>
+                                                                <textFieldCell lineBreakMode="clipping" sendsActionOnEndEditing="YES" state="on" borderStyle="border" alignment="center" tag="9" title="0" drawsBackground="YES" id="1026">
+                                                                    <font key="font" metaFont="label"/>
+                                                                    <color key="textColor" white="0.19841299949999999" alpha="1" colorSpace="calibratedWhite"/>
+                                                                    <color key="backgroundColor" white="0.89999997620000005" alpha="1" colorSpace="calibratedWhite"/>
+                                                                </textFieldCell>
+                                                            </column>
+                                                            <column>
+                                                                <textFieldCell lineBreakMode="clipping" sendsActionOnEndEditing="YES" state="on" borderStyle="border" alignment="center" tag="10" title="0" drawsBackground="YES" id="1011">
+                                                                    <font key="font" metaFont="label"/>
+                                                                    <color key="textColor" white="0.19841299949999999" alpha="1" colorSpace="calibratedWhite"/>
+                                                                    <color key="backgroundColor" white="0.89999997620000005" alpha="1" colorSpace="calibratedWhite"/>
+                                                                </textFieldCell>
+                                                            </column>
+                                                            <column>
+                                                                <textFieldCell lineBreakMode="clipping" sendsActionOnEndEditing="YES" state="on" borderStyle="border" alignment="center" tag="11" title="0" drawsBackground="YES" id="993">
+                                                                    <font key="font" metaFont="label"/>
+                                                                    <color key="textColor" white="0.19841299949999999" alpha="1" colorSpace="calibratedWhite"/>
+                                                                    <color key="backgroundColor" white="0.89999997620000005" alpha="1" colorSpace="calibratedWhite"/>
+                                                                </textFieldCell>
+                                                            </column>
+                                                        </cells>
+                                                    </matrix>
+                                                    <slider horizontalHuggingPriority="750" fixedFrame="YES" tag="9" translatesAutoresizingMaskIntoConstraints="NO" id="976">
+                                                        <rect key="frame" x="193" y="54" width="11" height="23"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <sliderCell key="cell" controlSize="mini" continuous="YES" alignment="left" tag="9" minValue="-1" maxValue="4" doubleValue="-1" tickMarkPosition="right" sliderType="linear" id="1266">
+                                                            <font key="font" size="12" name="Helvetica"/>
+                                                        </sliderCell>
+                                                        <connections>
+                                                            <action selector="passDenom:" target="973" id="1063"/>
+                                                        </connections>
+                                                    </slider>
+                                                    <slider horizontalHuggingPriority="750" fixedFrame="YES" tag="3" translatesAutoresizingMaskIntoConstraints="NO" id="977">
+                                                        <rect key="frame" x="73" y="122" width="11" height="26"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <sliderCell key="cell" controlSize="mini" continuous="YES" alignment="left" tag="3" maxValue="7" doubleValue="1" tickMarkPosition="right" sliderType="linear" id="1267">
+                                                            <font key="font" size="12" name="Helvetica"/>
+                                                        </sliderCell>
+                                                        <connections>
+                                                            <action selector="passNum:" target="973" id="1050"/>
+                                                        </connections>
+                                                    </slider>
+                                                    <slider horizontalHuggingPriority="750" fixedFrame="YES" tag="6" translatesAutoresizingMaskIntoConstraints="NO" id="980">
+                                                        <rect key="frame" x="133" y="54" width="11" height="23"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <sliderCell key="cell" controlSize="mini" continuous="YES" alignment="left" tag="6" minValue="-1" maxValue="4" doubleValue="-1" tickMarkPosition="right" sliderType="linear" id="1268">
+                                                            <font key="font" size="12" name="Helvetica"/>
+                                                        </sliderCell>
+                                                        <connections>
+                                                            <action selector="passDenom:" target="973" id="1036"/>
+                                                        </connections>
+                                                    </slider>
+                                                    <slider horizontalHuggingPriority="750" fixedFrame="YES" tag="8" translatesAutoresizingMaskIntoConstraints="NO" id="982">
+                                                        <rect key="frame" x="172" y="122" width="11" height="26"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <sliderCell key="cell" controlSize="mini" continuous="YES" alignment="left" tag="8" maxValue="7" tickMarkPosition="right" sliderType="linear" id="1269">
+                                                            <font key="font" size="12" name="Helvetica"/>
+                                                        </sliderCell>
+                                                        <connections>
+                                                            <action selector="passNum:" target="973" id="1029"/>
+                                                        </connections>
+                                                    </slider>
+                                                    <slider horizontalHuggingPriority="750" fixedFrame="YES" tag="4" translatesAutoresizingMaskIntoConstraints="NO" id="988">
+                                                        <rect key="frame" x="93" y="54" width="11" height="23"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <sliderCell key="cell" controlSize="mini" continuous="YES" alignment="left" tag="4" minValue="-1" maxValue="4" doubleValue="-1" tickMarkPosition="right" sliderType="linear" id="1270">
+                                                            <font key="font" size="12" name="Helvetica"/>
+                                                        </sliderCell>
+                                                        <connections>
+                                                            <action selector="passDenom:" target="973" id="1035"/>
+                                                        </connections>
+                                                    </slider>
+                                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="12" translatesAutoresizingMaskIntoConstraints="NO" id="989">
+                                                        <rect key="frame" x="18" y="91" width="16" height="20"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="center" title="+" id="1271">
+                                                            <font key="font" metaFont="system" size="14"/>
+                                                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="12" translatesAutoresizingMaskIntoConstraints="NO" id="990">
+                                                        <rect key="frame" x="58" y="91" width="16" height="20"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="center" title="+" id="1272">
+                                                            <font key="font" metaFont="system" size="14"/>
+                                                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                    <slider horizontalHuggingPriority="750" fixedFrame="YES" tag="2" translatesAutoresizingMaskIntoConstraints="NO" id="991">
+                                                        <rect key="frame" x="52" y="54" width="11" height="23"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <sliderCell key="cell" controlSize="mini" continuous="YES" alignment="left" tag="2" minValue="-1" maxValue="4" doubleValue="2" tickMarkPosition="right" sliderType="linear" id="1273">
+                                                            <font key="font" size="12" name="Helvetica"/>
+                                                        </sliderCell>
+                                                        <connections>
+                                                            <action selector="passDenom:" target="973" id="1065"/>
+                                                        </connections>
+                                                    </slider>
+                                                    <slider horizontalHuggingPriority="750" fixedFrame="YES" tag="5" translatesAutoresizingMaskIntoConstraints="NO" id="992">
+                                                        <rect key="frame" x="113" y="54" width="11" height="23"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <sliderCell key="cell" controlSize="mini" continuous="YES" alignment="left" tag="5" minValue="-1" maxValue="4" doubleValue="-1" tickMarkPosition="right" sliderType="linear" id="1274">
+                                                            <font key="font" size="12" name="Helvetica"/>
+                                                        </sliderCell>
+                                                        <connections>
+                                                            <action selector="passDenom:" target="973" id="1045"/>
+                                                        </connections>
+                                                    </slider>
+                                                    <slider horizontalHuggingPriority="750" fixedFrame="YES" tag="7" translatesAutoresizingMaskIntoConstraints="NO" id="994">
+                                                        <rect key="frame" x="152" y="122" width="11" height="26"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <sliderCell key="cell" controlSize="mini" continuous="YES" alignment="left" tag="7" maxValue="7" tickMarkPosition="right" sliderType="linear" id="1275">
+                                                            <font key="font" size="12" name="Helvetica"/>
+                                                        </sliderCell>
+                                                        <connections>
+                                                            <action selector="passNum:" target="973" id="1073"/>
+                                                        </connections>
+                                                    </slider>
+                                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="12" translatesAutoresizingMaskIntoConstraints="NO" id="995">
+                                                        <rect key="frame" x="78" y="91" width="16" height="20"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="center" title="+" id="1276">
+                                                            <font key="font" metaFont="system" size="14"/>
+                                                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="12" translatesAutoresizingMaskIntoConstraints="NO" id="996">
+                                                        <rect key="frame" x="118" y="91" width="16" height="20"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="center" title="+" id="1277">
+                                                            <font key="font" metaFont="system" size="14"/>
+                                                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                    <slider horizontalHuggingPriority="750" fixedFrame="YES" tag="6" translatesAutoresizingMaskIntoConstraints="NO" id="997">
+                                                        <rect key="frame" x="133" y="122" width="11" height="26"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <sliderCell key="cell" controlSize="mini" continuous="YES" alignment="left" tag="6" maxValue="7" tickMarkPosition="right" sliderType="linear" id="1278">
+                                                            <font key="font" size="12" name="Helvetica"/>
+                                                        </sliderCell>
+                                                        <connections>
+                                                            <action selector="passNum:" target="973" id="1067"/>
+                                                        </connections>
+                                                    </slider>
+                                                    <slider horizontalHuggingPriority="750" fixedFrame="YES" tag="5" translatesAutoresizingMaskIntoConstraints="NO" id="999">
+                                                        <rect key="frame" x="113" y="122" width="11" height="26"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <sliderCell key="cell" controlSize="mini" continuous="YES" alignment="left" tag="5" maxValue="7" tickMarkPosition="right" sliderType="linear" id="1279">
+                                                            <font key="font" size="12" name="Helvetica"/>
+                                                        </sliderCell>
+                                                        <connections>
+                                                            <action selector="passNum:" target="973" id="1054"/>
+                                                        </connections>
+                                                    </slider>
+                                                    <slider horizontalHuggingPriority="750" fixedFrame="YES" tag="11" translatesAutoresizingMaskIntoConstraints="NO" id="1003">
+                                                        <rect key="frame" x="231" y="122" width="11" height="26"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <sliderCell key="cell" controlSize="mini" continuous="YES" alignment="left" tag="11" maxValue="7" tickMarkPosition="right" sliderType="linear" id="1280">
+                                                            <font key="font" size="12" name="Helvetica"/>
+                                                        </sliderCell>
+                                                        <connections>
+                                                            <action selector="passNum:" target="973" id="1062"/>
+                                                        </connections>
+                                                    </slider>
+                                                    <slider horizontalHuggingPriority="750" fixedFrame="YES" tag="10" translatesAutoresizingMaskIntoConstraints="NO" id="1005">
+                                                        <rect key="frame" x="213" y="54" width="11" height="23"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <sliderCell key="cell" controlSize="mini" continuous="YES" alignment="left" tag="10" minValue="-1" maxValue="4" doubleValue="-1" tickMarkPosition="right" sliderType="linear" id="1281">
+                                                            <font key="font" size="12" name="Helvetica"/>
+                                                        </sliderCell>
+                                                        <connections>
+                                                            <action selector="passDenom:" target="973" id="1058"/>
+                                                        </connections>
+                                                    </slider>
+                                                    <slider horizontalHuggingPriority="750" fixedFrame="YES" tag="4" translatesAutoresizingMaskIntoConstraints="NO" id="1006">
+                                                        <rect key="frame" x="93" y="122" width="11" height="26"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <sliderCell key="cell" controlSize="mini" continuous="YES" alignment="left" tag="4" maxValue="7" tickMarkPosition="right" sliderType="linear" id="1282">
+                                                            <font key="font" size="12" name="Helvetica"/>
+                                                        </sliderCell>
+                                                        <connections>
+                                                            <action selector="passNum:" target="973" id="1070"/>
+                                                        </connections>
+                                                    </slider>
+                                                    <matrix toolTip="Display beat numerators" verticalHuggingPriority="750" fixedFrame="YES" mode="track" allowsEmptySelection="NO" autosizesCells="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1007">
+                                                        <rect key="frame" x="7" y="105" width="246" height="18"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <color key="backgroundColor" red="0.4053229988" green="0.40432798860000002" blue="0.63821101189999996" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <size key="cellSize" width="20" height="18"/>
+                                                        <size key="intercellSpacing" width="0.0" height="4"/>
+                                                        <textFieldCell key="prototype" lineBreakMode="clipping" sendsActionOnEndEditing="YES" state="on" borderStyle="border" tag="-1" title="1" drawsBackground="YES" id="1311">
+                                                            <font key="font" metaFont="label"/>
+                                                            <color key="textColor" white="0.33329999449999997" alpha="1" colorSpace="calibratedWhite"/>
+                                                            <color key="backgroundColor" white="0.83670002219999995" alpha="1" colorSpace="calibratedWhite"/>
+                                                        </textFieldCell>
+                                                        <cells>
+                                                            <column>
+                                                                <textFieldCell lineBreakMode="clipping" sendsActionOnEndEditing="YES" borderStyle="border" alignment="center" title="1" drawsBackground="YES" id="984">
+                                                                    <font key="font" metaFont="label"/>
+                                                                    <color key="textColor" white="0.19841299949999999" alpha="1" colorSpace="calibratedWhite"/>
+                                                                    <color key="backgroundColor" white="0.88888901470000004" alpha="1" colorSpace="calibratedWhite"/>
+                                                                </textFieldCell>
+                                                            </column>
+                                                            <column>
+                                                                <textFieldCell lineBreakMode="clipping" sendsActionOnEndEditing="YES" borderStyle="border" alignment="center" tag="1" title="1" drawsBackground="YES" id="969">
+                                                                    <font key="font" metaFont="label"/>
+                                                                    <color key="textColor" white="0.19841299949999999" alpha="1" colorSpace="calibratedWhite"/>
+                                                                    <color key="backgroundColor" white="0.89999997620000005" alpha="1" colorSpace="calibratedWhite"/>
+                                                                </textFieldCell>
+                                                            </column>
+                                                            <column>
+                                                                <textFieldCell lineBreakMode="clipping" sendsActionOnEndEditing="YES" borderStyle="border" alignment="center" tag="2" title="1" drawsBackground="YES" id="968">
+                                                                    <font key="font" metaFont="label"/>
+                                                                    <color key="textColor" white="0.19841299949999999" alpha="1" colorSpace="calibratedWhite"/>
+                                                                    <color key="backgroundColor" white="0.89999997620000005" alpha="1" colorSpace="calibratedWhite"/>
+                                                                </textFieldCell>
+                                                            </column>
+                                                            <column>
+                                                                <textFieldCell lineBreakMode="clipping" sendsActionOnEndEditing="YES" borderStyle="border" alignment="center" tag="3" title="1" drawsBackground="YES" id="972">
+                                                                    <font key="font" metaFont="label"/>
+                                                                    <color key="textColor" white="0.19841299949999999" alpha="1" colorSpace="calibratedWhite"/>
+                                                                    <color key="backgroundColor" white="0.89999997620000005" alpha="1" colorSpace="calibratedWhite"/>
+                                                                </textFieldCell>
+                                                            </column>
+                                                            <column>
+                                                                <textFieldCell lineBreakMode="clipping" sendsActionOnEndEditing="YES" borderStyle="border" alignment="center" tag="4" title="0" drawsBackground="YES" id="1000">
+                                                                    <font key="font" metaFont="label"/>
+                                                                    <color key="textColor" white="0.19841299949999999" alpha="1" colorSpace="calibratedWhite"/>
+                                                                    <color key="backgroundColor" white="0.89999997620000005" alpha="1" colorSpace="calibratedWhite"/>
+                                                                </textFieldCell>
+                                                            </column>
+                                                            <column>
+                                                                <textFieldCell lineBreakMode="clipping" sendsActionOnEndEditing="YES" borderStyle="border" alignment="center" tag="5" title="0" drawsBackground="YES" id="983">
+                                                                    <font key="font" metaFont="label"/>
+                                                                    <color key="textColor" white="0.19841299949999999" alpha="1" colorSpace="calibratedWhite"/>
+                                                                    <color key="backgroundColor" white="0.89999997620000005" alpha="1" colorSpace="calibratedWhite"/>
+                                                                </textFieldCell>
+                                                            </column>
+                                                            <column>
+                                                                <textFieldCell lineBreakMode="clipping" sendsActionOnEndEditing="YES" borderStyle="border" alignment="center" tag="6" title="0" drawsBackground="YES" id="1004">
+                                                                    <font key="font" metaFont="label"/>
+                                                                    <color key="textColor" white="0.19841299949999999" alpha="1" colorSpace="calibratedWhite"/>
+                                                                    <color key="backgroundColor" white="0.89999997620000005" alpha="1" colorSpace="calibratedWhite"/>
+                                                                </textFieldCell>
+                                                            </column>
+                                                            <column>
+                                                                <textFieldCell lineBreakMode="clipping" sendsActionOnEndEditing="YES" borderStyle="border" alignment="center" tag="7" title="0" drawsBackground="YES" id="970">
+                                                                    <font key="font" metaFont="label"/>
+                                                                    <color key="textColor" white="0.19841299949999999" alpha="1" colorSpace="calibratedWhite"/>
+                                                                    <color key="backgroundColor" white="0.89999997620000005" alpha="1" colorSpace="calibratedWhite"/>
+                                                                </textFieldCell>
+                                                            </column>
+                                                            <column>
+                                                                <textFieldCell lineBreakMode="clipping" sendsActionOnEndEditing="YES" borderStyle="border" alignment="center" tag="8" title="0" drawsBackground="YES" id="1019">
+                                                                    <font key="font" metaFont="label"/>
+                                                                    <color key="textColor" white="0.19841299949999999" alpha="1" colorSpace="calibratedWhite"/>
+                                                                    <color key="backgroundColor" white="0.89999997620000005" alpha="1" colorSpace="calibratedWhite"/>
+                                                                </textFieldCell>
+                                                            </column>
+                                                            <column>
+                                                                <textFieldCell lineBreakMode="clipping" sendsActionOnEndEditing="YES" borderStyle="border" alignment="center" tag="9" title="0" drawsBackground="YES" id="1002">
+                                                                    <font key="font" metaFont="label"/>
+                                                                    <color key="textColor" white="0.19841299949999999" alpha="1" colorSpace="calibratedWhite"/>
+                                                                    <color key="backgroundColor" white="0.89999997620000005" alpha="1" colorSpace="calibratedWhite"/>
+                                                                </textFieldCell>
+                                                            </column>
+                                                            <column>
+                                                                <textFieldCell lineBreakMode="clipping" sendsActionOnEndEditing="YES" borderStyle="border" alignment="center" tag="-1" title="0" drawsBackground="YES" id="981">
+                                                                    <font key="font" metaFont="label"/>
+                                                                    <color key="textColor" white="0.19841299949999999" alpha="1" colorSpace="calibratedWhite"/>
+                                                                    <color key="backgroundColor" white="0.89999997620000005" alpha="1" colorSpace="calibratedWhite"/>
+                                                                </textFieldCell>
+                                                            </column>
+                                                            <column>
+                                                                <textFieldCell lineBreakMode="clipping" sendsActionOnEndEditing="YES" borderStyle="border" alignment="center" tag="-1" title="0" drawsBackground="YES" id="1015">
+                                                                    <font key="font" metaFont="label"/>
+                                                                    <color key="textColor" white="0.19841299949999999" alpha="1" colorSpace="calibratedWhite"/>
+                                                                    <color key="backgroundColor" white="0.89999997620000005" alpha="1" colorSpace="calibratedWhite"/>
+                                                                </textFieldCell>
+                                                            </column>
+                                                        </cells>
+                                                    </matrix>
+                                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="12" translatesAutoresizingMaskIntoConstraints="NO" id="1008">
+                                                        <rect key="frame" x="158" y="91" width="16" height="20"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="center" title="+" id="1283">
+                                                            <font key="font" metaFont="system" size="14"/>
+                                                            <color key="textColor" white="0.0" alpha="1" colorSpace="calibratedWhite"/>
+                                                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="12" translatesAutoresizingMaskIntoConstraints="NO" id="1009">
+                                                        <rect key="frame" x="38" y="91" width="16" height="20"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="center" title="+" id="1284">
+                                                            <font key="font" metaFont="system" size="14"/>
+                                                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                    <slider horizontalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1010">
+                                                        <rect key="frame" x="12" y="122" width="11" height="26"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <sliderCell key="cell" controlSize="mini" continuous="YES" alignment="left" maxValue="7" doubleValue="1.2727273106575012" tickMarkPosition="right" sliderType="linear" id="1285">
+                                                            <font key="font" size="12" name="Helvetica"/>
+                                                        </sliderCell>
+                                                        <connections>
+                                                            <action selector="passNum:" target="973" id="1072"/>
+                                                        </connections>
+                                                    </slider>
+                                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="12" translatesAutoresizingMaskIntoConstraints="NO" id="1012">
+                                                        <rect key="frame" x="177" y="91" width="16" height="20"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="center" title="+" id="1286">
+                                                            <font key="font" metaFont="system" size="14"/>
+                                                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="12" translatesAutoresizingMaskIntoConstraints="NO" id="1013">
+                                                        <rect key="frame" x="98" y="91" width="16" height="20"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="center" title="+" id="1287">
+                                                            <font key="font" metaFont="system" size="14"/>
+                                                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                    <slider horizontalHuggingPriority="750" fixedFrame="YES" tag="2" translatesAutoresizingMaskIntoConstraints="NO" id="1016">
+                                                        <rect key="frame" x="53" y="122" width="11" height="26"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <sliderCell key="cell" controlSize="mini" continuous="YES" alignment="left" tag="2" maxValue="7" doubleValue="1" tickMarkPosition="right" sliderType="linear" id="1288">
+                                                            <font key="font" size="12" name="Helvetica"/>
+                                                        </sliderCell>
+                                                        <connections>
+                                                            <action selector="passNum:" target="973" id="1075"/>
+                                                        </connections>
+                                                    </slider>
+                                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="12" translatesAutoresizingMaskIntoConstraints="NO" id="1017">
+                                                        <rect key="frame" x="138" y="91" width="16" height="20"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="center" title="+" id="1289">
+                                                            <font key="font" metaFont="system" size="14"/>
+                                                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                    <slider horizontalHuggingPriority="750" fixedFrame="YES" tag="3" translatesAutoresizingMaskIntoConstraints="NO" id="1018">
+                                                        <rect key="frame" x="73" y="54" width="11" height="23"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <sliderCell key="cell" controlSize="mini" continuous="YES" alignment="left" tag="3" minValue="-1" maxValue="4" doubleValue="2" tickMarkPosition="right" sliderType="linear" id="1290">
+                                                            <font key="font" size="12" name="Helvetica"/>
+                                                        </sliderCell>
+                                                        <connections>
+                                                            <action selector="passDenom:" target="973" id="1047"/>
+                                                        </connections>
+                                                    </slider>
+                                                    <slider horizontalHuggingPriority="750" fixedFrame="YES" tag="11" translatesAutoresizingMaskIntoConstraints="NO" id="1020">
+                                                        <rect key="frame" x="232" y="54" width="11" height="23"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <sliderCell key="cell" controlSize="mini" continuous="YES" alignment="left" tag="11" minValue="-1" maxValue="4" doubleValue="-1" tickMarkPosition="right" sliderType="linear" id="1291">
+                                                            <font key="font" size="12" name="Helvetica"/>
+                                                        </sliderCell>
+                                                        <connections>
+                                                            <action selector="passDenom:" target="973" id="1066"/>
+                                                        </connections>
+                                                    </slider>
+                                                    <slider horizontalHuggingPriority="750" fixedFrame="YES" tag="1" translatesAutoresizingMaskIntoConstraints="NO" id="1021">
+                                                        <rect key="frame" x="33" y="54" width="11" height="23"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <sliderCell key="cell" controlSize="mini" continuous="YES" alignment="left" tag="1" minValue="-1" maxValue="4" doubleValue="2" tickMarkPosition="right" sliderType="linear" id="1292">
+                                                            <font key="font" size="12" name="Helvetica"/>
+                                                        </sliderCell>
+                                                        <connections>
+                                                            <action selector="passDenom:" target="973" id="1051"/>
+                                                        </connections>
+                                                    </slider>
+                                                    <slider horizontalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1022">
+                                                        <rect key="frame" x="12" y="54" width="11" height="23"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <sliderCell key="cell" controlSize="mini" continuous="YES" alignment="left" minValue="-1" maxValue="4" doubleValue="2" tickMarkPosition="right" sliderType="linear" id="1293">
+                                                            <font key="font" size="12" name="Helvetica"/>
+                                                        </sliderCell>
+                                                        <connections>
+                                                            <action selector="passDenom:" target="973" id="1052"/>
+                                                        </connections>
+                                                    </slider>
+                                                    <slider horizontalHuggingPriority="750" fixedFrame="YES" tag="1" translatesAutoresizingMaskIntoConstraints="NO" id="1023">
+                                                        <rect key="frame" x="32" y="122" width="11" height="26"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <sliderCell key="cell" controlSize="mini" continuous="YES" alignment="left" tag="1" maxValue="7" doubleValue="1" tickMarkPosition="right" sliderType="linear" id="1294">
+                                                            <font key="font" size="12" name="Helvetica"/>
+                                                        </sliderCell>
+                                                        <connections>
+                                                            <action selector="passNum:" target="973" id="1043"/>
+                                                        </connections>
+                                                    </slider>
+                                                    <slider horizontalHuggingPriority="750" fixedFrame="YES" tag="10" translatesAutoresizingMaskIntoConstraints="NO" id="1024">
+                                                        <rect key="frame" x="211" y="122" width="11" height="26"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <sliderCell key="cell" controlSize="mini" continuous="YES" alignment="left" tag="10" maxValue="7" tickMarkPosition="right" sliderType="linear" id="1295">
+                                                            <font key="font" size="12" name="Helvetica"/>
+                                                        </sliderCell>
+                                                        <connections>
+                                                            <action selector="passNum:" target="973" id="1077"/>
+                                                        </connections>
+                                                    </slider>
+                                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="12" translatesAutoresizingMaskIntoConstraints="NO" id="1025">
+                                                        <rect key="frame" x="198" y="91" width="16" height="20"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="center" title="+" id="1296">
+                                                            <font key="font" metaFont="system" size="14"/>
+                                                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                    <slider horizontalHuggingPriority="750" fixedFrame="YES" tag="8" translatesAutoresizingMaskIntoConstraints="NO" id="1028">
+                                                        <rect key="frame" x="173" y="54" width="11" height="23"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <sliderCell key="cell" controlSize="mini" continuous="YES" alignment="left" tag="8" minValue="-1" maxValue="4" doubleValue="-1" tickMarkPosition="right" sliderType="linear" id="1297">
+                                                            <font key="font" size="12" name="Helvetica"/>
+                                                        </sliderCell>
+                                                        <connections>
+                                                            <action selector="passDenom:" target="973" id="1071"/>
+                                                        </connections>
+                                                    </slider>
+                                                    <button toolTip="Set new beat groupings" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1082">
+                                                        <rect key="frame" x="186" y="24" width="75" height="32"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <buttonCell key="cell" type="push" title="Set" bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="1298">
+                                                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                            <font key="font" metaFont="smallSystem"/>
+                                                        </buttonCell>
+                                                        <connections>
+                                                            <action selector="setBeatGrouping:" target="-2" id="1087"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button toolTip="Change settings for all similar meters in score" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1084">
+                                                        <rect key="frame" x="177" y="15" width="87" height="16"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <buttonCell key="cell" type="check" title="All Instances " bezelStyle="regularSquare" imagePosition="left" alignment="left" controlSize="small" inset="2" id="1299">
+                                                            <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                                            <font key="font" metaFont="label"/>
+                                                        </buttonCell>
+                                                    </button>
+                                                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="62" translatesAutoresizingMaskIntoConstraints="NO" id="1085">
+                                                        <rect key="frame" x="195" y="3" width="66" height="16"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" selectable="YES" sendsActionOnEndEditing="YES" alignment="left" title="of this Meter" id="1300">
+                                                            <font key="font" metaFont="label"/>
+                                                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                    <matrix verticalHuggingPriority="750" fixedFrame="YES" mode="highlight" allowsEmptySelection="NO" autosizesCells="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1093">
+                                                        <rect key="frame" x="195" y="39" width="12" height="14"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                        <size key="cellSize" width="12" height="14"/>
+                                                        <size key="intercellSpacing" width="4" height="2"/>
+                                                        <buttonCell key="prototype" type="bevel" title="Cell" bezelStyle="regularSquare" image="tinyButton2" imagePosition="overlaps" alignment="center" alternateImage="tinyButtonH" continuous="YES" tag="-1" inset="2" id="1312">
+                                                            <behavior key="behavior" pushIn="YES" changeContents="YES" lightByContents="YES"/>
+                                                            <font key="font" metaFont="cellTitle"/>
+                                                        </buttonCell>
+                                                        <cells>
+                                                            <column>
+                                                                <buttonCell type="bevel" title="Cell" bezelStyle="regularSquare" image="tinyButton2" imagePosition="only" alignment="center" alternateImage="tinyButtonRedH" tag="128" inset="2" id="1090" customClass="RollingButtonCell">
+                                                                    <behavior key="behavior" pushIn="YES" changeContents="YES" lightByContents="YES"/>
+                                                                    <font key="font" metaFont="cellTitle"/>
+                                                                </buttonCell>
+                                                            </column>
+                                                        </cells>
+                                                        <connections>
+                                                            <action selector="doHotButton:" target="-2" id="1094"/>
+                                                        </connections>
+                                                    </matrix>
+                                                </subviews>
+                                            </view>
+                                        </tabViewItem>
+                                    </tabViewItems>
+                                </tabView>
+                                <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1126" customClass="TabControlView">
+                                    <rect key="frame" x="-8" y="145" width="274" height="22"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                    <subviews>
+                                        <button horizontalHuggingPriority="750" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1145">
+                                            <rect key="frame" x="12" y="6" width="13" height="13"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <buttonCell key="cell" type="disclosureTriangle" bezelStyle="disclosure" imagePosition="above" alignment="left" state="on" borderStyle="border" inset="2" id="1304">
+                                                <behavior key="behavior" pushIn="YES" changeBackground="YES" changeGray="YES" lightByContents="YES"/>
+                                                <font key="font" metaFont="system"/>
+                                            </buttonCell>
+                                            <connections>
+                                                <action selector="showHideTab:" target="135" id="1146"/>
+                                            </connections>
+                                        </button>
+                                        <imageView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1139">
+                                            <rect key="frame" x="8" y="18" width="284" height="4"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <imageCell key="cell" enabled="NO" refusesFirstResponder="YES" alignment="left" image="divider" id="1303"/>
+                                        </imageView>
+                                        <matrix verticalHuggingPriority="750" fixedFrame="YES" selectionByRect="NO" allowsEmptySelection="NO" autosizesCells="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1120">
+                                            <rect key="frame" x="32" y="3" width="216" height="16"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                            <size key="cellSize" width="54" height="16"/>
+                                            <size key="intercellSpacing" width="0.0" height="-1"/>
+                                            <buttonCell key="prototype" type="square" title="1" bezelStyle="shadowlessSquare" alignment="center" borderStyle="border" tag="-1" inset="2" id="1313">
+                                                <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                <font key="font" metaFont="label"/>
+                                            </buttonCell>
+                                            <cells>
+                                                <column>
+                                                    <buttonCell type="square" title="Time" bezelStyle="shadowlessSquare" image="tabClearSm" imagePosition="below" alignment="center" alternateImage="tabSelectedSm" state="on" inset="2" id="1100">
+                                                        <behavior key="behavior" pushIn="YES" changeContents="YES" lightByContents="YES"/>
+                                                        <font key="font" metaFont="label"/>
+                                                    </buttonCell>
+                                                </column>
+                                                <column>
+                                                    <buttonCell type="square" title="Time+" bezelStyle="shadowlessSquare" image="tabClearSm" imagePosition="below" alignment="center" alternateImage="tabSelectedSm" tag="1" inset="2" id="1125">
+                                                        <behavior key="behavior" pushIn="YES" changeContents="YES" lightByContents="YES"/>
+                                                        <font key="font" metaFont="label"/>
+                                                    </buttonCell>
+                                                </column>
+                                                <column>
+                                                    <buttonCell type="square" title="Partial MM" bezelStyle="shadowlessSquare" image="tabClearSm" imagePosition="below" alignment="center" alternateImage="tabSelectedSm" tag="2" inset="2" id="1110">
+                                                        <behavior key="behavior" pushIn="YES" changeContents="YES" lightByContents="YES"/>
+                                                        <font key="font" metaFont="label"/>
+                                                    </buttonCell>
+                                                </column>
+                                                <column>
+                                                    <buttonCell type="square" title="Beats" bezelStyle="shadowlessSquare" image="tabClearSm" imagePosition="below" alignment="center" alternateImage="tabSelectedSm" tag="3" inset="2" id="1104">
+                                                        <behavior key="behavior" pushIn="YES" changeContents="YES" lightByContents="YES"/>
+                                                        <font key="font" metaFont="label"/>
+                                                    </buttonCell>
+                                                </column>
+                                            </cells>
+                                            <connections>
+                                                <action selector="changeTabView:" target="1126" id="1128"/>
+                                            </connections>
+                                        </matrix>
+                                        <popUpButton fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1111" customClass="SmallPopUpButton">
+                                            <rect key="frame" x="251" y="2" width="18" height="18"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <popUpButtonCell key="cell" type="square" bezelStyle="shadowlessSquare" alignment="left" lineBreakMode="clipping" borderStyle="borderAndBezel" inset="2" pullsDown="YES" preferredEdge="maxY" selectedItem="1097" id="1302">
+                                                <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
+                                                <font key="font" metaFont="label"/>
+                                                <menu key="menu" title="OtherViews" id="1121">
+                                                    <items>
+                                                        <menuItem hidden="YES" id="1097"/>
+                                                        <menuItem title="Hide This Time Signature" tag="1" id="1133">
+                                                            <connections>
+                                                                <action selector="hideThisTimeSig:" target="-2" id="1136"/>
+                                                            </connections>
+                                                        </menuItem>
+                                                        <menuItem title="Show This Time Signature" tag="1" id="1134">
+                                                            <connections>
+                                                                <action selector="showThisTimeSig:" target="-2" id="1137"/>
+                                                            </connections>
+                                                        </menuItem>
+                                                        <menuItem title="Remove Graphic Time Sig" tag="1" id="1135">
+                                                            <connections>
+                                                                <action selector="deleteTimeSigs:" target="-2" id="1138"/>
+                                                            </connections>
+                                                        </menuItem>
+                                                        <menuItem isSeparatorItem="YES" id="1314">
+                                                            <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                                        </menuItem>
+                                                        <menuItem title="Add Cautionary Time Sigs" tag="4013" id="1315">
+                                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                                            <connections>
+                                                                <action selector="addCautionaryTSDoc:" target="-2" id="1318"/>
+                                                            </connections>
+                                                        </menuItem>
+                                                        <menuItem isSeparatorItem="YES" id="1316">
+                                                            <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                                        </menuItem>
+                                                        <menuItem title="Halve All Time Sigs" tag="1" id="1229">
+                                                            <connections>
+                                                                <action selector="halveAllTimeSigs:" target="-2" id="1231"/>
+                                                            </connections>
+                                                        </menuItem>
+                                                        <menuItem title="Double All Time Sigs" tag="1" id="1230">
+                                                            <connections>
+                                                                <action selector="doubleAllTimeSigs:" target="-2" id="1232"/>
+                                                            </connections>
+                                                        </menuItem>
+                                                    </items>
+                                                </menu>
+                                            </popUpButtonCell>
+                                        </popUpButton>
+                                        <imageView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1103">
+                                            <rect key="frame" x="8" y="0.0" width="264" height="4"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <imageCell key="cell" enabled="NO" refusesFirstResponder="YES" alignment="left" image="tabBase" id="1301"/>
+                                        </imageView>
+                                    </subviews>
+                                    <connections>
+                                        <outlet property="tabMatrix" destination="1120" id="1127"/>
+                                        <outlet property="tabView" destination="157" id="1130"/>
+                                        <outlet property="taggedBox" destination="135" id="1143"/>
+                                        <outlet property="toggleButton" destination="1145" id="1147"/>
+                                    </connections>
+                                </customView>
+                            </subviews>
+                        </view>
+                        <font key="titleFont" metaFont="system"/>
+                        <connections>
+                            <outlet property="tabControl" destination="1126" id="1144"/>
+                            <outlet property="tabMatrix" destination="1120" id="1131"/>
+                            <outlet property="tabView" destination="157" id="1132"/>
+                        </connections>
+                    </box>
+                </subviews>
+            </view>
+            <point key="canvasLocation" x="-1058" y="178"/>
+        </window>
+    </objects>
+    <resources>
+        <image name="divider" width="280" height="1"/>
+        <image name="tabBase" width="264" height="4"/>
+        <image name="tabClearSm" width="54" height="15"/>
+        <image name="tabSelectedSm" width="54" height="15"/>
+        <image name="tinyButton2" width="6" height="6"/>
+        <image name="tinyButtonH" width="6" height="6"/>
+        <image name="tinyButtonRedH" width="6" height="6"/>
+    </resources>
+</document>

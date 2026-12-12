@@ -1,0 +1,556 @@
+/*********************************************************************/
+/*********************************************************************/
+/***** Copyright 1993-2008  Keith A. Hamel - All Rights Reserved *****/
+/*****               ALL MATERIAL IN THIS FILE IS                *****/
+/*****     THE EXCLUSIVE PROPERTY OF KEITH A. HAMEL AND MAY      *****/
+/*****      NOT BE COPIED OR REPRODUCED IN ANY WAY OR FORM       *****/
+/*********************************************************************/
+/*********************************************************************/
+#import <AppKit/AppKit.h>
+#import <ApplicationServices/ApplicationServices.h>
+#import "NWTypes.h"
+
+/************************* CHAR EXTERNS **************************/
+
+extern CGGlyph CGDSharp[];    
+extern CGGlyph CGSharp[];   
+extern CGGlyph CGNatural[];   
+extern CGGlyph CGFlat[];    
+extern CGGlyph CGDFlat[];   
+extern CGGlyph CGQFlat[];    
+extern CGGlyph CGTQFlat[];   
+extern CGGlyph CGQSharp[];    
+extern CGGlyph CGTQSharp[];    
+extern CGGlyph CGNatSharp[];   
+extern CGGlyph CGNatNatural[];   
+extern CGGlyph CGNatFlat[];   
+extern CGGlyph CGNatDFlat[];    
+
+extern CGGlyph CGAccBracket[];   
+
+extern CGGlyph CGTrebleClef[];    
+extern CGGlyph CGAltoClef[];   
+extern CGGlyph CGBassClef[];   
+
+extern CGGlyph CGRepeatDots[];   
+
+extern CGGlyph CGAccent[];    
+extern CGGlyph CGTenuto[];   
+extern CGGlyph CGHatA[];   
+extern CGGlyph CGHatB[];  
+extern CGGlyph CGPlus[];    
+extern CGGlyph CGHarmonic[];    
+
+extern CGGlyph CGPed[];  
+extern CGGlyph CGPedOff[];  
+extern CGGlyph CGSigna[];  
+extern CGGlyph CGCoda[];   
+extern CGGlyph CGUpBow[];    
+extern CGGlyph CGDownBow[];   
+extern CGGlyph CGRepeatSign[];  
+extern CGGlyph CGComma[];   
+extern CGGlyph CGFermataA[];   
+extern CGGlyph CGFermataB[];    
+extern CGGlyph CGTurn[];    
+extern CGGlyph CGMordent[];  
+extern CGGlyph CGReverseMordent[];    
+extern CGGlyph CGTrill[];   
+extern CGGlyph CGWiggle[];  
+extern CGGlyph CGOctA[];   
+extern CGGlyph CGOctB[];    
+extern CGGlyph CGArp[];  
+extern CGGlyph CGCommonTime[];   
+extern CGGlyph CGCutTime[];    
+
+extern CGGlyph CGFFFF[];  
+extern CGGlyph CGFFF[];   
+extern CGGlyph CGFF[];   
+extern CGGlyph CGF[];   
+extern CGGlyph CGMF[]; 
+extern CGGlyph CGMP[]; 
+extern CGGlyph CGP[];
+extern CGGlyph CGPP[];    
+extern CGGlyph CGPPP[]; 
+extern CGGlyph CGPPPP[]; 
+extern CGGlyph CGFZ[];  
+extern CGGlyph CGSF[]; 
+extern CGGlyph CGZ[];   
+
+extern CGGlyph CGDoubleWholeNote[]; 
+extern CGGlyph CGWholeNote[];   
+extern CGGlyph CGQuarterNote[];  
+extern CGGlyph CGSixtyNote[];   
+extern CGGlyph CGHalfHead[];    
+extern CGGlyph CGQuarterHead[];  
+extern CGGlyph CGDiamondHead[];   
+extern CGGlyph CGSDiamondHead[];   
+extern CGGlyph CGODiamondHead[];   
+extern CGGlyph CGEFlagDown[];  
+extern CGGlyph CGEFlagUp[];    
+extern CGGlyph CGSFlagDown[];   
+extern CGGlyph CGSFlagUp[];    
+extern CGGlyph CGExtFlagDown[];   
+extern CGGlyph CGExtFlagUp[];    
+extern CGGlyph CGDot[];    
+extern CGGlyph CGBrackStart[];    
+extern CGGlyph CGBrackEnd[];    
+
+extern CGGlyph CGDoubleWholeRest[];  
+extern CGGlyph CGWholeRest[];   
+extern CGGlyph CGQuarterRest[];   
+extern CGGlyph CGEighthRest[];  
+extern CGGlyph CGSixteenthRest[];  
+extern CGGlyph CGThirtyRest[];  
+extern CGGlyph CGSixtyRest[];    
+extern CGGlyph CG128Rest[];    
+
+extern CGGlyph CGTuplet0[];
+extern CGGlyph CGTuplet1[];
+extern CGGlyph CGTuplet2[];
+extern CGGlyph CGTuplet3[];
+extern CGGlyph CGTuplet4[];
+extern CGGlyph CGTuplet5[];
+extern CGGlyph CGTuplet6[];
+extern CGGlyph CGTuplet7[];
+extern CGGlyph CGTuplet8[];
+extern CGGlyph CGTuplet9[];
+extern CGGlyph CGTS0[];
+extern CGGlyph CGTS1[];
+extern CGGlyph CGTS2[];
+extern CGGlyph CGTS3[];
+extern CGGlyph CGTS4[];
+extern CGGlyph CGTS5[];
+extern CGGlyph CGTS6[];
+extern CGGlyph CGTS7[];
+extern CGGlyph CGTS8[];
+extern CGGlyph CGTS9[];
+extern CGGlyph tupletArray[];
+
+extern CGGlyph CGDSharp[];
+extern CGGlyph CGSharp[];
+extern CGGlyph CGNatural[];
+extern CGGlyph CGFlat[];
+extern CGGlyph CGDFlat[];
+extern CGGlyph CGQFlat[];
+extern CGGlyph CGTQFlat[];
+extern CGGlyph CGQSharp[];
+extern CGGlyph CGTQSharp[];
+
+
+extern CGGlyph CGAccent[];
+extern CGGlyph CGPed[];
+extern CGGlyph CGPedOff[];
+extern CGGlyph CGSigna[];
+
+extern CGGlyph CGFFFF[];
+extern CGGlyph CGFFF[];
+extern CGGlyph CGFF[];
+extern CGGlyph CGF[];
+extern CGGlyph CGMF[];
+extern CGGlyph CGMP[];
+extern CGGlyph CGP[];
+extern CGGlyph CGPP[];
+extern CGGlyph CGPPP[];
+extern CGGlyph CGPPPP[];
+extern CGGlyph CGFZ[];
+extern CGGlyph CGSF[];
+
+extern CGGlyph CGQuarterNote[];
+extern CGGlyph CGSixtyNote[];
+extern CGGlyph CGNatLong[];
+extern CGGlyph CGNatWhole[];
+extern CGGlyph CGNatQuarterHead[];
+extern CGGlyph CGNatHalfHead[];
+extern CGGlyph CGNatEFlagUp[];
+extern CGGlyph CGNatEFlagDown[];
+extern CGGlyph CGNatSFlagUp[];
+extern CGGlyph CGNatSFlagDown[];
+extern CGGlyph CGNatDot[];
+
+extern CGGlyph CGQuarterNoteStem[];  
+extern CGGlyph CGHalfNoteStem[];  
+
+extern CGGlyph OPUSFFFF[];
+extern CGGlyph OPUSFFF[];
+extern CGGlyph OPUSFF[];
+extern CGGlyph OPUSF[];
+extern CGGlyph OPUSP[];
+extern CGGlyph OPUSPP[];
+extern CGGlyph OPUSPPP[];
+extern CGGlyph OPUSPPPP[];
+extern CGGlyph OPUSMP[];
+extern CGGlyph OPUSMF[];
+extern CGGlyph OPUSFZ[];
+extern CGGlyph OPUSSF[];
+extern CGGlyph OPUSZ[];
+extern CGGlyph OPUSFP[];
+extern CGGlyph OPUSFFP[];
+extern CGGlyph OPUSFFFP[];
+extern CGGlyph OPUSFPP[];
+extern CGGlyph OPUSFFPP[];
+extern CGGlyph OPUSFFFPP[];
+extern CGGlyph OPUSFPPP[];
+extern CGGlyph OPUSFFPPP[];
+extern CGGlyph OPUSFFFPPP[];
+extern CGGlyph OPUSSFZ[];
+extern CGGlyph OPUSSFP[];
+extern CGGlyph OPUSSFFZ[];
+extern CGGlyph OPUSSFFP[];
+
+extern CGGlyph INKPENFFFF[];
+extern CGGlyph INKPENFFF[];
+extern CGGlyph INKPENFF[];
+extern CGGlyph INKPENF[];
+extern CGGlyph INKPENP[];
+extern CGGlyph INKPENPP[];
+extern CGGlyph INKPENPPP[];
+extern CGGlyph INKPENPPPP[];
+extern CGGlyph INKPENMP[];
+extern CGGlyph INKPENMF[];
+extern CGGlyph INKPENFZ[];
+extern CGGlyph INKPENSF[];
+extern CGGlyph INKPENZ[];
+extern CGGlyph INKPENFP[];
+extern CGGlyph INKPENFFP[];
+extern CGGlyph INKPENFFFP[];
+extern CGGlyph INKPENFPP[];
+extern CGGlyph INKPENFFPP[];
+extern CGGlyph INKPENFFFPP[];
+extern CGGlyph INKPENFPPP[];
+extern CGGlyph INKPENFFPPP[];
+extern CGGlyph INKPENFFFPPP[];
+extern CGGlyph INKPENSFZ[];
+extern CGGlyph INKPENSFP[];
+extern CGGlyph INKPENSFFZ[];
+extern CGGlyph INKPENSFFP[];
+extern CGGlyph CGAccentDot[];
+extern CGGlyph CGDotAccent[];
+extern CGGlyph CGAccentTen[];
+extern CGGlyph CGTenAccent[];
+extern CGGlyph CGTenutoDot[];
+extern CGGlyph CGDotTenuto[];
+
+
+void newLoadFontGlyphs(int newFont);
+
+/************************* CHAR EXTERNS **************************/
+/*********************************************************************/
+@interface PSRenderer : NSObject
+/*********************************************************************/
+{
+}
+/*********************************************************************/
+BOOL calcAntialiasingOn(void);
+void PSInit( void );
+void FBchar(int aChar, float fSize);
+void PSStaff(float x1, float y1, float x2, float pSize);
+void PSOneStaff(float x1, float y1, float x2, float pSize);
+void PSTwoStaff(float x1, float y1, float x2, float pSize);
+void PSThreeStaff(float x1, float y1, float x2, float pSize);
+void PSFourStaff(float x1, float y1, float x2, float pSize);
+void PSSixStaff(float x1, float y1, float x2, float pSize);
+void PSPianoBrace(float x1, float y1, float x2, float y2, float pSize);
+void PSReversePianoBrace(float x1, float y1, float x2, float y2, float pSize);
+void PSDottedBarline(float x1, float y1, float x2, float y2, float pSize);
+void PSDrawBeam(float x1, float y1, float x2, float y2, float height);
+void PSSlur(float x1, float y1, float midX, float midY, float x4, float y4, float pSize, float thick);
+void PSCurve(float x1, float y1, float x2, float y2, float x3, float y3, float width);
+void PSDrawTS(float x1, float y1, int num, int denom, float pSize, int font);
+void PSDrawTuplet(float x1, float y1, float pSize, int tupletValue);
+void PSDrawRatio(float x1, float y1, float pSize, int tupletValue, int inTimeOf);
+void PSDownArrow(float midX, float midY, BOOL selected);
+void PSLeftArrow(float midX, float midY, BOOL selected);
+void PSRightArrow(float midX, float midY, BOOL selected);
+void PSspikeAbove(float x1, float y1, float pSize);
+void PSspikeBelow(float x1, float y1, float pSize);
+void PSFillOval(float w, float h, float x, float y);
+void PSFrameOval(float w, float h, float x, float y, float width);
+void PSDrawCresc(float x1, float y1, float x2, float y2, float pSize);
+void PSOctavaAbove(float x1, float y1, float x2, float pSize, int font);
+void PSSetDotted(float pSize);
+void PSOctavaBelow(float x1, float y1, float x2, float pSize, int font);
+void PSArpeggio(float x1, float y1, float y2, float pSize, int font);
+void PSMeasureRest(float x1, float y1, float x2, float pSize, int num, int font);
+void PSStartArrow(float left, float top, float bottom);
+void PSEndArrow(float right, float top, float bottom);
+void drawControlPoint(float xPos, float yPos, float pSize);
+void clearControlPoint(float xPos, float yPos, float pSize);
+void PSDrawTrem(float x1, float y1, float pSize, int num);
+void PSMaxBox(float x, float y, float w, float h, float pSize);
+void PSMaxBeat(float x, float y, float bPos, float pSize);
+void PSArrowLine(float x1, float y1, float x2, float y2, float pSize, float width);
+void PSDoubleArrowLine(float x1, float y1, float x2, float y2, float pSize, float width);
+void PSGliss(float x1, float y1, float x2, float y2, float pSize, int font);
+void PSGlissArrow(float x1, float y1, float x2, float y2, float pSize, int font);
+void PSBracketSingle(float x1, float y1, float x2, float y2, float pSize, float width);
+void PSBracketSingleUp(float x1, float y1, float x2, float y2, float pSize, float width);
+void PSEvanAbove(float x1, float y1, float x2, float y2, float pSize, float width);
+void PSEvanBelow(float x1, float y1, float x2, float y2, float pSize, float width);
+void PSBracketAbove(float x1, float y1, float x2, float y2, float pSize, float width);
+void PSBracketBelow(float x1, float y1, float x2, float y2, float pSize, float width);
+void PSTupletAbove(float x1, float y1, float x2, float y2, float pSize, float width);
+void PSTupletBelow(float x1, float y1, float x2, float y2, float pSize, float width);
+void PSPianoDownUp(float x1, float y1, float x2, float y2, float pSize, float width);
+void PSPianoStart(float x1, float y1, float x2, float y2, float pSize, float width);
+void PSPianoEnd(float x1, float y1, float x2, float y2, float pSize, float width);
+void PSFirstEnding(float x1, float y1, float x2, float pSize, float width);
+void PSSecondEnding(float x1, float y1, float x2, float pSize, float width);
+void PSNoEnding(float x1, float y1, float x2, float pSize, float width);
+void PSOtherEnding(float x1, float y1, float x2, float pSize, float width);
+/**********************************/
+void PSUpTriangleHead(float x1, float y1, float pSize);
+void PSDownTriangleHead(float x1, float y1, float pSize);
+void PSUpArrowHead(float x1, float y1, float pSize);
+void PSDownArrowHead(float x1, float y1, float pSize);
+void PSCSDiamondHead(float x1, float y1, float pSize);
+void PSCDiamondHead(float x1, float y1, float pSize);
+void PSXNoteHead(float x1, float y1, float pSize);
+void PSInhaleHead(float x1, float y1, float pSize);
+void PSExhaleHead(float x1, float y1, float pSize);
+void PSMTupletAbove(float x1, float y1, float x2, float y2, float pSize);
+void PSMTupletBelow(float x1, float y1, float x2, float y2, float pSize);
+void PSBrackDSharp(float x1, float y1, float pSize);
+void PSBrackSharp(float x1, float y1, float pSize);
+void PSBrackSharpNat(float x1, float y1, float pSize);
+void PSBrackNat(float x1, float y1, float pSize);
+void PSBrackNatNat(float x1, float y1, float pSize);
+void PSBrackFlat(float x1, float y1, float pSize);
+void PSBrackFlatNat(float x1, float y1, float pSize);
+void PSBrackDFlat(float x1, float y1, float pSize);
+void PSBrackTQSharp(float x1, float y1, float pSize);
+void PSBrackQSharp(float x1, float y1, float pSize);
+void PSBrackQFlat(float x1, float y1, float pSize);
+void PSBrackTQFlat(float x1, float y1, float pSize);
+void PSQuarterFlat(float x1, float y1, float pSize);
+void PSThreeQuarterFlat(float x1, float y1, float pSize);
+void PSQuarterSharp(float x1, float y1, float pSize);
+void PSThreeQuarterSharp(float x1, float y1, float pSize);
+void PSPatchChange(float x1, float y1, float pSize, int num);
+void PSBrace(float x1, float y1, float y2, float pSize);
+void PSBraceEnd(float x1, float y1, float y2, float pSize);
+void PSSystemDivider(float x1, float y1, float x2, float pSize);
+void PSStaffButton(float x1, float y1, BOOL selected);
+void PSSpineButton(float x1, float y1, BOOL selected);
+void PSBarlineButton(float x1, float y1, BOOL selected);
+void PSDrawBreve(float x1, float y1, float pSize);
+void PSConductor(float x1, float tStaff, float x2);
+void PSnewSlur(float x0, float y0, float xmax, float ymax, float x3, float y3, float pSize, float thick);
+
+void FBcharAt(int aChar, float fSize, float x1, float y1, NSFont *font);
+int cTup(int digit);
+void PSshowTupletAt(int value, float xPos, float yPos, float pSize);
+void PSDrawHGuide(float pos, float height);
+void PSDrawVGuide(float pos, float width);
+void PSSimpleLine(float x1, float y1, float x2, float y2);
+void drawLine(float x1, float y1, float x2, float y2);
+void drawLineWithWidth(float x1, float y1, float x2, float y2, float width);
+void drawRLineWithWidth(float x1, float y1, float dx, float dy, float width);
+void drawDoubleRLineWithWidth(float x1, float y1, float dx, float dy, float dx1, float dy1, float width);
+void PSBrackDFlatNat(float x1, float y1, float pSize);
+void PSTupletBracket(float x1, float y1, float x2, float y2, float pSize, float nWidth, int dir);
+void PSDrawLedgersDown(float xPos, float yPos, float lineHeight, float yMax, float pSize, float sSize, int font);
+void PSDrawLedgersUp(float xPos, float yPos, float lineHeight, float yMax, float pSize, float sSize, int font);
+void PSDrawWideLedgersDown(float xPos, float yPos, float lineHeight, float yMax, float pSize, float sSize);
+void PSDrawWideLedgersUp(float xPos, float yPos, float lineHeight, float yMax, float pSize, float sSize);
+void PSSetDotted(float pSize);
+void PSSetSolid(float pSize);
+void placeCharAt(char *str, float xPos, float yPos, NSFont *font);
+//void placeMusicCharAt(char *str, float xPos, float yPos, float pSize);
+void placeMusicCharAt(CGGlyph buffer[], size_t len, float xPos, float yPos, float pSize);
+void placeScriabinCharAt(CGGlyph buffer[], size_t len, float xPos, float yPos, float pSize);
+void placeMusicCharInContext(CGContextRef cgContext, CGGlyph buffer[], size_t len, float xPos, float yPos, float pSize);
+void drawMusicInContext(CGContextRef cgContext, const CGGlyph buffer[], size_t len, float xPos, float yPos, float pSize);
+void placeColouredCharAt(char *str, float xPos, float yPos, NSFont *font, NSColor *colour);
+void PSBackArrow(float midX, float midY, float pSize);
+void drawThinLine(float x1, float y1,float x2, float y2);
+void PSGlissNote(int type, float xStart, float yStart, float xEnd, float yEnd, float pSize, int glissLineType);
+void PSFrameRectWithWidth(NSRect rect, float width);
+void PSDrawHalfCresc(float x1,float y1, float midY, float x2,float y2, float pSize);
+void PSStaffAntialiased(float x1, float y1, float x2, float pSize);
+void PSStaff(float x1, float y1, float x2, float pSize);
+void PSBerioFlagAbove(float x1, float y1, float pSize, int numBeams);
+void PSBerioFlagBelow(float x1, float y1, float pSize, int numBeams);
+void PSDrawFermataSmall(float x1, float y1, float pSize, int type);
+void PSDrawFermataLarge(float x1, float y1, float pSize, int type);
+void PSFermSlash(float x1, float y1, float pSize);
+void PSShiftLeft (float midX, float midY);
+void PSShiftRight (float midX, float midY);
+void PSStrum(float x1,float y1, float pSize);
+void PSStrumD(float x1,float y1, float pSize);
+void PSStrumOpen(float x1,float y1, float pSize);
+void PSStrumOpenD(float x1,float y1, float pSize);
+void PSFlashArrow(NSRect rect);
+void PS4Staff(float x1, float y1,float x2, float pSize, int s1, int s2, int s3, int s4);
+void PS3Staff(float x1, float y1,float x2, float pSize, int s1, int s2, int s3);
+void PS2Staff(float x1, float y1,float x2, float pSize, int s1, int s2);
+void PSDrawTie (float x1Pos, float y1Pos, float x3Pos, float y3Pos, float pSize, float dir, float addH, float th, BOOL fixedHeight);
+void PSDrawDottedTie (float x1Pos, float y1Pos, float x3Pos, float y3Pos, float pSize, float dir, float addH, float th, BOOL fixedHeight);
+void PSContinueArrow(float left, float top, float bottom);
+void placeColouredStringAt(NSString *str, float xPos, float yPos, NSFont *font, NSColor *colour);
+void PSDrawCresc(float x1,float y1,float x2,float y2, float pSize);
+void PSDrawCrescNiente(float x1,float y1,float x2,float y2, float pSize);
+void PSSlur5(float x1,float y1,float x2,float y2,float x3,float y3,float x4,float y4,
+			 float x5,float y5,float pointSize, float thick);
+void PSNewSlur(float x0,float y0, float xmax, float ymax, float x3, float y3, float pSize, float thick);
+NSPoint calculateMidPoint(NSPoint p1, NSPoint p2, int direction);
+BOOL isAboveIntersect(NSPoint p1, NSPoint p2, NSPoint checkPoint);
+BOOL isBelowIntersect(NSPoint p1, NSPoint p2, NSPoint checkPoint);
+void checkDeltaRatio(float x1, float x2 , float x3, float *y1, float y2, float *y3);
+NSPoint calculateMidPointCheck(NSPoint *p1, NSPoint *p2, int direction, NSPoint checkPoint);
+BOOL checkContainsPoint(NSPoint p1, NSPoint p2, NSPoint p3, NSPoint check);
+void PSSoundStaff(float x1, float y1,float x2, float pSize);
+void PSFillOval(float x, float y, float w, float h);
+void PSFrameOval(float x, float y, float w, float h, float width);
+void PSThinBrace(float x1, float y1, float y2, float pointSize);
+void PSDrawKeySig(int keySig, float xPos, float midY,  int clef, float pSize);
+void PSDrawSharps(int numSharps, float xPos, float topLine,  int clef, float pSize);
+void PSDrawFlats(int numFlats, float xPos, float midLine, int clef, float pSize);
+void PSNewSlurCurve(float x0, float y0, float xmax, float ymax, float x3, float y3, float pSize, float thick, float curve);
+BOOL checkContainsPointCurve(NSPoint p1, NSPoint p2, NSPoint p3, NSPoint check, float curve);
+NSPoint calculateMidPointCheckCurve(NSPoint *p1, NSPoint *p2, int direction, NSPoint checkPoint, float curve);
+void PSNewCurve(float x0, float y0, float xmax, float ymax, float x3, float y3, float width, float curve);
+void PSThinBrace2(float x1, float y1, float y2, float pointSize);
+void PSPedalDown(float x1, float y1, float pSize);
+void PSPedalUp(float x1, float y1, float pSize);
+void PSDrawNum(float x1, float y1, int num, float pSize, int font);
+void PSFrameDashedRectWithWidth(NSRect theRect, float width);
+void PSFrameDashedOvalWithWidth(float x, float y, float w, float h, float width);
+void PSErase(float x1, float y1, float x2, float y2);
+void PSGuitarChar(float x1, float y1, float pSize);
+void PSDrawHook(float x1, float x2, float pSize);
+void PSDrawLinePath (float xStart, float yStart, float xEnd,float yEnd, float lWidth, int glissLineType);
+void PSBrackEighthAcc(float xPos, float yPos, int accidental, float pointSize);
+void PSEighthAcc(float xPos, float yPos, int accidental, float pointSize);
+void PSAccArrowUp(float x1, float y1, float pSize);
+void PSAccArrowDown(float x1, float y1, float pSize);
+void PSDrawTitle (float x1, float y1, float x2, float pSize, NSString *text, float beatPos);
+void PSDrawTitle2 (float x1, float y1, float pSize, NSString *text, float beatPos);
+void PSFifteenAbove(float x1, float y1, float x2, float pSize, int font);
+void PSFifteenBelow(float x1, float y1, float x2, float pSize, int font);
+void PSCurveArrow(float x1, float y1, float x2, float y2, float x3, float y3, float width, float pSize);
+void PSQuarterFlat(float x1, float y1, float pSize);
+void PSThreeQuarterFlat(float x1, float y1, float pSize);
+void PSQuarterSharp(float x1, float y1, float pSize);
+void PSThreeQuarterSharp(float x1, float y1, float pSize);
+void PSForceQuarterAcc(int whichOne, float x1, float y1, float pSize);
+void PSDrawMedLedgersDown(float xPos, float yPos, float lineHeight, float yMax, float pSize, float sSize, int font);
+void PSDrawMedLedgersUp(float xPos, float yPos, float lineHeight, float yMax, float pSize, float sSize, int font);
+void PSDrawCustomKeySig(float xPos, float bottomPos, int clef, float pSize, CustomAccArray *accArray);
+void PSDrawCustomKeySigNaturals(float xPos, float bottomPos, int clef, float pSize, CustomAccArray *accArray);
+void PSBankChange(float x1, float y1, float pSize, int num);
+void PSDrawBpfID(NSRect theRect, float pSize, int bpfID);
+void PSDrawBeatDuration(NSPoint endPoint, float bpfDuration, float pSize);
+void PSFwdBox(float x, float y, float w, float h, float pSize);
+void PSFwdBeat(float x, float y, float bPos, float pSize);
+void PSPFwdBeat(float x, float y, float bPos, float pSize);
+void PSGFwdBeat(float x, float y, float bPos, float pSize);
+void PSDrawNoteTuplet(float x1, float y1, float pSize, int tValue, int inTimeOf, int note1, int note2);
+void PSDrawSmallNote(float xPos, float yPos, float pSize, int noteType);
+void PSLFwdBeat (float x, float y, float bPos, float pSize);
+void PSKillFwdBox (float x, float y, float w, float h, float pSize);
+void PSKillFwdBeat (float x, float y, float bPos, float pSize);
+void PSDrawBartokPizz(float x, float y, float pSize);
+void PSDrawDamp(float x, float y, float pSize);
+void PSDrawDampAll(float x, float y, float pSize);
+void PSDrawNail(float x, float y, float pSize);
+void PSDrawNailPizz(float x, float y, float pSize);
+void PSStaffArray(float x1, float y1,float x2, float pSize, CustomLines *lineArray, NSColor *lColor, NSColor *bColor);
+void PSKeySwitch(float x1, float y1, float pSize, int num, NSColor *color);
+void PSControllerData(float x1, float y1, float pSize, int cNum, int num, NSColor *color);
+void setScriabin(float pSize);
+void PSDrawCrescNew(float x1,float y1, float x2, float y2, float midY, float pSize);
+void PSDrawCrescNienteNew(float x1,float y1,float x2,float y2, float midY, float pSize);
+void PSDrawHalfCrescNew(float x1, float y1, float y2, float x2, float y3, float y4, float pointSize);
+void PSTrill(float x1, float y1, float x2, float pSize, int font, int acc);
+void PSTrillEnd(float x1, float y1, float x2, float pSize, int font);
+void PSOctavaAboveStart(float x1, float y1, float x2, float pSize, int font);
+void PSOctavaAboveEnd(float x1, float y1, float x2, float pSize);
+void PSOctavaBelowStart(float x1, float y1, float x2, float pSize, int font);
+void PSOctavaBelowEnd(float x1, float y1, float x2, float pSize);
+void PSRevArrowLine(float x1, float y1, float x2, float y2, float pSize, float width);
+void PSBracketAboveStart(float x1, float y1, float x2, float y2, float pSize, float width);
+void PSBracketAboveEnd(float x1, float y1, float x2, float y2, float pSize, float width);
+void PSBracketBelowStart(float x1, float y1, float x2, float y2, float pSize, float width);
+void PSBracketBelowEnd(float x1, float y1, float x2, float y2, float pSize, float width);
+void PSTupletAboveStart(float x1, float y1, float x2, float y2, float pSize, float width);
+void PSTupletAboveEnd(float x1, float y1, float x2, float y2, float pSize, float width);
+void PSTupletBelowStart(float x1, float y1, float x2, float y2, float pSize, float width);
+void PSTupletBelowEnd(float x1, float y1, float x2, float y2, float pSize, float width);
+void PSPianoDownUpStart(float x1, float y1, float x2, float y2, float pSize, float width);
+void PSPianoDownUpEnd(float x1, float y1, float x2, float y2, float pSize, float width);
+void PSFirstEndingStart(float x1, float y1, float x2, float pSize, float width);
+void PSFirstEndingEnd(float x1, float y1, float x2, float pSize, float width);
+void PSEvanAboveStart(float x1, float y1, float x2, float y2, float pSize, float width);
+void PSEvanAboveEnd(float x1, float y1, float x2, float y2, float pSize, float width);
+void PSEvanBelowStart(float x1, float y1, float x2, float y2, float pSize, float width);
+void PSEvanBelowEnd(float x1, float y1, float x2, float y2, float pSize, float width);
+void PSFifteenAboveStart(float x1, float y1, float x2, float pSize, int font);
+void PSFifteenAboveEnd(float x1, float y1, float x2, float pSize);
+void PSFifteenBelowStart(float x1, float y1, float x2, float pSize, int font);
+void PSFifteenBelowEnd(float x1, float y1, float x2, float pSize);
+void PSOctavaMiddle(float x1, float y1, float x2, float pSize);
+void PSBracketSingleLeft(float x1, float y1, float x2, float y2, float pSize, float width);
+void PSPianoMidEnd(float x1, float y1, float x2, float y2, float pSize, float width);
+void PSAngledFermata (float x1, float y1, float pSize);
+void PSAngledFermataBelow (float x1, float y1, float pSize);
+void PSFillRect(NSRect aRect);
+
+void NSLogRect(NSString *name, CGRect rect);
+void PSDragArrow(NSPoint midArrow, float pSize);
+void PSPlus(float x1, float y1, float pSize);
+void PSSharpButton(NSPoint midPoint, float pSize);
+void PSFlatButton(NSPoint midPoint, float pSize);
+void PSRestButton(NSPoint midPoint, float pSize);
+void PSUndoButton(NSPoint midPoint, float pSize);
+float calcAntiAliasingWidth(void);
+void PSNewSlur5(float x0, float y0, float xmax, float ymax, float x3, float y3, float xmin, float ymin,float x5, float y5, float pSize, float thick);
+void PSNewCurve5(float x0, float y0, float xmax, float ymax, float x3, float y3, float xmin, float ymin, float x5, float y5, float width, float curve);
+void PSDrawTieClipped (float x1Pos, float y1Pos, float x3Pos, float y3Pos, float pSize, float dir, float addH, float th, BOOL fixedHeight, NSRect clipRect);
+void PSDrawDottedTieClipped (float x1Pos, float y1Pos, float x3Pos, float y3Pos, float pSize, float dir, float addH, float th, BOOL fixedHeight, NSRect clipRect);
+void PSSlurOutlet(NSPoint p1, NSPoint p2, NSPoint p3, NSPoint p4, NSPoint p5, float pSize);
+void PSNewSlur5Point(float x0, float y0, float xmax, float ymax, float x3, float y3, NSPoint p4, NSPoint p5, float pSize, float thick);
+void PSNewCurve5Point(float x0, float y0, float xmax, float ymax, float x3, float y3, NSPoint p4, NSPoint p5, float width, float curve);
+void PSCurve5(float x1, float y1, float x2, float y2, float x3, float y3, float x4, float y4, float x5, float y5, float width);
+void PSCurve5Arrow(float x1, float y1, float x2, float y2, float x3, float y3, float x4, float y4, float x5, float y5, float width, float pSize);
+void PSSquiggle(float x1, float y1, float x2, float y2, float pSize, float lWidth, int rCode);
+void PSSquiggle6Start(float x1, float y1, float x2, float y2, float pSize, float lWidth, int rCode);
+void PSSquiggle6Middle(float x1, float y1, float x2, float y2, float pSize, float lWidth, int rCode);
+void PSSquiggle6End(float x1, float y1, float x2, float y2, float pSize, float lWidth, int rCode);
+
+void PSDrawFreehand(float x1, float y1, float x2, float y2, NSMutableArray *pointList, float lineWidth, BOOL isClosed, int fillMethod, NSColor *lineColor, NSColor *fillColor, BOOL arrowStart, BOOL arrowEnd, float pSize);
+void PSDrawFreehandExtra(float x1, float y1, float x2, float y2, NSMutableArray *pointList, float lineWidth, NSPoint extra);
+void addCurveSegment (NSBezierPath *path, NSPoint p1, NSPoint p2, NSPoint p3);
+void calcExtraPoint(float x0p, float y0p, float xmax, float ymax, float x3p, float y3p, float *newX4, float *newY4, float *newX5, float *newY5);
+void addCurveSegment (NSBezierPath *path, NSPoint p1, NSPoint p2, NSPoint p3);
+void PSDrawFreehandCurve(float x1, float y1, float x2, float y2, NSMutableArray *pointList, float lineWidth, BOOL isClosed, int fillMethod, NSColor *lineColor, NSColor *fillColor, BOOL arrowStart, BOOL arrowEnd, float pSize);
+void PSPianoMidArrow(float x1, float y1, float x2, float y2, float pSize, float width);
+void PSPianoHump(float x1, float y1, float x2, float y2, float midX, float pSize, float width, int withBarArrow);
+void PSPianoHumpStart(float x1, float y1, float x2, float y2, float pSize, float width, int withBarArrow, NSMutableArray *pointList);
+void PSPianoHumpMiddle(float x1, float y1, float x2, float y2, float pSize, float width, int withBarArrow, NSMutableArray *pointList);
+void PSPianoHumpEnd(float x1, float y1, float x2, float y2, float pSize, float width, int withBarArrow, NSMutableArray *pointList);
+void PSPianoHumpComplete(float x1, float y1, float x2, float y2, float pSize, float width, int withBarArrow, NSMutableArray *pointList);
+
+
+void placeCypherCharAt(CGGlyph buffer[], size_t len, float xPos, float yPos, NSFont *font);
+
+void drawSquareHook(float x1, float y1, float x2, float y2, float width);
+void drawSquareGiftHook(float x1, float y1, float x2, float y2, float width);
+void drawSquareHookArrow(float x1, float y1, float x2, float y2, float width, float pSize);
+void drawAngleArrow(float x1, float y1, float x2, float y2, float width, float pSize);
+
+void PSTupletBracketCypher(float x1, float y1, float x2, float y2, float pSize, float nWidth, int dir);
+
+void placeFatCharAt(char *str, float xPos, float yPos, NSFont *font);
+void PSMedCClef(float x1, float y1, float pSize);
+void PSMedFClef(float x1, float y1, float pSize);
+void PSQuarterNaturalUp(float x1, float y1, float pSize);
+void PSQuarterNaturalDown(float x1, float y1, float pSize);
+void PSBrackQNatUp(float x1, float y1, float pSize);
+void PSBrackQNatDown(float x1, float y1, float pSize);
+
+void placeOpusCharAt(CGGlyph buffer[], size_t len, float xPos, float yPos, float pSize);
+void placeColourCharAt(char *str, float xPos, float yPos, NSFont *font, NSColor *color);
+void PSLachenClef(float x1, float y1, float pSize);
+void PSStringClef(float x1, float y1, float pSize);
+
+@end

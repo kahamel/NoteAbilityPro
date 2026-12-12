@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="25408" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES" customObjectInstantitationMethod="direct">
+    <dependencies>
+        <deployment identifier="macosx"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="25408"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <customObject id="-2" userLabel="File's Owner" customClass="EditMenuController">
+            <connections>
+                <outlet property="view" destination="qaO-jm-Phl" id="bMJ-42-7TR"/>
+            </connections>
+        </customObject>
+        <customObject id="-1" userLabel="First Responder" customClass="FirstResponder"/>
+        <customObject id="-3" userLabel="Application" customClass="NSObject"/>
+        <customView id="qaO-jm-Phl" customClass="EditMenu">
+            <rect key="frame" x="0.0" y="0.0" width="270" height="70"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+            <subviews>
+                <button tag="23" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="0OA-vd-Jql">
+                    <rect key="frame" x="4" y="35" width="30" height="30"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <buttonCell key="cell" type="bevel" bezelStyle="rounded" image="editLinkButton" imagePosition="only" alignment="center" alternateImage="editLinkButtonH" imageScaling="proportionallyDown" inset="2" id="0OA-ri-ajQ">
+                        <behavior key="behavior" pushIn="YES" changeContents="YES" lightByContents="YES"/>
+                        <font key="font" metaFont="system"/>
+                    </buttonCell>
+                    <connections>
+                        <action selector="doAction:" target="-2" id="Y9I-kf-MAK"/>
+                    </connections>
+                </button>
+                <button tag="6" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="BHl-PZ-FVz">
+                    <rect key="frame" x="37" y="35" width="30" height="30"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <buttonCell key="cell" type="bevel" bezelStyle="rounded" image="editAccentButton" imagePosition="only" alignment="center" alternateImage="editAccentButtonH" imageScaling="proportionallyDown" inset="2" id="q1p-Ah-xGQ">
+                        <behavior key="behavior" lightByContents="YES"/>
+                        <font key="font" metaFont="system"/>
+                    </buttonCell>
+                    <connections>
+                        <action selector="doAction:" target="-2" id="oR0-Ze-kij"/>
+                    </connections>
+                </button>
+                <button tag="7" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="MEG-wW-7wR">
+                    <rect key="frame" x="70" y="35" width="30" height="30"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <buttonCell key="cell" type="bevel" bezelStyle="rounded" image="editStaccButton" imagePosition="only" alignment="center" alternateImage="editStaccButtonH" imageScaling="proportionallyDown" inset="2" id="RqW-LY-btM">
+                        <behavior key="behavior" lightByContents="YES"/>
+                        <font key="font" metaFont="system"/>
+                    </buttonCell>
+                    <connections>
+                        <action selector="doAction:" target="-2" id="F7T-xq-JvM"/>
+                    </connections>
+                </button>
+                <button tag="8" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="gxU-cB-sGQ">
+                    <rect key="frame" x="103" y="35" width="30" height="30"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <buttonCell key="cell" type="bevel" bezelStyle="rounded" image="editTenutoButton" imagePosition="only" alignment="center" alternateImage="editTenutoButtonH" imageScaling="proportionallyDown" inset="2" id="R73-2p-UTg">
+                        <behavior key="behavior" lightByContents="YES"/>
+                        <font key="font" metaFont="system"/>
+                    </buttonCell>
+                    <connections>
+                        <action selector="doAction:" target="-2" id="mma-lq-a7Z"/>
+                    </connections>
+                </button>
+                <button tag="9" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="n6Z-Mi-opk">
+                    <rect key="frame" x="136" y="35" width="30" height="30"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <buttonCell key="cell" type="bevel" bezelStyle="rounded" image="editTieButton" imagePosition="only" alignment="center" alternateImage="editTieButtonH" imageScaling="proportionallyDown" inset="2" id="lca-g2-6LD">
+                        <behavior key="behavior" lightByContents="YES"/>
+                        <font key="font" metaFont="system"/>
+                    </buttonCell>
+                    <connections>
+                        <action selector="doAction:" target="-2" id="kxb-Vz-TOQ"/>
+                    </connections>
+                </button>
+                <button tag="10" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="G1W-rw-C8V">
+                    <rect key="frame" x="169" y="35" width="30" height="30"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <buttonCell key="cell" type="bevel" bezelStyle="rounded" image="editAccButton" imagePosition="only" alignment="center" alternateImage="editAccButtonH" imageScaling="proportionallyDown" inset="2" id="Wxi-X2-6Jq">
+                        <behavior key="behavior" lightByContents="YES"/>
+                        <font key="font" metaFont="system"/>
+                    </buttonCell>
+                    <connections>
+                        <action selector="doAction:" target="-2" id="Xtx-d1-FfJ"/>
+                    </connections>
+                </button>
+                <button tag="26" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="EAE-6b-LcF">
+                    <rect key="frame" x="202" y="35" width="30" height="30"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <buttonCell key="cell" type="bevel" bezelStyle="rounded" image="editUpArrow" imagePosition="only" alignment="center" alternateImage="editUpArrowH" imageScaling="proportionallyDown" inset="2" id="J4j-TI-yQi">
+                        <behavior key="behavior" lightByContents="YES"/>
+                        <font key="font" metaFont="system"/>
+                    </buttonCell>
+                    <connections>
+                        <action selector="doAction:" target="-2" id="XWw-rp-Eyf"/>
+                    </connections>
+                </button>
+                <button tag="27" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="ktK-KK-rjT">
+                    <rect key="frame" x="235" y="35" width="30" height="30"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <buttonCell key="cell" type="bevel" bezelStyle="rounded" image="editDownArrow" imagePosition="only" alignment="center" alternateImage="editDownArrowH" imageScaling="proportionallyDown" inset="2" id="KG5-Lm-ggZ">
+                        <behavior key="behavior" lightByContents="YES"/>
+                        <font key="font" metaFont="system"/>
+                    </buttonCell>
+                    <connections>
+                        <action selector="doAction:" target="-2" id="TI5-c2-ftI"/>
+                    </connections>
+                </button>
+                <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="7mF-eG-QcD">
+                    <rect key="frame" x="4" y="4" width="30" height="30"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <buttonCell key="cell" type="bevel" bezelStyle="rounded" image="editDeleteButton" imagePosition="only" alignment="center" alternateImage="editDeleteButtonH" imageScaling="proportionallyDown" inset="2" id="eQd-my-ANe">
+                        <behavior key="behavior" lightByContents="YES"/>
+                        <font key="font" metaFont="system"/>
+                    </buttonCell>
+                    <connections>
+                        <action selector="doAction:" target="-2" id="0i0-rY-uip"/>
+                    </connections>
+                </button>
+                <button tag="1" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="e12-bm-VqP">
+                    <rect key="frame" x="37" y="4" width="30" height="30"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <buttonCell key="cell" type="bevel" bezelStyle="rounded" image="editCutButton" imagePosition="only" alignment="center" alternateImage="editCutButtonH" imageScaling="proportionallyDown" inset="2" id="zq9-JN-T33">
+                        <behavior key="behavior" lightByContents="YES"/>
+                        <font key="font" metaFont="system"/>
+                    </buttonCell>
+                    <connections>
+                        <action selector="doAction:" target="-2" id="z0F-zm-7kE"/>
+                    </connections>
+                </button>
+                <button tag="2" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="egK-JY-Kyc">
+                    <rect key="frame" x="70" y="4" width="30" height="30"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <buttonCell key="cell" type="bevel" bezelStyle="rounded" image="editCopyButton" imagePosition="only" alignment="center" alternateImage="editCopyButtonH" imageScaling="proportionallyDown" inset="2" id="7dR-sZ-vnG">
+                        <behavior key="behavior" lightByContents="YES"/>
+                        <font key="font" metaFont="system"/>
+                    </buttonCell>
+                    <connections>
+                        <action selector="doAction:" target="-2" id="EjJ-wg-zaT"/>
+                    </connections>
+                </button>
+                <button tag="3" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="AMi-Uk-53T">
+                    <rect key="frame" x="103" y="4" width="30" height="30"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <buttonCell key="cell" type="bevel" bezelStyle="rounded" image="editPasteButton" imagePosition="only" alignment="center" alternateImage="editPasteButtonH" imageScaling="proportionallyDown" inset="2" id="rvh-a8-S0n">
+                        <behavior key="behavior" lightByContents="YES"/>
+                        <font key="font" metaFont="system"/>
+                    </buttonCell>
+                    <connections>
+                        <action selector="doAction:" target="-2" id="ztp-lL-Hca"/>
+                    </connections>
+                </button>
+                <button tag="4" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Ehi-rl-mxL">
+                    <rect key="frame" x="136" y="4" width="30" height="30"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <buttonCell key="cell" type="bevel" bezelStyle="rounded" image="editSlurButton" imagePosition="only" alignment="center" alternateImage="editSlurButtonH" imageScaling="proportionallyDown" inset="2" id="eMy-UN-76R">
+                        <behavior key="behavior" lightByContents="YES"/>
+                        <font key="font" metaFont="system"/>
+                    </buttonCell>
+                    <connections>
+                        <action selector="doAction:" target="-2" id="4hW-bo-1ol"/>
+                    </connections>
+                </button>
+                <button tag="5" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Jcf-F2-7iZ">
+                    <rect key="frame" x="169" y="4" width="30" height="30"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <buttonCell key="cell" type="bevel" bezelStyle="rounded" image="editBeamButton" imagePosition="only" alignment="center" alternateImage="editBeamButtonH" imageScaling="proportionallyDown" inset="2" id="xdm-IM-kTn">
+                        <behavior key="behavior" lightByContents="YES"/>
+                        <font key="font" metaFont="system"/>
+                    </buttonCell>
+                    <connections>
+                        <action selector="doAction:" target="-2" id="sCI-VB-tmh"/>
+                    </connections>
+                </button>
+                <button tag="24" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Lsu-af-PKf">
+                    <rect key="frame" x="202" y="4" width="30" height="30"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <buttonCell key="cell" type="bevel" bezelStyle="rounded" image="editLeftArrow" imagePosition="only" alignment="center" alternateImage="editLeftArrowH" imageScaling="proportionallyDown" inset="2" id="Vn2-O7-cFh">
+                        <behavior key="behavior" lightByContents="YES"/>
+                        <font key="font" metaFont="system"/>
+                    </buttonCell>
+                    <connections>
+                        <action selector="doAction:" target="-2" id="I1Z-9i-o6n"/>
+                    </connections>
+                </button>
+                <button tag="25" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="VAX-H6-ezh">
+                    <rect key="frame" x="235" y="4" width="30" height="30"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <buttonCell key="cell" type="bevel" bezelStyle="rounded" image="editRightArrow" imagePosition="only" alignment="center" alternateImage="editRightArrowH" imageScaling="proportionallyDown" inset="2" id="xkP-0t-I0Y">
+                        <behavior key="behavior" lightByContents="YES"/>
+                        <font key="font" metaFont="system"/>
+                    </buttonCell>
+                    <connections>
+                        <action selector="doAction:" target="-2" id="LZf-bm-khj"/>
+                    </connections>
+                </button>
+            </subviews>
+            <point key="canvasLocation" x="-77" y="-130"/>
+        </customView>
+    </objects>
+    <resources>
+        <image name="editAccButton" width="30" height="30"/>
+        <image name="editAccButtonH" width="30" height="30"/>
+        <image name="editAccentButton" width="30" height="30"/>
+        <image name="editAccentButtonH" width="30" height="30"/>
+        <image name="editBeamButton" width="30" height="30"/>
+        <image name="editBeamButtonH" width="30" height="30"/>
+        <image name="editCopyButton" width="30" height="30"/>
+        <image name="editCopyButtonH" width="30" height="30"/>
+        <image name="editCutButton" width="30" height="30"/>
+        <image name="editCutButtonH" width="30" height="30"/>
+        <image name="editDeleteButton" width="30" height="30"/>
+        <image name="editDeleteButtonH" width="30" height="30"/>
+        <image name="editDownArrow" width="30" height="30"/>
+        <image name="editDownArrowH" width="30" height="30"/>
+        <image name="editLeftArrow" width="30" height="30"/>
+        <image name="editLeftArrowH" width="30" height="30"/>
+        <image name="editLinkButton" width="30" height="30"/>
+        <image name="editLinkButtonH" width="30" height="30"/>
+        <image name="editPasteButton" width="30" height="30"/>
+        <image name="editPasteButtonH" width="30" height="30"/>
+        <image name="editRightArrow" width="30" height="30"/>
+        <image name="editRightArrowH" width="30" height="30"/>
+        <image name="editSlurButton" width="30" height="30"/>
+        <image name="editSlurButtonH" width="30" height="30"/>
+        <image name="editStaccButton" width="30" height="30"/>
+        <image name="editStaccButtonH" width="30" height="30"/>
+        <image name="editTenutoButton" width="30" height="30"/>
+        <image name="editTenutoButtonH" width="30" height="30"/>
+        <image name="editTieButton" width="30" height="30"/>
+        <image name="editTieButtonH" width="30" height="30"/>
+        <image name="editUpArrow" width="30" height="30"/>
+        <image name="editUpArrowH" width="30" height="30"/>
+    </resources>
+</document>

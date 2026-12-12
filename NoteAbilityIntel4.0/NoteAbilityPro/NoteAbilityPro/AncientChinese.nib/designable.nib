@@ -1,0 +1,612 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="11201" systemVersion="15G31" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none">
+    <dependencies>
+        <deployment version="1060" identifier="macosx"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="11201"/>
+        <capability name="box content view" minToolsVersion="7.0"/>
+    </dependencies>
+    <objects>
+        <customObject id="-2" userLabel="File's Owner" customClass="Controller">
+            <connections>
+                <outlet property="ancientChinesePanel" destination="5" id="DBQ-XU-Jkq"/>
+                <outlet property="ancientView" destination="147" id="AML-jc-eaA"/>
+            </connections>
+        </customObject>
+        <customObject id="-1" userLabel="First Responder" customClass="FirstResponder"/>
+        <customObject id="-3" userLabel="Application" customClass="NSObject"/>
+        <window title="Chinese Script Notation" allowsToolTipsWhenApplicationIsInactive="NO" autorecalculatesKeyViewLoop="NO" oneShot="NO" releasedWhenClosed="NO" visibleAtLaunch="NO" animationBehavior="default" id="5" userLabel="CypherPanel" customClass="NSPanel">
+            <windowStyleMask key="styleMask" titled="YES" closable="YES" utility="YES"/>
+            <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
+            <rect key="contentRect" x="223" y="-4" width="586" height="374"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="1920" height="1177"/>
+            <view key="contentView" misplaced="YES" id="10">
+                <rect key="frame" x="0.0" y="0.0" width="586" height="374"/>
+                <autoresizingMask key="autoresizingMask" heightSizable="YES"/>
+                <subviews>
+                    <customView misplaced="YES" id="147" customClass="AncientView">
+                        <rect key="frame" x="7" y="203" width="160" height="160"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                        <connections>
+                            <outlet property="beatOutlet" destination="kvW-j9-eHm" id="0aT-s2-Yzj"/>
+                            <outlet property="buttonMatrix" destination="gHx-S1-s3R" id="EWf-Kt-2eb"/>
+                            <outlet property="durationMatrix" destination="GLJ-gP-vM3" id="oyV-95-dpM"/>
+                            <outlet property="measureOutlet" destination="mMa-ng-BDZ" id="CFd-g3-ZSv"/>
+                            <outlet property="nextKeyView" destination="10" id="T19-TE-Huh"/>
+                            <outlet property="quintupletButton" destination="chH-5y-prJ" id="18o-8b-3JR"/>
+                            <outlet property="tripletButton" destination="wL9-zW-MgU" id="BBD-Mw-GeZ"/>
+                        </connections>
+                    </customView>
+                    <button verticalHuggingPriority="750" misplaced="YES" id="nVa-z9-GNc">
+                        <rect key="frame" x="431" y="100" width="146" height="36"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES"/>
+                        <buttonCell key="cell" type="squareTextured" title="Convert To Script" bezelStyle="texturedSquare" alignment="center" state="on" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="unE-pH-cdu">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="system"/>
+                        </buttonCell>
+                        <connections>
+                            <action selector="convertToAncient:" target="147" id="xZ0-eJ-GzW"/>
+                        </connections>
+                    </button>
+                    <button verticalHuggingPriority="750" misplaced="YES" id="0nW-LT-GaH">
+                        <rect key="frame" x="431" y="59" width="146" height="36"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES"/>
+                        <buttonCell key="cell" type="squareTextured" title="Convert To Western " bezelStyle="texturedSquare" alignment="center" state="on" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="Azp-QC-G5e">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="system"/>
+                        </buttonCell>
+                        <connections>
+                            <action selector="convertToWestern:" target="147" id="0BP-bd-adc"/>
+                        </connections>
+                    </button>
+                    <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" misplaced="YES" id="c2Q-fr-ivS">
+                        <rect key="frame" x="446" y="229" width="41" height="17"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES"/>
+                        <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" sendsActionOnEndEditing="YES" title="Mm:" id="4xE-qV-iBi">
+                            <font key="font" metaFont="cellTitle"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <button misplaced="YES" tag="1" id="8Ea-vo-ZlI">
+                        <rect key="frame" x="455" y="229" width="36" height="51"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES"/>
+                        <buttonCell key="cell" type="bevel" bezelStyle="rounded" image="cursorLeft" imagePosition="only" alignment="center" alternateImage="cursorLeftH" inset="2" id="0s1-XX-JGl">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="system"/>
+                        </buttonCell>
+                        <connections>
+                            <action selector="incementCursor:" target="147" id="MaP-RA-hqk"/>
+                        </connections>
+                    </button>
+                    <button misplaced="YES" tag="-1" id="Voi-fb-KdS">
+                        <rect key="frame" x="499" y="229" width="36" height="51"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES"/>
+                        <buttonCell key="cell" type="bevel" bezelStyle="rounded" image="cursorRight" imagePosition="only" alignment="center" alternateImage="cursorRightH" inset="2" id="fub-Al-mav">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="system"/>
+                        </buttonCell>
+                        <connections>
+                            <action selector="incementCursor:" target="147" id="i4g-W3-n1g"/>
+                        </connections>
+                    </button>
+                    <button verticalHuggingPriority="750" misplaced="YES" tag="1" id="4TP-Mh-uMH">
+                        <rect key="frame" x="450" y="144" width="54" height="49"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES"/>
+                        <buttonCell key="cell" type="squareTextured" bezelStyle="texturedSquare" image="cypherUndo" imagePosition="only" alignment="center" alternateImage="cypherUndoH" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="bjc-U8-aQP">
+                            <behavior key="behavior" lightByContents="YES"/>
+                            <font key="font" metaFont="system"/>
+                        </buttonCell>
+                        <connections>
+                            <action selector="doUndo:" target="147" id="mpt-te-znE"/>
+                        </connections>
+                    </button>
+                    <button verticalHuggingPriority="750" misplaced="YES" tag="-1" id="F18-2o-Wky">
+                        <rect key="frame" x="503" y="144" width="50" height="49"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES"/>
+                        <buttonCell key="cell" type="squareTextured" bezelStyle="texturedSquare" image="cypherRedo" imagePosition="only" alignment="center" alternateImage="cypherRedoH" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="mG8-Ya-QxD">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="system"/>
+                        </buttonCell>
+                        <connections>
+                            <action selector="doRedo:" target="147" id="3o6-dG-274"/>
+                        </connections>
+                    </button>
+                    <textField verticalHuggingPriority="750" misplaced="YES" id="mMa-ng-BDZ">
+                        <rect key="frame" x="447" y="203" width="46" height="22"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES"/>
+                        <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" title="1" drawsBackground="YES" id="YoV-Zc-Ezs">
+                            <font key="font" metaFont="cellTitle"/>
+                            <color key="textColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="gridColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                        <connections>
+                            <action selector="setMeasure:" target="147" id="qHM-0Y-1Al"/>
+                        </connections>
+                    </textField>
+                    <textField verticalHuggingPriority="750" misplaced="YES" id="kvW-j9-eHm">
+                        <rect key="frame" x="519" y="203" width="47" height="22"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES"/>
+                        <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" title="1.00" drawsBackground="YES" id="ZbG-bq-G06">
+                            <numberFormatter key="formatter" formatterBehavior="custom10_4" positiveFormat="#,##0.00" negativeFormat="#,##0.00" numberStyle="decimal" generatesDecimalNumbers="YES" paddingCharacter="*" minimumIntegerDigits="1" maximumIntegerDigits="32" minimumFractionDigits="2" maximumFractionDigits="2" decimalSeparator="." groupingSeparator="," currencyDecimalSeparator="." plusSign="+" minusSign="-" notANumberSymbol="NaN" perMillSymbol="‰" percentSymbol="%" exponentSymbol="E" positivePrefix="" positiveSuffix="" negativePrefix="-" negativeSuffix="" id="zlO-Ib-pym">
+                                <real key="minimum" value="1"/>
+                                <real key="maximum" value="32"/>
+                            </numberFormatter>
+                            <font key="font" metaFont="cellTitle"/>
+                            <color key="textColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="gridColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                        <connections>
+                            <action selector="setBeat:" target="147" id="Cvc-Hq-iH3"/>
+                        </connections>
+                    </textField>
+                    <matrix verticalHuggingPriority="750" misplaced="YES" tag="3" mode="highlight" allowsEmptySelection="NO" autosizesCells="NO" id="gHx-S1-s3R">
+                        <rect key="frame" x="179" y="190" width="184" height="136"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        <size key="cellSize" width="46" height="34"/>
+                        <buttonCell key="prototype" type="smallSquare" bezelStyle="smallSquare" imagePosition="overlaps" alignment="center" state="on" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="Hlp-LZ-OKW">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="system"/>
+                        </buttonCell>
+                        <cells>
+                            <column>
+                                <buttonCell type="smallSquare" bezelStyle="smallSquare" image="ancient03" imagePosition="overlaps" alignment="center" state="on" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="YcE-TO-9AX">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                                <buttonCell type="smallSquare" bezelStyle="smallSquare" image="ancient07" imagePosition="only" alignment="center" state="on" borderStyle="border" tag="4" imageScaling="proportionallyDown" inset="2" id="9mu-Rg-9DU">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                                <buttonCell type="smallSquare" bezelStyle="smallSquare" image="ancient11" imagePosition="overlaps" alignment="center" state="on" borderStyle="border" tag="8" imageScaling="proportionallyDown" inset="2" id="dfj-yt-hiR">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                                <buttonCell type="smallSquare" bezelStyle="smallSquare" image="ancient15" imagePosition="overlaps" alignment="center" state="on" borderStyle="border" tag="12" imageScaling="proportionallyDown" inset="2" id="8zt-md-Bf4">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="smallSquare" bezelStyle="smallSquare" image="ancient04" imagePosition="overlaps" alignment="center" state="on" borderStyle="border" tag="1" imageScaling="proportionallyDown" inset="2" id="9ET-Ee-Ia4">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                                <buttonCell type="smallSquare" bezelStyle="smallSquare" image="ancient08" imagePosition="overlaps" alignment="center" state="on" borderStyle="border" tag="5" imageScaling="proportionallyDown" inset="2" id="YaD-iR-zhf">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                                <buttonCell type="smallSquare" bezelStyle="smallSquare" image="ancient12" imagePosition="only" alignment="center" state="on" borderStyle="border" tag="9" imageScaling="proportionallyDown" inset="2" id="fLN-1f-Kie">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                                <buttonCell type="smallSquare" bezelStyle="smallSquare" image="ancient16" imagePosition="overlaps" alignment="center" state="on" borderStyle="border" tag="13" imageScaling="proportionallyDown" inset="2" id="tc0-g4-MnX">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="smallSquare" bezelStyle="smallSquare" image="ancient05" imagePosition="only" alignment="center" state="on" borderStyle="border" tag="2" imageScaling="proportionallyDown" inset="2" id="6Mw-Ny-AkJ">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                                <buttonCell type="smallSquare" bezelStyle="smallSquare" image="ancient09" imagePosition="only" alignment="center" state="on" borderStyle="border" tag="6" imageScaling="proportionallyDown" inset="2" id="weZ-Mx-gbF">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                                <buttonCell type="smallSquare" bezelStyle="smallSquare" image="ancient13" imagePosition="only" alignment="center" state="on" borderStyle="border" tag="10" imageScaling="proportionallyDown" inset="2" id="jAx-hX-Pe0">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                                <buttonCell type="smallSquare" bezelStyle="smallSquare" image="ancient17" imagePosition="overlaps" alignment="center" state="on" borderStyle="border" tag="14" imageScaling="proportionallyDown" inset="2" id="KfH-nX-xpa">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="smallSquare" bezelStyle="smallSquare" image="ancient06" imagePosition="overlaps" alignment="center" state="on" borderStyle="border" tag="3" imageScaling="proportionallyDown" inset="2" id="rUQ-Zy-LNS">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                                <buttonCell type="smallSquare" bezelStyle="smallSquare" image="ancient10" imagePosition="overlaps" alignment="center" state="on" borderStyle="border" tag="7" imageScaling="proportionallyDown" inset="2" id="qvU-vS-z3B">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                                <buttonCell type="smallSquare" bezelStyle="smallSquare" image="ancient14" imagePosition="overlaps" alignment="center" state="on" borderStyle="border" tag="11" imageScaling="proportionallyDown" inset="2" id="YIi-0G-sSA">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                                <buttonCell type="smallSquare" bezelStyle="smallSquare" image="ancient18" imagePosition="overlaps" alignment="center" state="on" borderStyle="border" tag="15" imageScaling="proportionallyDown" inset="2" id="k44-fV-LFg">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                            </column>
+                        </cells>
+                        <connections>
+                            <action selector="sendPitchNumber:" target="147" id="cxO-ws-MiJ"/>
+                        </connections>
+                    </matrix>
+                    <box autoresizesSubviews="NO" misplaced="YES" borderType="line" titlePosition="noTitle" id="4m8-Jz-J9e">
+                        <rect key="frame" x="169" y="31" width="257" height="74"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES"/>
+                        <view key="contentView" id="PqK-qn-Qgf">
+                            <rect key="frame" x="1" y="1" width="255" height="72"/>
+                            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                            <subviews>
+                                <matrix toolTip="Set rhythmic value" verticalHuggingPriority="750" misplaced="YES" allowsEmptySelection="NO" autosizesCells="NO" id="GLJ-gP-vM3">
+                                    <rect key="frame" x="8" y="4" width="238" height="24"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                                    <size key="cellSize" width="34" height="24"/>
+                                    <size key="intercellSpacing" width="0.0" height="3"/>
+                                    <textFieldCell key="prototype" controlSize="small" lineBreakMode="clipping" sendsActionOnEndEditing="YES" title="Text" id="Rrr-8M-GFo">
+                                        <font key="font" metaFont="smallSystem"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                    <cells>
+                                        <column>
+                                            <buttonCell type="radio" imagePosition="left" alignment="left" controlSize="small" tag="3" inset="2" id="brD-lm-En5">
+                                                <behavior key="behavior" pushIn="YES" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                                <font key="font" size="12" name="Helvetica"/>
+                                            </buttonCell>
+                                        </column>
+                                        <column>
+                                            <buttonCell type="radio" imagePosition="left" alignment="left" controlSize="small" state="on" tag="4" inset="2" id="yF1-2x-dJO">
+                                                <behavior key="behavior" pushIn="YES" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                                <font key="font" size="12" name="Helvetica"/>
+                                            </buttonCell>
+                                        </column>
+                                        <column>
+                                            <buttonCell type="radio" imagePosition="left" alignment="left" controlSize="small" tag="5" inset="2" id="r8Q-pi-YbC">
+                                                <behavior key="behavior" pushIn="YES" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                                <font key="font" size="12" name="Helvetica"/>
+                                            </buttonCell>
+                                        </column>
+                                        <column>
+                                            <buttonCell type="radio" imagePosition="left" alignment="left" controlSize="small" tag="6" inset="2" id="Mvn-38-SKf">
+                                                <behavior key="behavior" pushIn="YES" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                                <font key="font" size="12" name="Helvetica"/>
+                                            </buttonCell>
+                                        </column>
+                                        <column>
+                                            <buttonCell type="radio" imagePosition="left" alignment="left" controlSize="small" tag="7" inset="2" id="zTY-Fj-CdS">
+                                                <behavior key="behavior" pushIn="YES" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                                <font key="font" size="12" name="Helvetica"/>
+                                            </buttonCell>
+                                        </column>
+                                        <column>
+                                            <buttonCell type="radio" bezelStyle="regularSquare" imagePosition="left" alignment="left" controlSize="small" tag="8" inset="2" id="H83-8s-yV0">
+                                                <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                                <font key="font" size="12" name="Helvetica"/>
+                                            </buttonCell>
+                                        </column>
+                                        <column>
+                                            <buttonCell type="radio" bezelStyle="regularSquare" imagePosition="left" alignment="left" controlSize="small" tag="9" inset="2" id="u0h-Nu-KbH">
+                                                <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                                <font key="font" size="12" name="Helvetica"/>
+                                            </buttonCell>
+                                        </column>
+                                    </cells>
+                                    <connections>
+                                        <action selector="sendDurationTagValue:" target="147" id="jkP-PA-pYK"/>
+                                    </connections>
+                                </matrix>
+                                <imageView misplaced="YES" id="lnF-ke-elv">
+                                    <rect key="frame" x="-55" y="31" width="350" height="35"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <imageCell key="cell" refusesFirstResponder="YES" alignment="left" image="cypherNoteValues" id="FIy-sT-fSg"/>
+                                </imageView>
+                            </subviews>
+                        </view>
+                    </box>
+                    <imageView misplaced="YES" id="M15-Tw-vLa">
+                        <rect key="frame" x="181" y="113" width="217" height="21"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <imageCell key="cell" enabled="NO" refusesFirstResponder="YES" alignment="left" image="tuplets4" id="v1g-Az-7HQ"/>
+                    </imageView>
+                    <button toolTip="Engage triplet" misplaced="YES" id="wL9-zW-MgU">
+                        <rect key="frame" x="178" y="106" width="81" height="29"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <buttonCell key="cell" type="check" bezelStyle="regularSquare" imagePosition="left" alignment="left" controlSize="small" inset="2" id="5Jh-Id-t4Y">
+                            <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                            <font key="font" metaFont="system" size="14"/>
+                        </buttonCell>
+                        <connections>
+                            <action selector="doTriplet:" target="147" id="7Zu-ka-4jF"/>
+                        </connections>
+                    </button>
+                    <button toolTip="Engage quintuplet" misplaced="YES" tag="1" id="chH-5y-prJ">
+                        <rect key="frame" x="295" y="108" width="83" height="27"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <buttonCell key="cell" type="check" bezelStyle="regularSquare" imagePosition="left" alignment="left" controlSize="small" tag="1" inset="2" id="RSq-uk-1te">
+                            <behavior key="behavior" pushIn="YES" changeContents="YES" lightByContents="YES"/>
+                            <font key="font" metaFont="system" size="14"/>
+                        </buttonCell>
+                        <connections>
+                            <action selector="doQuintuplet:" target="147" id="DCa-y4-PSw"/>
+                        </connections>
+                    </button>
+                    <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" misplaced="YES" id="b4b-of-FSc">
+                        <rect key="frame" x="519" y="228" width="42" height="17"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES"/>
+                        <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" sendsActionOnEndEditing="YES" title="Beat:" id="eYJ-d9-Ac1">
+                            <font key="font" metaFont="cellTitle"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <matrix verticalHuggingPriority="750" misplaced="YES" tag="3" mode="highlight" allowsEmptySelection="NO" autosizesCells="NO" id="gOQ-dh-8TP">
+                        <rect key="frame" x="213" y="333" width="102" height="34"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        <size key="cellSize" width="34" height="34"/>
+                        <buttonCell key="prototype" type="smallSquare" bezelStyle="smallSquare" imagePosition="overlaps" alignment="center" state="on" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="KaV-DN-ufv">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="system"/>
+                        </buttonCell>
+                        <cells>
+                            <column>
+                                <buttonCell type="smallSquare" bezelStyle="smallSquare" image="ancient01" imagePosition="only" alignment="center" state="on" borderStyle="border" inset="2" id="YZj-hP-Wyc">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="smallSquare" bezelStyle="smallSquare" image="ancient02" imagePosition="only" alignment="center" state="on" borderStyle="border" tag="1" inset="2" id="vbh-fS-XNl">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="smallSquare" bezelStyle="smallSquare" alignment="center" state="on" borderStyle="border" tag="2" inset="2" id="hca-Ye-Myo">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                            </column>
+                        </cells>
+                        <connections>
+                            <action selector="sendCircle:" target="147" id="xle-qc-ObD"/>
+                        </connections>
+                    </matrix>
+                    <matrix verticalHuggingPriority="750" misplaced="YES" tag="3" mode="highlight" allowsEmptySelection="NO" autosizesCells="NO" id="Lzp-9K-OU0">
+                        <rect key="frame" x="179" y="148" width="136" height="34"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        <size key="cellSize" width="34" height="34"/>
+                        <buttonCell key="prototype" type="smallSquare" bezelStyle="smallSquare" imagePosition="overlaps" alignment="center" state="on" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="e2E-LM-5pM">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="system"/>
+                        </buttonCell>
+                        <cells>
+                            <column>
+                                <buttonCell type="smallSquare" bezelStyle="smallSquare" imagePosition="only" alignment="center" state="on" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="Fz9-pK-gkC">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="smallSquare" bezelStyle="smallSquare" image="ancient19" imagePosition="only" alignment="center" state="on" borderStyle="border" tag="1" imageScaling="proportionallyDown" inset="2" id="Bcf-Hj-0XJ">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="smallSquare" bezelStyle="smallSquare" image="ancient21" imagePosition="only" alignment="center" state="on" borderStyle="border" tag="2" imageScaling="proportionallyDown" inset="2" id="o42-D3-ati">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="smallSquare" bezelStyle="smallSquare" image="ancient22" imagePosition="overlaps" alignment="center" state="on" borderStyle="border" tag="3" imageScaling="proportionallyDown" inset="2" id="B7u-Xz-yTi">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                            </column>
+                        </cells>
+                        <connections>
+                            <action selector="sendAddition:" target="147" id="7su-ig-d29"/>
+                        </connections>
+                    </matrix>
+                    <matrix verticalHuggingPriority="750" misplaced="YES" tag="3" mode="highlight" allowsEmptySelection="NO" autosizesCells="NO" id="bL6-06-zhD">
+                        <rect key="frame" x="323" y="148" width="100" height="34"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        <size key="cellSize" width="50" height="34"/>
+                        <buttonCell key="prototype" type="smallSquare" bezelStyle="smallSquare" imagePosition="overlaps" alignment="center" state="on" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="EhV-Ss-oNT">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="system"/>
+                        </buttonCell>
+                        <cells>
+                            <column>
+                                <buttonCell type="smallSquare" bezelStyle="smallSquare" imagePosition="only" alignment="center" state="on" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="qtl-Px-XNT">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="smallSquare" title="+ Tie" bezelStyle="smallSquare" imagePosition="overlaps" alignment="center" state="on" borderStyle="border" tag="1" imageScaling="proportionallyDown" inset="2" id="ag0-VW-VT5">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                            </column>
+                        </cells>
+                        <connections>
+                            <action selector="tieCypherNotes:" target="147" id="rMf-xw-JzQ"/>
+                        </connections>
+                    </matrix>
+                    <button verticalHuggingPriority="750" misplaced="YES" id="QFC-h2-z2K">
+                        <rect key="frame" x="8" y="74" width="157" height="36"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                        <buttonCell key="cell" type="squareTextured" title="Load Next From Score" bezelStyle="texturedSquare" alignment="center" state="on" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="2Fn-4w-PUJ">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="system"/>
+                        </buttonCell>
+                        <connections>
+                            <action selector="loadFromScore:" target="147" id="UwL-h9-UJn"/>
+                        </connections>
+                    </button>
+                    <button verticalHuggingPriority="750" misplaced="YES" id="9cw-tY-Be0">
+                        <rect key="frame" x="9" y="33" width="157" height="36"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                        <buttonCell key="cell" type="squareTextured" title="Return To Score" bezelStyle="texturedSquare" alignment="center" state="on" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="cgD-rO-wW0">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="system"/>
+                        </buttonCell>
+                        <connections>
+                            <action selector="returnToScore:" target="147" id="DVz-kA-eXQ"/>
+                        </connections>
+                    </button>
+                    <button verticalHuggingPriority="750" misplaced="YES" id="56">
+                        <rect key="frame" x="63" y="150" width="102" height="43"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                        <buttonCell key="cell" type="squareTextured" title="Enter" bezelStyle="texturedSquare" image="return" imagePosition="right" alignment="center" state="on" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="59">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="system"/>
+                            <string key="keyEquivalent" base64-UTF8="YES">
+DQ
+</string>
+                            <connections>
+                                <action selector="enterCypher:" target="147" id="XFr-LN-ybZ"/>
+                            </connections>
+                        </buttonCell>
+                    </button>
+                    <matrix verticalHuggingPriority="750" misplaced="YES" mode="highlight" allowsEmptySelection="NO" autosizesCells="NO" id="W2o-jc-4Vr">
+                        <rect key="frame" x="403" y="309" width="174" height="29"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        <size key="cellSize" width="29" height="29"/>
+                        <buttonCell key="prototype" type="smallSquare" bezelStyle="smallSquare" imagePosition="overlaps" alignment="center" state="on" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="Gsb-1H-PK5">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="system"/>
+                        </buttonCell>
+                        <cells>
+                            <column>
+                                <buttonCell type="smallSquare" bezelStyle="smallSquare" image="acc0" imagePosition="overlaps" alignment="center" tag="-2" imageScaling="proportionallyDown" inset="2" id="a9I-Xg-ILZ">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="smallSquare" bezelStyle="smallSquare" image="acc1" imagePosition="overlaps" alignment="center" alternateImage="acc1H" tag="-1" imageScaling="proportionallyDown" inset="2" id="fxY-Tm-QDN">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="smallSquare" bezelStyle="smallSquare" image="acc2" imagePosition="overlaps" alignment="center" alternateImage="acc2H" imageScaling="proportionallyDown" inset="2" id="QuL-Pr-pEJ">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="smallSquare" bezelStyle="smallSquare" image="acc3" imagePosition="only" alignment="center" alternateImage="acc3H" state="on" tag="1" imageScaling="proportionallyDown" inset="2" id="ug0-gi-AbA">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="smallSquare" bezelStyle="smallSquare" image="acc4" imagePosition="overlaps" alignment="center" alternateImage="acc4H" state="on" tag="2" imageScaling="proportionallyDown" inset="2" id="abQ-2V-Mkb">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="smallSquare" bezelStyle="smallSquare" image="accC" imagePosition="overlaps" alignment="center" alternateImage="accCH" state="on" tag="3" imageScaling="proportionallyDown" inset="2" id="Dns-Xe-cG9">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                            </column>
+                        </cells>
+                        <connections>
+                            <action selector="sendAccidentalTagValue:" target="147" id="dTi-GL-6ZW"/>
+                        </connections>
+                    </matrix>
+                    <matrix verticalHuggingPriority="750" misplaced="YES" tag="3" mode="highlight" allowsEmptySelection="NO" autosizesCells="NO" id="UT7-An-TO5">
+                        <rect key="frame" x="63" y="112" width="104" height="34"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        <size key="cellSize" width="104" height="34"/>
+                        <buttonCell key="prototype" type="smallSquare" bezelStyle="smallSquare" imagePosition="overlaps" alignment="center" state="on" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="mE3-JK-3oC">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="system"/>
+                        </buttonCell>
+                        <cells>
+                            <column>
+                                <buttonCell type="smallSquare" title="+ 1 Beat Rest" bezelStyle="smallSquare" imagePosition="overlaps" alignment="center" state="on" borderStyle="border" tag="1" imageScaling="proportionallyDown" inset="2" id="e81-cg-tPh">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                            </column>
+                        </cells>
+                        <connections>
+                            <action selector="enterRest:" target="147" id="uoB-Jf-OAo"/>
+                        </connections>
+                    </matrix>
+                    <button verticalHuggingPriority="750" misplaced="YES" id="7jT-gw-6Ga">
+                        <rect key="frame" x="431" y="18" width="146" height="36"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES"/>
+                        <buttonCell key="cell" type="squareTextured" title="Convert To Jianpu" bezelStyle="texturedSquare" alignment="center" state="on" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="8BQ-P6-019">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="system"/>
+                        </buttonCell>
+                        <connections>
+                            <action selector="convertToCypher:" target="147" id="eBC-d8-8u3"/>
+                        </connections>
+                    </button>
+                </subviews>
+            </view>
+            <connections>
+                <outlet property="initialFirstResponder" destination="147" id="2st-pF-opW"/>
+            </connections>
+            <point key="canvasLocation" x="357" y="86"/>
+        </window>
+        <collectionViewItem id="849"/>
+        <userDefaultsController representsSharedInstance="YES" id="1390"/>
+    </objects>
+    <resources>
+        <image name="acc0" width="28" height="28"/>
+        <image name="acc1" width="28" height="28"/>
+        <image name="acc1H" width="28" height="28"/>
+        <image name="acc2" width="28" height="28"/>
+        <image name="acc2H" width="28" height="28"/>
+        <image name="acc3" width="28" height="28"/>
+        <image name="acc3H" width="28" height="28"/>
+        <image name="acc4" width="28" height="28"/>
+        <image name="acc4H" width="28" height="28"/>
+        <image name="accC" width="28" height="28"/>
+        <image name="accCH" width="28" height="28"/>
+        <image name="ancient01" width="30" height="30"/>
+        <image name="ancient02" width="30" height="30"/>
+        <image name="ancient03" width="30" height="30"/>
+        <image name="ancient04" width="30" height="30"/>
+        <image name="ancient05" width="30" height="30"/>
+        <image name="ancient06" width="30" height="30"/>
+        <image name="ancient07" width="30" height="30"/>
+        <image name="ancient08" width="30" height="30"/>
+        <image name="ancient09" width="30" height="30"/>
+        <image name="ancient10" width="30" height="30"/>
+        <image name="ancient11" width="30" height="30"/>
+        <image name="ancient12" width="30" height="30"/>
+        <image name="ancient13" width="30" height="30"/>
+        <image name="ancient14" width="30" height="30"/>
+        <image name="ancient15" width="30" height="30"/>
+        <image name="ancient16" width="30" height="30"/>
+        <image name="ancient17" width="30" height="30"/>
+        <image name="ancient18" width="30" height="30"/>
+        <image name="ancient19" width="30" height="30"/>
+        <image name="ancient21" width="30" height="30"/>
+        <image name="ancient22" width="30" height="30"/>
+        <image name="cursorLeft" width="36" height="40"/>
+        <image name="cursorLeftH" width="36" height="40"/>
+        <image name="cursorRight" width="36" height="40"/>
+        <image name="cursorRightH" width="36" height="40"/>
+        <image name="cypherNoteValues" width="233" height="32"/>
+        <image name="cypherRedo" width="37" height="25"/>
+        <image name="cypherRedoH" width="18.479999542236328" height="12.720000267028809"/>
+        <image name="cypherUndo" width="37" height="25"/>
+        <image name="cypherUndoH" width="18.479999542236328" height="12.720000267028809"/>
+        <image name="return" width="31" height="25"/>
+        <image name="tuplets4" width="192" height="28"/>
+    </resources>
+</document>

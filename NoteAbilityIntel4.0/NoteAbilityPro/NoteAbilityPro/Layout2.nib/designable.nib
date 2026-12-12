@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="15705" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES">
+    <dependencies>
+        <deployment identifier="macosx"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="15705"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <customObject id="-2" userLabel="File's Owner" customClass="NAApp">
+            <connections>
+                <outlet property="evenText" destination="166" id="268"/>
+                <outlet property="lMarginText" destination="176" id="273"/>
+                <outlet property="layoutView" destination="208" id="275"/>
+                <outlet property="oddEvenForm" destination="217" id="267"/>
+                <outlet property="oddText" destination="183" id="269"/>
+                <outlet property="originForm" destination="202" id="270"/>
+                <outlet property="pageLayoutView" destination="164" id="274"/>
+                <outlet property="pagePositionOutlet" destination="210" id="265"/>
+                <outlet property="scalingFactor" destination="179" id="266"/>
+                <outlet property="tMarginText" destination="165" id="272"/>
+            </connections>
+        </customObject>
+        <customObject id="-1" userLabel="First Responder" customClass="FirstResponder"/>
+        <customObject id="-3" userLabel="Application" customClass="NSObject"/>
+        <window title="Panel" allowsToolTipsWhenApplicationIsInactive="NO" autorecalculatesKeyViewLoop="NO" releasedWhenClosed="NO" visibleAtLaunch="NO" animationBehavior="default" id="194" userLabel="panel10.2" customClass="NSPanel">
+            <windowStyleMask key="styleMask" titled="YES"/>
+            <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
+            <rect key="contentRect" x="506" y="309" width="536" height="471"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="2560" height="1417"/>
+            <value key="minSize" type="size" width="104.43300000000001" height="5"/>
+            <view key="contentView" id="187">
+                <rect key="frame" x="0.0" y="0.0" width="536" height="471"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <box fixedFrame="YES" title="Title" titlePosition="noTitle" translatesAutoresizingMaskIntoConstraints="NO" id="208">
+                        <rect key="frame" x="86" y="58" width="342" height="263"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <view key="contentView" ambiguous="YES" id="BxZ-d7-g7Q">
+                            <rect key="frame" x="3" y="3" width="336" height="257"/>
+                            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                            <subviews>
+                                <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="281" customClass="BackgroundView">
+                                    <rect key="frame" x="-10" y="-7" width="360" height="273"/>
+                                    <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                    <subviews>
+                                        <customView toolTip="Displays page overview" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="164" customClass="LayoutView">
+                                            <rect key="frame" x="174" y="76" width="168" height="168"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <connections>
+                                                <outlet property="controllerOutlet" destination="-2" id="276"/>
+                                                <outlet property="scaleOutlet" destination="179" id="236"/>
+                                                <outlet property="scaleSlider" destination="213" id="255"/>
+                                                <outlet property="textOutlet" destination="175" id="244"/>
+                                            </connections>
+                                        </customView>
+                                    </subviews>
+                                </customView>
+                                <matrix toolTip="Set position of score on paper" verticalHuggingPriority="750" fixedFrame="YES" allowsEmptySelection="NO" autosizesCells="NO" translatesAutoresizingMaskIntoConstraints="NO" id="210">
+                                    <rect key="frame" x="4" y="184" width="161" height="52"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                                    <size key="cellSize" width="161" height="15"/>
+                                    <size key="intercellSpacing" width="0.0" height="3"/>
+                                    <buttonCell key="prototype" type="radio" title="Radio" imagePosition="left" alignment="left" inset="2" id="294">
+                                        <behavior key="behavior" pushIn="YES" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                        <font key="font" metaFont="cellTitle"/>
+                                    </buttonCell>
+                                    <cells>
+                                        <column>
+                                            <buttonCell type="radio" title="Centre On Page" imagePosition="left" alignment="left" controlSize="small" state="on" inset="2" id="214">
+                                                <behavior key="behavior" pushIn="YES" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                                <font key="font" metaFont="smallSystem"/>
+                                            </buttonCell>
+                                            <buttonCell type="radio" title="Draw From Top of Page" imagePosition="left" alignment="left" controlSize="small" tag="1" inset="2" id="167">
+                                                <behavior key="behavior" pushIn="YES" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                                <font key="font" metaFont="smallSystem"/>
+                                            </buttonCell>
+                                            <buttonCell type="radio" title="Draw From Coordinates" imagePosition="left" alignment="left" controlSize="small" tag="2" inset="2" id="207">
+                                                <behavior key="behavior" pushIn="YES" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                                <font key="font" metaFont="smallSystem"/>
+                                            </buttonCell>
+                                        </column>
+                                    </cells>
+                                    <connections>
+                                        <action selector="updateView:" target="164" id="238"/>
+                                    </connections>
+                                </matrix>
+                                <button toolTip="Update page overview" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="197">
+                                    <rect key="frame" x="180" y="42" width="145" height="22"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <buttonCell key="cell" type="smallSquare" title="Show Print Area" bezelStyle="smallSquare" alignment="center" borderStyle="border" inset="2" id="288">
+                                        <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                        <font key="font" metaFont="cellTitle"/>
+                                    </buttonCell>
+                                    <connections>
+                                        <action selector="updateView:" target="164" id="228"/>
+                                    </connections>
+                                </button>
+                                <textField toolTip="Displays print scale" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="179">
+                                    <rect key="frame" x="260" y="14" width="36" height="21"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" state="on" borderStyle="bezel" alignment="left" title="100" drawsBackground="YES" id="285">
+                                        <font key="font" metaFont="cellTitle"/>
+                                        <color key="textColor" red="0.5" green="0.0046808719640000001" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
+                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                </textField>
+                                <slider toolTip="Set print scale" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="213">
+                                    <rect key="frame" x="124" y="11" width="130" height="20"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <sliderCell key="cell" continuous="YES" alignment="left" minValue="5" maxValue="400" doubleValue="100" tickMarkPosition="below" sliderType="linear" id="289">
+                                        <font key="font" size="12" name="Helvetica"/>
+                                    </sliderCell>
+                                    <connections>
+                                        <action selector="changeScale:" target="164" id="256"/>
+                                    </connections>
+                                </slider>
+                                <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="178">
+                                    <rect key="frame" x="297" y="15" width="24" height="16"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <textFieldCell key="cell" alignment="left" title="%" id="284">
+                                        <font key="font" metaFont="cellTitle"/>
+                                        <color key="textColor" red="0.5" green="0.0046808719640000001" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
+                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                </textField>
+                                <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="185">
+                                    <rect key="frame" x="35" y="15" width="87" height="16"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <textFieldCell key="cell" alignment="left" title="Printing Scale:" id="286">
+                                        <font key="font" metaFont="cellTitle"/>
+                                        <color key="textColor" red="0.70980399849999998" green="0.0" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
+                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                </textField>
+                                <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="186">
+                                    <rect key="frame" x="122" y="237" width="80" height="17"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="left" title="Paper Size:" id="287">
+                                        <font key="font" metaFont="cellTitle"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                </textField>
+                                <textField verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="175">
+                                    <rect key="frame" x="192" y="238" width="144" height="16"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" sendsActionOnEndEditing="YES" state="on" alignment="left" title="8.5 X 11.0 in." id="283">
+                                        <font key="font" metaFont="cellTitle"/>
+                                        <color key="textColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" white="0.7539680004" alpha="1" colorSpace="calibratedWhite"/>
+                                    </textFieldCell>
+                                </textField>
+                                <box fixedFrame="YES" title="Left Margin Offsets" translatesAutoresizingMaskIntoConstraints="NO" id="277">
+                                    <rect key="frame" x="3" y="35" width="158" height="71"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <view key="contentView" id="FQO-5R-4Jv">
+                                        <rect key="frame" x="3" y="3" width="152" height="53"/>
+                                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                        <subviews>
+                                            <form toolTip="Set left margin insets for odd and even pages" verticalHuggingPriority="750" fixedFrame="YES" mode="track" allowsEmptySelection="NO" autosizesCells="NO" translatesAutoresizingMaskIntoConstraints="NO" id="217">
+                                                <rect key="frame" x="8" y="6" width="114" height="45"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                                <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                                                <size key="cellSize" width="114" height="21"/>
+                                                <size key="intercellSpacing" width="1" height="3"/>
+                                                <formCell key="prototype" selectable="YES" editable="YES" borderStyle="bezel" alignment="left" title="Field:" id="295">
+                                                    <font key="font" metaFont="smallSystem"/>
+                                                    <font key="titleFont" metaFont="smallSystem"/>
+                                                </formCell>
+                                                <cells>
+                                                    <column>
+                                                        <formCell selectable="YES" editable="YES" borderStyle="bezel" alignment="left" title="Odd Pages:" stringValue="0.0" id="216">
+                                                            <font key="font" metaFont="smallSystem"/>
+                                                            <font key="titleFont" metaFont="smallSystem"/>
+                                                        </formCell>
+                                                        <formCell selectable="YES" editable="YES" borderStyle="bezel" alignment="left" title="Even Pages:" stringValue="0.0" id="198">
+                                                            <font key="font" metaFont="smallSystem"/>
+                                                            <font key="titleFont" metaFont="smallSystem"/>
+                                                        </formCell>
+                                                    </column>
+                                                </cells>
+                                            </form>
+                                            <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="183">
+                                                <rect key="frame" x="126" y="31" width="29" height="16"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                                <textFieldCell key="cell" alignment="left" title="In." id="291">
+                                                    <font key="font" metaFont="smallSystem"/>
+                                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                </textFieldCell>
+                                            </textField>
+                                            <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="166">
+                                                <rect key="frame" x="126" y="9" width="29" height="16"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                                <textFieldCell key="cell" alignment="left" title="In." id="290">
+                                                    <font key="font" metaFont="smallSystem"/>
+                                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                </textFieldCell>
+                                            </textField>
+                                        </subviews>
+                                    </view>
+                                </box>
+                                <box fixedFrame="YES" title="Margins" translatesAutoresizingMaskIntoConstraints="NO" id="279">
+                                    <rect key="frame" x="0.0" y="106" width="158" height="74"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <view key="contentView" id="HMK-7m-3dw">
+                                        <rect key="frame" x="3" y="3" width="152" height="56"/>
+                                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                        <subviews>
+                                            <form toolTip="Set top and left margins when drawing from coordinates" verticalHuggingPriority="750" fixedFrame="YES" mode="track" allowsEmptySelection="NO" autosizesCells="NO" translatesAutoresizingMaskIntoConstraints="NO" id="202">
+                                                <rect key="frame" x="7" y="8" width="121" height="42"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                                <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                                                <size key="cellSize" width="121" height="19"/>
+                                                <size key="intercellSpacing" width="1" height="3"/>
+                                                <formCell key="prototype" selectable="YES" editable="YES" borderStyle="bezel" alignment="left" title="Field:" id="296">
+                                                    <font key="font" metaFont="smallSystem"/>
+                                                    <font key="titleFont" metaFont="smallSystem"/>
+                                                </formCell>
+                                                <cells>
+                                                    <column>
+                                                        <formCell selectable="YES" editable="YES" borderStyle="bezel" alignment="left" title="Top Margin:" stringValue="0.25" id="215">
+                                                            <font key="font" metaFont="smallSystem"/>
+                                                            <font key="titleFont" metaFont="smallSystem"/>
+                                                        </formCell>
+                                                        <formCell selectable="YES" editable="YES" borderStyle="bezel" alignment="left" title="Left Margin:" stringValue="0.25" id="196">
+                                                            <font key="font" metaFont="smallSystem"/>
+                                                            <font key="titleFont" metaFont="smallSystem"/>
+                                                        </formCell>
+                                                    </column>
+                                                </cells>
+                                                <connections>
+                                                    <action selector="updateView:" target="164" id="229"/>
+                                                </connections>
+                                            </form>
+                                            <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="165">
+                                                <rect key="frame" x="132" y="31" width="31" height="16"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                                <textFieldCell key="cell" alignment="left" title="In." id="292">
+                                                    <font key="font" metaFont="smallSystem"/>
+                                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                </textFieldCell>
+                                            </textField>
+                                            <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="176">
+                                                <rect key="frame" x="132" y="8" width="30" height="16"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                                <textFieldCell key="cell" alignment="left" title="In." id="293">
+                                                    <font key="font" metaFont="smallSystem"/>
+                                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                </textFieldCell>
+                                            </textField>
+                                        </subviews>
+                                    </view>
+                                </box>
+                            </subviews>
+                        </view>
+                        <font key="titleFont" size="12" name="Helvetica"/>
+                    </box>
+                </subviews>
+            </view>
+            <point key="canvasLocation" x="140" y="147"/>
+        </window>
+    </objects>
+</document>

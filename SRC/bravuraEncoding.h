@@ -1,0 +1,252 @@
+/********************************
+* NoteAbilityPro Music Notation Software
+* Copyright (C) 1992-2026 Keith A. Hamel
+*
+* This program is free software: you can redistribute it and/or modify
+* it under the terms of the GNU General Public License as published by
+* the Free Software Foundation, either version 3 of the License, or
+* (at your option) any later version.
+*
+* This program is distributed in the hope that it will be useful,
+* but WITHOUT ANY WARRANTY; without even the implied warranty of
+* MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+* GNU General Public License for more details.
+*
+* You should have received a copy of the GNU General Public License
+* along with this program.  If not, see <https://gnu.org>.
+********************************/
+
+void newLoadBravuraGlyphs(NSFont *font)
+{
+	CGTuplet0[0] = [font glyphWithName: @"uniE080"];
+    CGTuplet1[0] = [font glyphWithName: @"uniE081"];
+    CGTuplet2[0] = [font glyphWithName: @"uniE082"];
+    CGTuplet3[0] = [font glyphWithName: @"uniE083"]
+    CGTuplet4[0] = [font glyphWithName: @"uniE084"];
+    CGTuplet5[0] = [font glyphWithName: @"uniE085"];
+    CGTuplet6[0] = [font glyphWithName: @"uniE086"];
+    CGTuplet7[0] = [font glyphWithName: @"uniE087"];
+    CGTuplet8[0] = [font glyphWithName: @"uniE088"];
+    CGTuplet9[0] = [font glyphWithName: @"uniE089"];
+ 	
+    tupletArray[0] = CGTuplet0[0];
+    tupletArray[1] = CGTuplet1[0];
+    tupletArray[2] = CGTuplet2[0];
+    tupletArray[3] = CGTuplet3[0];
+    tupletArray[4] = CGTuplet4[0];
+    tupletArray[5] = CGTuplet5[0];
+    tupletArray[6] = CGTuplet6[0];
+    tupletArray[7] = CGTuplet7[0];
+    tupletArray[8] = CGTuplet8[0];
+    tupletArray[9] = CGTuplet9[0];
+    CGTS0[0] = [font glyphWithName: @"zero"];
+    CGTS1[0] = [font glyphWithName: @"one"];
+    CGTS2[0] = [font glyphWithName: @"two"];
+    CGTS3[0] = [font glyphWithName: @"three"];
+    CGTS4[0] = [font glyphWithName: @"four"];
+    CGTS5[0] = [font glyphWithName: @"five"]; 
+    CGTS6[0] = [font glyphWithName: @"six"]; 
+    CGTS7[0] = [font glyphWithName: @"seven"];
+    CGTS8[0] = [font glyphWithName: @"eight"];
+    CGTS9[0] = [font glyphWithName: @"nine"];
+    tSArray[0] = [font glyphWithName: @"zero"];
+    tSArray[1] = [font glyphWithName: @"one"];
+    tSArray[2] = [font glyphWithName: @"two"];
+    tSArray[3] = [font glyphWithName: @"three"];
+    tSArray[4] = [font glyphWithName: @"four"];
+    tSArray[5] = [font glyphWithName: @"five"];
+    tSArray[6] = [font glyphWithName: @"six"];
+    tSArray[7] = [font glyphWithName: @"seven"];
+    tSArray[8] = [font glyphWithName: @"eight"];
+    tSArray[9] = [font glyphWithName: @"nine"];
+	//ACCIDENTALS
+    CGDSharp[0] = [font glyphWithName: @"guilsinglleft"];
+    CGSharp[0] = [font glyphWithName: @"numbersign"];
+	masterXOffset[CGSharp[0]] = -1.0;
+	
+    CGNatural[0] = [font glyphWithName: @"n"];
+    CGFlat[0] = [font glyphWithName: @"b"];
+    CGDFlat[0] = [font glyphWithName: @"integral"];
+	masterXOffset[CGDFlat[0]] = -2.0;
+	
+    CGAccBracket[0] = [font glyphWithName: @"parenleft"];
+    CGAccBracket[1] = [font glyphWithName: @"space"];
+    CGAccBracket[2] = [font glyphWithName: @"space"];
+    CGAccBracket[3] = [font glyphWithName: @"space"];
+    CGAccBracket[4] = [font glyphWithName: @"parenright"];
+    CGAccBracketWide[0] = [font glyphWithName: @"parenleft"];
+    CGAccBracketWide[1] = [font glyphWithName: @"space"];
+    CGAccBracketWide[2] = [font glyphWithName: @"space"];
+    CGAccBracketWide[3] = [font glyphWithName: @"space"];
+    CGAccBracketWide[4] = [font glyphWithName: @"parenright"];
+	masterYOffset[CGAccBracket[0]] = 3.0;
+
+    CGTrebleClef[0] = [font glyphWithName: @"ampersand"];
+	masterYOffset[CGTrebleClef[0]] = 6.0;
+	
+    CGAltoClef[0] = [font glyphWithName: @"B"];
+	masterYOffset[CGAltoClef[0]] = 12.0;
+	
+	
+    CGBassClef[0] =  [font glyphWithName: @"question"];
+	masterYOffset[CGBassClef[0]] = 18.0;
+	
+    CGAccent[0] = [font glyphWithName: @"greater"];
+    CGTenuto[0] = [font glyphWithName: @"hyphen"];
+	masterYOffset[CGTenuto[0]] = -0.5;
+	
+    CGHatA[0] = [font glyphWithName: @"asciicircum"];
+	masterYOffset[CGHatA[0]] = 2.0;
+	
+    CGHatB[0] = [font glyphWithName: @"v"];
+	masterYOffset[CGHatB[0]] = 2.0;
+	
+    CGPlus[0] = [font glyphWithName: @"circumflex"];
+    CGHarmonic[0] = [font glyphWithName: @"L"];
+    CGPed[0] = [font glyphWithName: @"degree"];
+    CGPedOff[0] = [font glyphWithName: @"asterisk"];
+	masterYOffset[CGPedOff[0]] = -1.0;
+	
+    CGSigna[0] = [font glyphWithName: @"percent"];
+	masterYOffset[CGSigna[0]] = -8.0;
+	
+    CGCoda[0] = [font glyphWithName: @"fi"];
+	masterYOffset[CGCoda[0]] = -6.0;
+	
+    CGUpBow[0] = [font glyphWithName: @"lessequal"];
+    CGDownBow[0] = [font glyphWithName: @"greaterequal"];
+    CGRepeatSign[0] = [font glyphWithName: @"quoteleft"];
+    CGComma[0] = [font glyphWithName: @"comma"];
+    CGFermataA[0] = [font glyphWithName: @"U"];
+    CGFermataB[0] = [font glyphWithName: @"u"];
+    CGTurn[0] = [font glyphWithName: @"T"];
+    CGMordent[0] = [font glyphWithName: @"m"];
+    CGReverseMordent[0] = [font glyphWithName: @"M"];
+    CGTrill[0] =  [font glyphWithName: @"Ydieresis"];
+	masterYOffset[CGTrill[0]] = 3.0;
+	
+    CGWiggle[0] =  [font glyphWithName: @"asciitilde"];
+    CGOctA[0] = [font glyphWithName: @"radical"];
+    CGOctB[0] = [font glyphWithName: @"lozenge"];
+    CGArp[0] = [font glyphWithName: @"g"];
+    CGCommonTime[0] = [font glyphWithName: @"c"];
+    CGCutTime[0] = [font glyphWithName: @"C"];
+    CGFFFF[0] = [font glyphWithName: @"Icircumflex"];
+    CGFFF[0] = [font glyphWithName: @"Idieresis"];
+    CGFF[0] = [font glyphWithName: @"florin"];
+    CGF[0] = [font glyphWithName: @"f"];
+    CGMF[0] = [font glyphWithName: @"F"];
+    CGMP[0] = [font glyphWithName: @"P"];
+    CGP[0] = [font glyphWithName: @"p"];
+    CGPP[0] = [font glyphWithName: @"pi"];
+	masterXOffset[CGPP[0]] = 2.0;
+    CGPPP[0] = [font glyphWithName: @"product"];
+	masterXOffset[CGPPP[0]] = 2.0;
+	
+    CGPPPP[0] = [font glyphWithName: @"Oslash"];
+    CGFZ[0] = [font glyphWithName: @"Z"];
+    CGSF[0] = [font glyphWithName: @"S"];
+    CGZ[0] = [font glyphWithName: @"z"];
+    CGDoubleWholeNote[0] = [font glyphWithName: @"W"];
+	masterYOffset[CGDoubleWholeNote[0]] = 3.0;
+	
+    CGWholeNote[0] = [font glyphWithName: @"w"];
+    CGHalfNote[0] = [font glyphWithName: @"h"];
+    CGQuarterNote[0] = [font glyphWithName: @"q"];
+	
+    CGEighthNote[0] = [font glyphWithName: @"e"];
+    CGSixteenthNote[0] = [font glyphWithName: @"x"];
+    CGThirtyNote[0] = [font glyphWithName: @"oe"];
+    CGSixtyNote[0] = [font glyphWithName: @"oe"];	
+    CGHalfHead[0] = [font glyphWithName: @"dotaccent"];
+	
+    CGQuarterHead[0] = [font glyphWithName: @"oe"];
+    CGDiamondHead[0] = [font glyphWithName: @"O"];
+    CGSDiamondHead[0] = [font glyphWithName: @"quotesinglbase"];
+    CGODiamondHead[0] = [font glyphWithName: @"periodcentered"];
+	
+    CGEFlagDown[0] = [font glyphWithName: @"J"];
+	masterYOffset[CGEFlagDown[0]] = -18.0;
+	
+    CGEFlagUp[0] = [font glyphWithName: @"j"];
+    //	masterXOffset[CGEFlagUp[0]] = 6.5;
+	masterXOffset[CGEFlagUp[0]] = 7.2;
+	masterYOffset[CGEFlagUp[0]] = 18.0;
+	
+    CGSFlagDown[0] = [font glyphWithName: @"R"];
+	masterYOffset[CGSFlagDown[0]] = -18.0;
+	
+    CGSFlagUp[0] = [font glyphWithName: @"r"];
+    //	masterXOffset[CGSFlagUp[0]] = 6.5;
+	masterXOffset[CGSFlagUp[0]] = 7.2;
+	masterYOffset[CGSFlagUp[0]] = 18.0;
+	
+    CGExtFlagDown[0] = [font glyphWithName: @"igrave"];
+	masterXOffset[CGExtFlagDown[0]] = 0.0;
+	masterYOffset[CGExtFlagDown[0]] = 2.0;
+	
+    CGExtFlagUp[0] = [font glyphWithName: @"edieresis"];
+    //	masterXOffset[CGExtFlagUp[0]] = 6.5;
+	masterXOffset[CGExtFlagUp[0]] = 7.2;
+    //	masterYOffset[CGExtFlagUp[0]] = -2.5;
+	masterYOffset[CGExtFlagUp[0]] = -4.5;
+	
+    CGDot[0] = [font glyphWithName: @"period"];
+	masterXOffset[CGDot[0]] = 1.0;
+	masterYOffset[CGDot[0]] = -1.0;
+	
+    CGBrackStart[0] = [font glyphWithName: @"parenleft"];
+	masterYOffset[CGBrackStart[0]] = 3.0;
+
+    CGBrackEnd[0] = [font glyphWithName: @"parenright"];
+	masterYOffset[CGBrackEnd[0]] = 3.0;
+	
+    CGDoubleWholeRest[0] = [font glyphWithName: @"endash"];
+    CGDoubleWholeRest[1] = [font glyphWithName: @"endash"];
+	masterYOffset[CGDoubleWholeRest[0]] = 3.0;
+	
+    CGWholeRest[0] = [font glyphWithName: @"summation"];
+    CGHalfRest[0] = [font glyphWithName: @"summation"];
+    CGQuarterRest[0] = [font glyphWithName: @"OE"];
+	
+    CGEighthRest[0] = [font glyphWithName: @"perthousand"];
+	masterYOffset[CGEighthRest[0]] = -3.0;
+	
+    CGSixteenthRest[0] = [font glyphWithName: @"approxequal"];
+	masterYOffset[CGSixteenthRest[0]] = 3.0;
+	
+    CGThirtyRest[0] = [font glyphWithName: @"registered"];
+	masterYOffset[CGThirtyRest[0]] = 3.0;
+	
+    CGSixtyRest[0] = [font glyphWithName: @"Ugrave"];
+	masterYOffset[CGSixtyRest[0]] = 3.0;
+	
+    CG128Rest[0] = [font glyphWithName: @"Acircumflex"];
+	masterYOffset[CG128Rest[0]] = 3.0;
+	
+    CGQuarterNoteStem[0] = [font glyphWithName: @"oe"];
+    CGQuarterNoteStem[1] = [font glyphWithName: @"backslash"];
+    CGHalfNoteStem[0] = [font glyphWithName: @"dotaccent"];
+    CGHalfNoteStem[1] = [font glyphWithName: @"backslash"];
+	CGAccentDot[0] = [font glyphWithName: @"breve"];
+	masterYOffset[CGAccentDot[0]] = 2.0;
+	
+	CGDotAccent[0] = [font glyphWithName: @"fl"];
+	masterYOffset[CGDotAccent[0]] = -3.0;
+	
+	CGAccentTen[0] = [font glyphWithName: @"adieresis"];
+	masterYOffset[CGAccentTen[0]] = 0.0;
+	
+	CGTenAccent[0] = [font glyphWithName: @"acircumflex"];
+	masterYOffset[CGTenAccent[0]] = 0.0;
+	
+	CGTenutoDot[0] = [font glyphWithName: @"macron"];
+	masterYOffset[CGDotTenuto[0]] = 2.0;
+	
+	CGDotTenuto[0] = [font glyphWithName: @"less"];
+	masterYOffset[CGDotTenuto[0]] = -1.0;
+
+}
+/*******************************/
+/*******************************/
+/*******************************/

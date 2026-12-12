@@ -1,0 +1,958 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="15705" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES">
+    <dependencies>
+        <deployment identifier="macosx"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="15705"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <customObject id="-2" userLabel="File's Owner" customClass="ImageLibraryController">
+            <connections>
+                <outlet property="imageLib0" destination="111" id="399"/>
+                <outlet property="imageLib1" destination="159" id="400"/>
+                <outlet property="imageLib10" destination="161" id="409"/>
+                <outlet property="imageLib11" destination="115" id="410"/>
+                <outlet property="imageLib12" destination="180" id="416"/>
+                <outlet property="imageLib13" destination="131" id="415"/>
+                <outlet property="imageLib14" destination="177" id="414"/>
+                <outlet property="imageLib15" destination="125" id="413"/>
+                <outlet property="imageLib16" destination="123" id="411"/>
+                <outlet property="imageLib17" destination="139" id="412"/>
+                <outlet property="imageLib18" destination="178" id="505"/>
+                <outlet property="imageLib19" destination="120" id="506"/>
+                <outlet property="imageLib2" destination="162" id="401"/>
+                <outlet property="imageLib3" destination="167" id="402"/>
+                <outlet property="imageLib4" destination="160" id="403"/>
+                <outlet property="imageLib5" destination="148" id="404"/>
+                <outlet property="imageLib6" destination="128" id="405"/>
+                <outlet property="imageLib7" destination="140" id="406"/>
+                <outlet property="imageLib8" destination="172" id="407"/>
+                <outlet property="imageLib9" destination="169" id="408"/>
+                <outlet property="imageLibPanel" destination="109" id="470"/>
+                <outlet property="imageLibraryPathDisplay" destination="308" id="418"/>
+                <outlet property="imagePosOutlet" destination="459" id="480"/>
+                <outlet property="imageScrollView" destination="501" id="504"/>
+            </connections>
+        </customObject>
+        <customObject id="-1" userLabel="First Responder" customClass="FirstResponder"/>
+        <customObject id="-3" userLabel="Application" customClass="NSObject"/>
+        <window title="Image Library" autorecalculatesKeyViewLoop="NO" releasedWhenClosed="NO" visibleAtLaunch="NO" animationBehavior="default" id="109" userLabel="Panel" customClass="NSPanel">
+            <windowStyleMask key="styleMask" titled="YES" closable="YES" miniaturizable="YES"/>
+            <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
+            <rect key="contentRect" x="491" y="154" width="311" height="613"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="2560" height="1417"/>
+            <value key="minSize" type="size" width="213" height="107"/>
+            <view key="contentView" id="110">
+                <rect key="frame" x="0.0" y="0.0" width="311" height="613"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <textField toolTip="Displays path of image library " verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="308">
+                        <rect key="frame" x="16" y="578" width="287" height="28"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" state="on" borderStyle="border" alignment="left" title="None" drawsBackground="YES" id="578">
+                            <font key="font" metaFont="miniSystem"/>
+                            <color key="textColor" white="0.2520329952" alpha="1" colorSpace="calibratedWhite"/>
+                            <color key="backgroundColor" white="0.84943181280000002" alpha="1" colorSpace="calibratedWhite"/>
+                        </textFieldCell>
+                    </textField>
+                    <button toolTip="Save an Image Library to disk" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="455">
+                        <rect key="frame" x="3" y="43" width="79" height="24"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <buttonCell key="cell" type="smallSquare" title="Save" bezelStyle="smallSquare" alignment="center" borderStyle="border" inset="2" id="579">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="smallSystem"/>
+                        </buttonCell>
+                        <connections>
+                            <action selector="saveImageLibrary:" target="-2" id="475"/>
+                        </connections>
+                    </button>
+                    <imageView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="458">
+                        <rect key="frame" x="100" y="32" width="120" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <imageCell key="cell" enabled="NO" refusesFirstResponder="YES" alignment="left" image="imagePos" id="580"/>
+                    </imageView>
+                    <matrix toolTip="Set image position (relative to staff)" verticalHuggingPriority="750" fixedFrame="YES" allowsEmptySelection="NO" autosizesCells="NO" translatesAutoresizingMaskIntoConstraints="NO" id="459">
+                        <rect key="frame" x="82" y="43" width="135" height="20"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        <size key="cellSize" width="42" height="20"/>
+                        <size key="intercellSpacing" width="4" height="2"/>
+                        <buttonCell key="prototype" type="radio" title="Radio" imagePosition="left" alignment="left" inset="2" id="610">
+                            <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                            <font key="font" metaFont="system"/>
+                        </buttonCell>
+                        <cells>
+                            <column>
+                                <buttonCell type="radio" imagePosition="left" alignment="left" controlSize="small" state="on" inset="2" id="457">
+                                    <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                    <font key="font" metaFont="smallSystem"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="radio" imagePosition="left" alignment="left" controlSize="small" tag="1" inset="2" id="467">
+                                    <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                    <font key="font" metaFont="smallSystem"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="radio" imagePosition="left" alignment="left" controlSize="small" tag="2" inset="2" id="462">
+                                    <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                    <font key="font" metaFont="smallSystem"/>
+                                </buttonCell>
+                            </column>
+                        </cells>
+                    </matrix>
+                    <button verticalHuggingPriority="750" fixedFrame="YES" tag="-1" translatesAutoresizingMaskIntoConstraints="NO" id="460">
+                        <rect key="frame" x="248" y="4" width="32" height="20"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <buttonCell key="cell" type="smallSquare" title="Cell" bezelStyle="smallSquare" image="downAqua" imagePosition="only" alignment="center" borderStyle="border" tag="-1" inset="2" id="581">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="cellTitle"/>
+                        </buttonCell>
+                        <connections>
+                            <action selector="shiftImageVert:" target="-2" id="479"/>
+                        </connections>
+                    </button>
+                    <button verticalHuggingPriority="750" fixedFrame="YES" tag="-1" translatesAutoresizingMaskIntoConstraints="NO" id="461">
+                        <rect key="frame" x="229" y="21" width="20" height="32"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <buttonCell key="cell" type="smallSquare" title="Cell" bezelStyle="smallSquare" image="leftAqua" imagePosition="only" alignment="center" borderStyle="border" tag="-1" inset="2" id="582">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="cellTitle"/>
+                        </buttonCell>
+                        <connections>
+                            <action selector="shiftImageHor:" target="-2" id="476"/>
+                        </connections>
+                    </button>
+                    <button toolTip="Load an image library from disk" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="463">
+                        <rect key="frame" x="3" y="73" width="79" height="24"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <buttonCell key="cell" type="smallSquare" title="Load" bezelStyle="smallSquare" alignment="center" borderStyle="border" inset="2" id="583">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="smallSystem"/>
+                        </buttonCell>
+                        <connections>
+                            <action selector="loadImageLibrary:" target="-2" id="474"/>
+                        </connections>
+                    </button>
+                    <button verticalHuggingPriority="750" fixedFrame="YES" tag="1" translatesAutoresizingMaskIntoConstraints="NO" id="464">
+                        <rect key="frame" x="279" y="21" width="20" height="32"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <buttonCell key="cell" type="smallSquare" title="Cell" bezelStyle="smallSquare" image="rightAqua" imagePosition="only" alignment="center" borderStyle="border" tag="1" inset="2" id="584">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="cellTitle"/>
+                        </buttonCell>
+                        <connections>
+                            <action selector="shiftImageHor:" target="-2" id="477"/>
+                        </connections>
+                    </button>
+                    <button toolTip="Insert selected image in score" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="465">
+                        <rect key="frame" x="84" y="3" width="133" height="32"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <buttonCell key="cell" type="push" title="Insert image" bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="585">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="cellTitle"/>
+                        </buttonCell>
+                        <connections>
+                            <action selector="insertImage:" target="-2" id="473"/>
+                        </connections>
+                    </button>
+                    <button verticalHuggingPriority="750" fixedFrame="YES" tag="1" translatesAutoresizingMaskIntoConstraints="NO" id="466">
+                        <rect key="frame" x="248" y="50" width="32" height="20"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <buttonCell key="cell" type="smallSquare" title="Cell" bezelStyle="smallSquare" image="upAqua" imagePosition="only" alignment="center" borderStyle="border" tag="1" inset="2" id="586">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="cellTitle"/>
+                        </buttonCell>
+                        <connections>
+                            <action selector="shiftImageVert:" target="-2" id="478"/>
+                        </connections>
+                    </button>
+                    <button toolTip="Increase the number of Image views" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="471">
+                        <rect key="frame" x="218" y="74" width="85" height="24"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <buttonCell key="cell" type="smallSquare" title="Add Views" bezelStyle="smallSquare" alignment="center" borderStyle="border" inset="2" id="587">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="smallSystem"/>
+                        </buttonCell>
+                        <connections>
+                            <action selector="increaseImageLibrary:" target="-2" id="472"/>
+                        </connections>
+                    </button>
+                    <scrollView fixedFrame="YES" horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" hasHorizontalScroller="NO" usesPredominantAxisScrolling="NO" translatesAutoresizingMaskIntoConstraints="NO" id="501">
+                        <rect key="frame" x="17" y="124" width="283" height="452"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <clipView key="contentView" ambiguous="YES" id="OD7-l0-XUL">
+                            <rect key="frame" x="1" y="1" width="266" height="450"/>
+                            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                            <subviews>
+                                <view fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="502">
+                                    <rect key="frame" x="0.0" y="0.0" width="270" height="746"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <subviews>
+                                        <scrollView toolTip="Click to select image" fixedFrame="YES" horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" usesPredominantAxisScrolling="NO" translatesAutoresizingMaskIntoConstraints="NO" id="113" customClass="DraggableScrollView">
+                                            <rect key="frame" x="20" y="673" width="113" height="74"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <clipView key="contentView" ambiguous="YES" id="Qlb-1S-aU2">
+                                                <rect key="frame" x="1" y="1" width="100" height="61"/>
+                                                <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                <subviews>
+                                                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="111" customClass="PDFImageView">
+                                                        <rect key="frame" x="0.0" y="0.0" width="100" height="60"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <connections>
+                                                            <outlet property="imageController" destination="-2" id="563"/>
+                                                        </connections>
+                                                    </customView>
+                                                </subviews>
+                                            </clipView>
+                                            <scroller key="horizontalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="YES" id="616">
+                                                <rect key="frame" x="1" y="62" width="100" height="11"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                            <scroller key="verticalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="NO" id="615">
+                                                <rect key="frame" x="101" y="1" width="11" height="61"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                        </scrollView>
+                                        <scrollView toolTip="Click to select image" fixedFrame="YES" horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" usesPredominantAxisScrolling="NO" translatesAutoresizingMaskIntoConstraints="NO" id="173" customClass="DraggableScrollView">
+                                            <rect key="frame" x="157" y="673" width="113" height="74"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <clipView key="contentView" ambiguous="YES" id="lml-94-5gh">
+                                                <rect key="frame" x="1" y="1" width="100" height="61"/>
+                                                <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                <subviews>
+                                                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="159" customClass="PDFImageView">
+                                                        <rect key="frame" x="0.0" y="0.0" width="100" height="60"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <connections>
+                                                            <outlet property="imageController" destination="-2" id="564"/>
+                                                        </connections>
+                                                    </customView>
+                                                </subviews>
+                                            </clipView>
+                                            <scroller key="horizontalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="YES" id="652">
+                                                <rect key="frame" x="1" y="62" width="100" height="11"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                            <scroller key="verticalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="NO" id="651">
+                                                <rect key="frame" x="101" y="1" width="11" height="61"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                        </scrollView>
+                                        <button toolTip="Clear this image" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="258">
+                                            <rect key="frame" x="0.0" y="722" width="20" height="21"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <buttonCell key="cell" type="square" title="X" bezelStyle="shadowlessSquare" alignment="center" borderStyle="border" id="588">
+                                                <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                <font key="font" metaFont="label"/>
+                                            </buttonCell>
+                                            <connections>
+                                                <action selector="clearImage:" target="-2" id="481"/>
+                                            </connections>
+                                        </button>
+                                        <button toolTip="Clear this image" fixedFrame="YES" tag="1" translatesAutoresizingMaskIntoConstraints="NO" id="264">
+                                            <rect key="frame" x="137" y="722" width="20" height="21"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <buttonCell key="cell" type="square" title="X" bezelStyle="shadowlessSquare" alignment="center" borderStyle="border" tag="1" id="594">
+                                                <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                <font key="font" metaFont="label"/>
+                                            </buttonCell>
+                                            <connections>
+                                                <action selector="clearImage:" target="-2" id="482"/>
+                                            </connections>
+                                        </button>
+                                        <scrollView toolTip="Click to select image" fixedFrame="YES" horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" usesPredominantAxisScrolling="NO" translatesAutoresizingMaskIntoConstraints="NO" id="127" customClass="DraggableScrollView">
+                                            <rect key="frame" x="20" y="599" width="113" height="74"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <clipView key="contentView" ambiguous="YES" id="P4R-VW-WIb">
+                                                <rect key="frame" x="1" y="1" width="100" height="61"/>
+                                                <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                <subviews>
+                                                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="162" customClass="PDFImageView">
+                                                        <rect key="frame" x="0.0" y="0.0" width="100" height="60"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <connections>
+                                                            <outlet property="imageController" destination="-2" id="565"/>
+                                                        </connections>
+                                                    </customView>
+                                                </subviews>
+                                            </clipView>
+                                            <scroller key="horizontalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="YES" id="628">
+                                                <rect key="frame" x="1" y="62" width="100" height="11"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                            <scroller key="verticalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="NO" id="627">
+                                                <rect key="frame" x="101" y="1" width="11" height="61"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                        </scrollView>
+                                        <scrollView toolTip="Click to select image" fixedFrame="YES" horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" usesPredominantAxisScrolling="NO" translatesAutoresizingMaskIntoConstraints="NO" id="137" customClass="DraggableScrollView">
+                                            <rect key="frame" x="20" y="449" width="113" height="74"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <clipView key="contentView" ambiguous="YES" id="hWL-Ze-IWJ">
+                                                <rect key="frame" x="1" y="1" width="100" height="61"/>
+                                                <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                <subviews>
+                                                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="128" customClass="PDFImageView">
+                                                        <rect key="frame" x="0.0" y="0.0" width="100" height="60"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <connections>
+                                                            <outlet property="imageController" destination="-2" id="569"/>
+                                                        </connections>
+                                                    </customView>
+                                                </subviews>
+                                            </clipView>
+                                            <scroller key="horizontalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="YES" id="634">
+                                                <rect key="frame" x="1" y="62" width="100" height="11"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                            <scroller key="verticalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="NO" id="633">
+                                                <rect key="frame" x="101" y="1" width="11" height="61"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                        </scrollView>
+                                        <scrollView toolTip="Click to select image" fixedFrame="YES" horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" usesPredominantAxisScrolling="NO" translatesAutoresizingMaskIntoConstraints="NO" id="124" customClass="DraggableScrollView">
+                                            <rect key="frame" x="20" y="524" width="113" height="74"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <clipView key="contentView" ambiguous="YES" id="NeS-ai-1e4">
+                                                <rect key="frame" x="1" y="1" width="100" height="61"/>
+                                                <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                <subviews>
+                                                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="160" customClass="PDFImageView">
+                                                        <rect key="frame" x="0.0" y="0.0" width="100" height="60"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <connections>
+                                                            <outlet property="imageController" destination="-2" id="567"/>
+                                                        </connections>
+                                                    </customView>
+                                                </subviews>
+                                            </clipView>
+                                            <scroller key="horizontalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="YES" id="626">
+                                                <rect key="frame" x="1" y="62" width="100" height="11"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                            <scroller key="verticalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="NO" id="625">
+                                                <rect key="frame" x="101" y="1" width="11" height="61"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                        </scrollView>
+                                        <scrollView toolTip="Click to select image" fixedFrame="YES" horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" usesPredominantAxisScrolling="NO" translatesAutoresizingMaskIntoConstraints="NO" id="145" customClass="DraggableScrollView">
+                                            <rect key="frame" x="20" y="300" width="113" height="74"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <clipView key="contentView" ambiguous="YES" id="pWS-Xd-M16">
+                                                <rect key="frame" x="1" y="1" width="100" height="61"/>
+                                                <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                <subviews>
+                                                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="161" customClass="PDFImageView">
+                                                        <rect key="frame" x="0.0" y="0.0" width="100" height="60"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <connections>
+                                                            <outlet property="imageController" destination="-2" id="553"/>
+                                                        </connections>
+                                                    </customView>
+                                                </subviews>
+                                            </clipView>
+                                            <scroller key="horizontalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="YES" id="638">
+                                                <rect key="frame" x="1" y="62" width="100" height="11"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                            <scroller key="verticalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="NO" id="637">
+                                                <rect key="frame" x="101" y="1" width="11" height="61"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                        </scrollView>
+                                        <scrollView toolTip="Click to select image" fixedFrame="YES" horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" usesPredominantAxisScrolling="NO" translatesAutoresizingMaskIntoConstraints="NO" id="138" customClass="DraggableScrollView">
+                                            <rect key="frame" x="20" y="150" width="113" height="74"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <clipView key="contentView" ambiguous="YES" id="cZF-Mo-kLn">
+                                                <rect key="frame" x="1" y="1" width="100" height="61"/>
+                                                <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                <subviews>
+                                                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="177" customClass="PDFImageView">
+                                                        <rect key="frame" x="0.0" y="0.0" width="100" height="60"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <connections>
+                                                            <outlet property="imageController" destination="-2" id="557"/>
+                                                        </connections>
+                                                    </customView>
+                                                </subviews>
+                                            </clipView>
+                                            <scroller key="horizontalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="YES" id="636">
+                                                <rect key="frame" x="1" y="62" width="100" height="11"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                            <scroller key="verticalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="NO" id="635">
+                                                <rect key="frame" x="101" y="1" width="11" height="61"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                        </scrollView>
+                                        <scrollView toolTip="Click to select image" fixedFrame="YES" horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" usesPredominantAxisScrolling="NO" translatesAutoresizingMaskIntoConstraints="NO" id="153" customClass="DraggableScrollView">
+                                            <rect key="frame" x="20" y="225" width="113" height="74"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <clipView key="contentView" ambiguous="YES" id="Fij-Yc-rM0">
+                                                <rect key="frame" x="1" y="1" width="100" height="61"/>
+                                                <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                <subviews>
+                                                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="180" customClass="PDFImageView">
+                                                        <rect key="frame" x="0.0" y="0.0" width="100" height="60"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <connections>
+                                                            <outlet property="imageController" destination="-2" id="555"/>
+                                                        </connections>
+                                                    </customView>
+                                                </subviews>
+                                            </clipView>
+                                            <scroller key="horizontalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="YES" id="642">
+                                                <rect key="frame" x="1" y="62" width="100" height="11"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                            <scroller key="verticalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="NO" id="641">
+                                                <rect key="frame" x="101" y="1" width="11" height="61"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                        </scrollView>
+                                        <scrollView toolTip="Click to select image" fixedFrame="YES" horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" usesPredominantAxisScrolling="NO" translatesAutoresizingMaskIntoConstraints="NO" id="116" customClass="DraggableScrollView">
+                                            <rect key="frame" x="20" y="375" width="113" height="74"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <clipView key="contentView" ambiguous="YES" id="73n-my-Kvo">
+                                                <rect key="frame" x="1" y="1" width="100" height="61"/>
+                                                <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                <subviews>
+                                                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="172" customClass="PDFImageView">
+                                                        <rect key="frame" x="0.0" y="0.0" width="100" height="60"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <connections>
+                                                            <outlet property="imageController" destination="-2" id="571"/>
+                                                        </connections>
+                                                    </customView>
+                                                </subviews>
+                                            </clipView>
+                                            <scroller key="horizontalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="YES" id="620">
+                                                <rect key="frame" x="1" y="62" width="100" height="11"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                            <scroller key="verticalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="NO" id="619">
+                                                <rect key="frame" x="101" y="1" width="11" height="61"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                        </scrollView>
+                                        <scrollView toolTip="Click to select image" fixedFrame="YES" horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" usesPredominantAxisScrolling="NO" translatesAutoresizingMaskIntoConstraints="NO" id="134" customClass="DraggableScrollView">
+                                            <rect key="frame" x="20" y="76" width="113" height="74"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <clipView key="contentView" ambiguous="YES" id="Yuc-rE-EDn">
+                                                <rect key="frame" x="1" y="1" width="100" height="61"/>
+                                                <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                <subviews>
+                                                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="123" customClass="PDFImageView">
+                                                        <rect key="frame" x="0.0" y="0.0" width="100" height="60"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <connections>
+                                                            <outlet property="imageController" destination="-2" id="559"/>
+                                                        </connections>
+                                                    </customView>
+                                                </subviews>
+                                            </clipView>
+                                            <scroller key="horizontalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="YES" id="632">
+                                                <rect key="frame" x="1" y="62" width="100" height="11"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                            <scroller key="verticalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="NO" id="631">
+                                                <rect key="frame" x="101" y="1" width="11" height="61"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                        </scrollView>
+                                        <scrollView toolTip="Click to select image" fixedFrame="YES" horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" usesPredominantAxisScrolling="NO" translatesAutoresizingMaskIntoConstraints="NO" id="152" customClass="DraggableScrollView">
+                                            <rect key="frame" x="20" y="1" width="113" height="74"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <clipView key="contentView" ambiguous="YES" id="yQn-PC-HbC">
+                                                <rect key="frame" x="1" y="1" width="100" height="61"/>
+                                                <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                <subviews>
+                                                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="178" customClass="PDFImageView">
+                                                        <rect key="frame" x="0.0" y="0.0" width="100" height="60"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <connections>
+                                                            <outlet property="imageController" destination="-2" id="561"/>
+                                                        </connections>
+                                                    </customView>
+                                                </subviews>
+                                            </clipView>
+                                            <scroller key="horizontalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="YES" id="640">
+                                                <rect key="frame" x="1" y="62" width="100" height="11"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                            <scroller key="verticalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="NO" id="639">
+                                                <rect key="frame" x="101" y="1" width="11" height="61"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                        </scrollView>
+                                        <scrollView toolTip="Click to select image" fixedFrame="YES" horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" usesPredominantAxisScrolling="NO" translatesAutoresizingMaskIntoConstraints="NO" id="114" customClass="DraggableScrollView">
+                                            <rect key="frame" x="157" y="524" width="113" height="74"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <clipView key="contentView" ambiguous="YES" id="v9z-yR-qqQ">
+                                                <rect key="frame" x="1" y="1" width="100" height="61"/>
+                                                <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                <subviews>
+                                                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="148" customClass="PDFImageView">
+                                                        <rect key="frame" x="0.0" y="0.0" width="100" height="60"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <connections>
+                                                            <outlet property="imageController" destination="-2" id="568"/>
+                                                        </connections>
+                                                    </customView>
+                                                </subviews>
+                                            </clipView>
+                                            <scroller key="horizontalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="YES" id="618">
+                                                <rect key="frame" x="1" y="62" width="100" height="11"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                            <scroller key="verticalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="NO" id="617">
+                                                <rect key="frame" x="101" y="1" width="11" height="61"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                        </scrollView>
+                                        <scrollView toolTip="Click to select image" fixedFrame="YES" horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" usesPredominantAxisScrolling="NO" translatesAutoresizingMaskIntoConstraints="NO" id="122" customClass="DraggableScrollView">
+                                            <rect key="frame" x="157" y="449" width="113" height="74"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <clipView key="contentView" ambiguous="YES" id="34r-Oq-Wva">
+                                                <rect key="frame" x="1" y="1" width="100" height="61"/>
+                                                <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                <subviews>
+                                                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="140" customClass="PDFImageView">
+                                                        <rect key="frame" x="0.0" y="0.0" width="100" height="60"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <connections>
+                                                            <outlet property="imageController" destination="-2" id="570"/>
+                                                        </connections>
+                                                    </customView>
+                                                </subviews>
+                                            </clipView>
+                                            <scroller key="horizontalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="YES" id="624">
+                                                <rect key="frame" x="1" y="62" width="100" height="11"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                            <scroller key="verticalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="NO" id="623">
+                                                <rect key="frame" x="101" y="1" width="11" height="61"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                        </scrollView>
+                                        <scrollView toolTip="Click to select image" fixedFrame="YES" horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" usesPredominantAxisScrolling="NO" translatesAutoresizingMaskIntoConstraints="NO" id="129" customClass="DraggableScrollView">
+                                            <rect key="frame" x="157" y="300" width="113" height="74"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <clipView key="contentView" ambiguous="YES" id="bmy-zR-n2z">
+                                                <rect key="frame" x="1" y="1" width="100" height="61"/>
+                                                <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                <subviews>
+                                                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="115" customClass="PDFImageView">
+                                                        <rect key="frame" x="0.0" y="0.0" width="100" height="60"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <connections>
+                                                            <outlet property="imageController" destination="-2" id="554"/>
+                                                        </connections>
+                                                    </customView>
+                                                </subviews>
+                                            </clipView>
+                                            <scroller key="horizontalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="YES" id="630">
+                                                <rect key="frame" x="1" y="62" width="100" height="11"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                            <scroller key="verticalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="NO" id="629">
+                                                <rect key="frame" x="101" y="1" width="11" height="61"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                        </scrollView>
+                                        <scrollView toolTip="Click to select image" fixedFrame="YES" horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" usesPredominantAxisScrolling="NO" translatesAutoresizingMaskIntoConstraints="NO" id="157" customClass="DraggableScrollView">
+                                            <rect key="frame" x="157" y="76" width="113" height="74"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <clipView key="contentView" ambiguous="YES" id="BwT-Pn-pok">
+                                                <rect key="frame" x="1" y="1" width="100" height="61"/>
+                                                <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                <subviews>
+                                                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="139" customClass="PDFImageView">
+                                                        <rect key="frame" x="0.0" y="0.0" width="100" height="60"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <connections>
+                                                            <outlet property="imageController" destination="-2" id="560"/>
+                                                        </connections>
+                                                    </customView>
+                                                </subviews>
+                                            </clipView>
+                                            <scroller key="horizontalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="YES" id="648">
+                                                <rect key="frame" x="1" y="62" width="100" height="11"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                            <scroller key="verticalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="NO" id="647">
+                                                <rect key="frame" x="101" y="1" width="11" height="61"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                        </scrollView>
+                                        <scrollView toolTip="Click to select image" fixedFrame="YES" horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" usesPredominantAxisScrolling="NO" translatesAutoresizingMaskIntoConstraints="NO" id="154" customClass="DraggableScrollView">
+                                            <rect key="frame" x="157" y="599" width="113" height="74"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <clipView key="contentView" ambiguous="YES" id="i33-B5-aSM">
+                                                <rect key="frame" x="1" y="1" width="100" height="61"/>
+                                                <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                <subviews>
+                                                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="167" customClass="PDFImageView">
+                                                        <rect key="frame" x="0.0" y="0.0" width="100" height="60"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <connections>
+                                                            <outlet property="imageController" destination="-2" id="566"/>
+                                                        </connections>
+                                                    </customView>
+                                                </subviews>
+                                            </clipView>
+                                            <scroller key="horizontalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="YES" id="644">
+                                                <rect key="frame" x="1" y="62" width="100" height="11"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                            <scroller key="verticalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="NO" id="643">
+                                                <rect key="frame" x="101" y="1" width="11" height="61"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                        </scrollView>
+                                        <scrollView toolTip="Click to select image" fixedFrame="YES" horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" usesPredominantAxisScrolling="NO" translatesAutoresizingMaskIntoConstraints="NO" id="155" customClass="DraggableScrollView">
+                                            <rect key="frame" x="157" y="225" width="113" height="74"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <clipView key="contentView" ambiguous="YES" id="pcs-dR-SZ4">
+                                                <rect key="frame" x="1" y="1" width="100" height="61"/>
+                                                <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                <subviews>
+                                                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="131" customClass="PDFImageView">
+                                                        <rect key="frame" x="0.0" y="0.0" width="100" height="60"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <connections>
+                                                            <outlet property="imageController" destination="-2" id="556"/>
+                                                        </connections>
+                                                    </customView>
+                                                </subviews>
+                                            </clipView>
+                                            <scroller key="horizontalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="YES" id="646">
+                                                <rect key="frame" x="1" y="62" width="100" height="11"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                            <scroller key="verticalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="NO" id="645">
+                                                <rect key="frame" x="101" y="1" width="11" height="61"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                        </scrollView>
+                                        <scrollView toolTip="Click to select image" fixedFrame="YES" horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" usesPredominantAxisScrolling="NO" translatesAutoresizingMaskIntoConstraints="NO" id="121" customClass="DraggableScrollView">
+                                            <rect key="frame" x="157" y="150" width="113" height="74"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <clipView key="contentView" ambiguous="YES" id="zUF-0r-7Yw">
+                                                <rect key="frame" x="1" y="1" width="100" height="61"/>
+                                                <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                <subviews>
+                                                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="125" customClass="PDFImageView">
+                                                        <rect key="frame" x="0.0" y="0.0" width="100" height="60"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <connections>
+                                                            <outlet property="imageController" destination="-2" id="558"/>
+                                                        </connections>
+                                                    </customView>
+                                                </subviews>
+                                            </clipView>
+                                            <scroller key="horizontalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="YES" id="622">
+                                                <rect key="frame" x="1" y="62" width="100" height="11"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                            <scroller key="verticalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="NO" id="621">
+                                                <rect key="frame" x="101" y="1" width="11" height="61"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                        </scrollView>
+                                        <scrollView toolTip="Click to select image" fixedFrame="YES" horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" usesPredominantAxisScrolling="NO" translatesAutoresizingMaskIntoConstraints="NO" id="112" customClass="DraggableScrollView">
+                                            <rect key="frame" x="157" y="1" width="113" height="74"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <clipView key="contentView" ambiguous="YES" id="dx5-eM-9Ug">
+                                                <rect key="frame" x="1" y="1" width="100" height="61"/>
+                                                <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                <subviews>
+                                                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="120" customClass="PDFImageView">
+                                                        <rect key="frame" x="0.0" y="0.0" width="100" height="60"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <connections>
+                                                            <outlet property="imageController" destination="-2" id="562"/>
+                                                        </connections>
+                                                    </customView>
+                                                </subviews>
+                                            </clipView>
+                                            <scroller key="horizontalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="YES" id="614">
+                                                <rect key="frame" x="1" y="62" width="100" height="11"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                            <scroller key="verticalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="NO" id="613">
+                                                <rect key="frame" x="101" y="1" width="11" height="61"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                        </scrollView>
+                                        <scrollView toolTip="Click to select image" fixedFrame="YES" horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" usesPredominantAxisScrolling="NO" translatesAutoresizingMaskIntoConstraints="NO" id="158" customClass="DraggableScrollView">
+                                            <rect key="frame" x="157" y="375" width="113" height="74"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <clipView key="contentView" ambiguous="YES" id="L9s-mE-9MV">
+                                                <rect key="frame" x="1" y="1" width="100" height="61"/>
+                                                <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                <subviews>
+                                                    <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="169" customClass="PDFImageView">
+                                                        <rect key="frame" x="0.0" y="0.0" width="100" height="60"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <connections>
+                                                            <outlet property="imageController" destination="-2" id="572"/>
+                                                        </connections>
+                                                    </customView>
+                                                </subviews>
+                                            </clipView>
+                                            <scroller key="horizontalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="YES" id="650">
+                                                <rect key="frame" x="1" y="62" width="100" height="11"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                            <scroller key="verticalScroller" verticalHuggingPriority="750" doubleValue="1" controlSize="small" horizontal="NO" id="649">
+                                                <rect key="frame" x="101" y="1" width="11" height="61"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                        </scrollView>
+                                        <button toolTip="Clear this image" fixedFrame="YES" tag="4" translatesAutoresizingMaskIntoConstraints="NO" id="259">
+                                            <rect key="frame" x="0.0" y="573" width="20" height="21"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <buttonCell key="cell" type="square" title="X" bezelStyle="shadowlessSquare" alignment="center" borderStyle="border" tag="4" id="589">
+                                                <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                <font key="font" metaFont="label"/>
+                                            </buttonCell>
+                                            <connections>
+                                                <action selector="clearImage:" target="-2" id="486"/>
+                                            </connections>
+                                        </button>
+                                        <button toolTip="Clear this image" fixedFrame="YES" tag="6" translatesAutoresizingMaskIntoConstraints="NO" id="260">
+                                            <rect key="frame" x="0.0" y="498" width="20" height="21"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <buttonCell key="cell" type="square" title="X" bezelStyle="shadowlessSquare" alignment="center" borderStyle="border" tag="6" id="590">
+                                                <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                <font key="font" metaFont="label"/>
+                                            </buttonCell>
+                                            <connections>
+                                                <action selector="clearImage:" target="-2" id="488"/>
+                                            </connections>
+                                        </button>
+                                        <button toolTip="Clear this image" fixedFrame="YES" tag="3" translatesAutoresizingMaskIntoConstraints="NO" id="261">
+                                            <rect key="frame" x="137" y="648" width="20" height="21"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <buttonCell key="cell" type="square" title="X" bezelStyle="shadowlessSquare" alignment="center" borderStyle="border" tag="3" id="591">
+                                                <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                <font key="font" metaFont="label"/>
+                                            </buttonCell>
+                                            <connections>
+                                                <action selector="clearImage:" target="-2" id="484"/>
+                                            </connections>
+                                        </button>
+                                        <button toolTip="Clear this image" fixedFrame="YES" tag="5" translatesAutoresizingMaskIntoConstraints="NO" id="262">
+                                            <rect key="frame" x="137" y="573" width="20" height="21"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <buttonCell key="cell" type="square" title="X" bezelStyle="shadowlessSquare" alignment="center" borderStyle="border" tag="5" id="592">
+                                                <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                <font key="font" metaFont="label"/>
+                                            </buttonCell>
+                                            <connections>
+                                                <action selector="clearImage:" target="-2" id="485"/>
+                                            </connections>
+                                        </button>
+                                        <button toolTip="Clear this image" fixedFrame="YES" tag="9" translatesAutoresizingMaskIntoConstraints="NO" id="263">
+                                            <rect key="frame" x="137" y="424" width="20" height="21"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <buttonCell key="cell" type="square" title="X" bezelStyle="shadowlessSquare" alignment="center" borderStyle="border" tag="9" id="593">
+                                                <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                <font key="font" metaFont="label"/>
+                                            </buttonCell>
+                                            <connections>
+                                                <action selector="clearImage:" target="-2" id="489"/>
+                                            </connections>
+                                        </button>
+                                        <button toolTip="Clear this image" fixedFrame="YES" tag="7" translatesAutoresizingMaskIntoConstraints="NO" id="265">
+                                            <rect key="frame" x="137" y="498" width="20" height="21"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <buttonCell key="cell" type="square" title="X" bezelStyle="shadowlessSquare" alignment="center" borderStyle="border" tag="7" id="595">
+                                                <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                <font key="font" metaFont="label"/>
+                                            </buttonCell>
+                                            <connections>
+                                                <action selector="clearImage:" target="-2" id="487"/>
+                                            </connections>
+                                        </button>
+                                        <button toolTip="Clear this image" fixedFrame="YES" tag="2" translatesAutoresizingMaskIntoConstraints="NO" id="267">
+                                            <rect key="frame" x="0.0" y="649" width="20" height="21"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <buttonCell key="cell" type="square" title="X" bezelStyle="shadowlessSquare" alignment="center" borderStyle="border" tag="2" id="596">
+                                                <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                <font key="font" metaFont="label"/>
+                                            </buttonCell>
+                                            <connections>
+                                                <action selector="clearImage:" target="-2" id="483"/>
+                                            </connections>
+                                        </button>
+                                        <button toolTip="Clear this image" fixedFrame="YES" tag="8" translatesAutoresizingMaskIntoConstraints="NO" id="268">
+                                            <rect key="frame" x="0.0" y="424" width="20" height="21"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <buttonCell key="cell" type="square" title="X" bezelStyle="shadowlessSquare" alignment="center" borderStyle="border" tag="8" id="597">
+                                                <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                <font key="font" metaFont="label"/>
+                                            </buttonCell>
+                                            <connections>
+                                                <action selector="clearImage:" target="-2" id="490"/>
+                                            </connections>
+                                        </button>
+                                        <button toolTip="Clear this image" fixedFrame="YES" tag="11" translatesAutoresizingMaskIntoConstraints="NO" id="269">
+                                            <rect key="frame" x="137" y="349" width="20" height="21"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <buttonCell key="cell" type="square" title="X" bezelStyle="shadowlessSquare" alignment="center" borderStyle="border" tag="11" id="598">
+                                                <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                <font key="font" metaFont="label"/>
+                                            </buttonCell>
+                                            <connections>
+                                                <action selector="clearImage:" target="-2" id="492"/>
+                                            </connections>
+                                        </button>
+                                        <button toolTip="Clear this image" fixedFrame="YES" tag="18" translatesAutoresizingMaskIntoConstraints="NO" id="270">
+                                            <rect key="frame" x="0.0" y="50" width="20" height="21"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <buttonCell key="cell" type="square" title="X" bezelStyle="shadowlessSquare" alignment="center" borderStyle="border" tag="18" id="599">
+                                                <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                <font key="font" metaFont="label"/>
+                                            </buttonCell>
+                                            <connections>
+                                                <action selector="clearImage:" target="-2" id="499"/>
+                                            </connections>
+                                        </button>
+                                        <button toolTip="Clear this image" fixedFrame="YES" tag="16" translatesAutoresizingMaskIntoConstraints="NO" id="271">
+                                            <rect key="frame" x="0.0" y="124" width="20" height="21"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <buttonCell key="cell" type="square" title="X" bezelStyle="shadowlessSquare" alignment="center" borderStyle="border" tag="16" id="600">
+                                                <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                <font key="font" metaFont="label"/>
+                                            </buttonCell>
+                                            <connections>
+                                                <action selector="clearImage:" target="-2" id="497"/>
+                                            </connections>
+                                        </button>
+                                        <button toolTip="Clear this image" fixedFrame="YES" tag="13" translatesAutoresizingMaskIntoConstraints="NO" id="272">
+                                            <rect key="frame" x="137" y="274" width="20" height="21"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <buttonCell key="cell" type="square" title="X" bezelStyle="shadowlessSquare" alignment="center" borderStyle="border" tag="13" id="601">
+                                                <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                <font key="font" metaFont="label"/>
+                                            </buttonCell>
+                                            <connections>
+                                                <action selector="clearImage:" target="-2" id="494"/>
+                                            </connections>
+                                        </button>
+                                        <button toolTip="Clear this image" fixedFrame="YES" tag="17" translatesAutoresizingMaskIntoConstraints="NO" id="273">
+                                            <rect key="frame" x="137" y="124" width="20" height="21"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <buttonCell key="cell" type="square" title="X" bezelStyle="shadowlessSquare" alignment="center" borderStyle="border" tag="17" id="602">
+                                                <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                <font key="font" metaFont="label"/>
+                                            </buttonCell>
+                                            <connections>
+                                                <action selector="clearImage:" target="-2" id="498"/>
+                                            </connections>
+                                        </button>
+                                        <button toolTip="Clear this image" fixedFrame="YES" tag="15" translatesAutoresizingMaskIntoConstraints="NO" id="274">
+                                            <rect key="frame" x="137" y="199" width="20" height="21"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <buttonCell key="cell" type="square" title="X" bezelStyle="shadowlessSquare" alignment="center" borderStyle="border" tag="15" id="603">
+                                                <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                <font key="font" metaFont="label"/>
+                                            </buttonCell>
+                                            <connections>
+                                                <action selector="clearImage:" target="-2" id="496"/>
+                                            </connections>
+                                        </button>
+                                        <button toolTip="Clear this image" fixedFrame="YES" tag="19" translatesAutoresizingMaskIntoConstraints="NO" id="275">
+                                            <rect key="frame" x="137" y="50" width="20" height="21"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <buttonCell key="cell" type="square" title="X" bezelStyle="shadowlessSquare" alignment="center" borderStyle="border" tag="19" id="604">
+                                                <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                <font key="font" metaFont="label"/>
+                                            </buttonCell>
+                                            <connections>
+                                                <action selector="clearImage:" target="-2" id="500"/>
+                                            </connections>
+                                        </button>
+                                        <button toolTip="Clear this image" fixedFrame="YES" tag="10" translatesAutoresizingMaskIntoConstraints="NO" id="276">
+                                            <rect key="frame" x="0.0" y="349" width="20" height="21"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <buttonCell key="cell" type="square" title="X" bezelStyle="shadowlessSquare" alignment="center" borderStyle="border" tag="10" id="605">
+                                                <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                <font key="font" metaFont="label"/>
+                                            </buttonCell>
+                                            <connections>
+                                                <action selector="clearImage:" target="-2" id="491"/>
+                                            </connections>
+                                        </button>
+                                        <button toolTip="Clear this image" fixedFrame="YES" tag="12" translatesAutoresizingMaskIntoConstraints="NO" id="277">
+                                            <rect key="frame" x="0.0" y="274" width="20" height="21"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <buttonCell key="cell" type="square" title="X" bezelStyle="shadowlessSquare" alignment="center" borderStyle="border" tag="12" id="606">
+                                                <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                <font key="font" metaFont="label"/>
+                                            </buttonCell>
+                                            <connections>
+                                                <action selector="clearImage:" target="-2" id="493"/>
+                                            </connections>
+                                        </button>
+                                        <button toolTip="Clear this image" fixedFrame="YES" tag="14" translatesAutoresizingMaskIntoConstraints="NO" id="278">
+                                            <rect key="frame" x="0.0" y="199" width="20" height="21"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
+                                            <buttonCell key="cell" type="square" title="X" bezelStyle="shadowlessSquare" alignment="center" borderStyle="border" tag="14" id="607">
+                                                <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                <font key="font" metaFont="label"/>
+                                            </buttonCell>
+                                            <connections>
+                                                <action selector="clearImage:" target="-2" id="495"/>
+                                            </connections>
+                                        </button>
+                                    </subviews>
+                                </view>
+                            </subviews>
+                        </clipView>
+                        <scroller key="horizontalScroller" hidden="YES" verticalHuggingPriority="750" horizontal="YES" id="612">
+                            <rect key="frame" x="-100" y="-100" width="270" height="15"/>
+                            <autoresizingMask key="autoresizingMask"/>
+                        </scroller>
+                        <scroller key="verticalScroller" verticalHuggingPriority="750" doubleValue="1" horizontal="NO" id="611">
+                            <rect key="frame" x="267" y="1" width="15" height="450"/>
+                            <autoresizingMask key="autoresizingMask"/>
+                        </scroller>
+                    </scrollView>
+                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" preferredMaxLayoutWidth="306" translatesAutoresizingMaskIntoConstraints="NO" id="503">
+                        <rect key="frame" x="-3" y="102" width="310" height="14"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="center" title="Drag Images (PDF, TIFF, EPS etc.) Into the Above Views" id="608">
+                            <font key="font" metaFont="smallSystem"/>
+                            <color key="textColor" red="0.29045641420000001" green="0.29045641420000001" blue="0.29045641420000001" alpha="1" colorSpace="calibratedRGB"/>
+                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <button toolTip="Load an image library from disk" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="574">
+                        <rect key="frame" x="87" y="73" width="124" height="24"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <buttonCell key="cell" type="smallSquare" title="Add Image to Audio" bezelStyle="smallSquare" alignment="center" borderStyle="border" inset="2" id="609">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="smallSystem"/>
+                        </buttonCell>
+                        <connections>
+                            <action selector="addImageToAudio:" target="-2" id="576"/>
+                        </connections>
+                    </button>
+                </subviews>
+            </view>
+            <point key="canvasLocation" x="140" y="147"/>
+        </window>
+    </objects>
+    <resources>
+        <image name="downAqua" width="20" height="10"/>
+        <image name="imagePos" width="116" height="33"/>
+        <image name="leftAqua" width="10" height="20"/>
+        <image name="rightAqua" width="10" height="20"/>
+        <image name="upAqua" width="20" height="10"/>
+    </resources>
+</document>

@@ -1,0 +1,7 @@
+//
+// Prefix header for all source files of the 'ConductorKH' target in the 'ConductorKH' project
+//
+
+#ifdef __OBJC__
+    #import <Cocoa/Cocoa.h>
+#endif

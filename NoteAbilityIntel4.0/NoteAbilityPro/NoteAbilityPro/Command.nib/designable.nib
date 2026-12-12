@@ -1,0 +1,560 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="15705" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES">
+    <dependencies>
+        <deployment identifier="macosx"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="15705"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <customObject id="-2" userLabel="File's Owner" customClass="NAApp">
+            <connections>
+                <outlet property="commandList" destination="153" id="205"/>
+                <outlet property="hideImageList" destination="109" id="207"/>
+            </connections>
+        </customObject>
+        <customObject id="-1" userLabel="First Responder" customClass="FirstResponder"/>
+        <customObject id="-3" userLabel="Application"/>
+        <window title="Image List" allowsToolTipsWhenApplicationIsInactive="NO" autorecalculatesKeyViewLoop="NO" hidesOnDeactivate="YES" releasedWhenClosed="NO" visibleAtLaunch="NO" animationBehavior="default" id="153" userLabel="Command" customClass="NSPanel">
+            <windowStyleMask key="styleMask" titled="YES" closable="YES" miniaturizable="YES"/>
+            <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
+            <rect key="contentRect" x="441" y="336" width="392" height="419"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="2560" height="1417"/>
+            <view key="contentView" id="175">
+                <rect key="frame" x="0.0" y="0.0" width="392" height="419"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <matrix toolTip="Click to load command for image" verticalHuggingPriority="750" fixedFrame="YES" mode="highlight" allowsEmptySelection="NO" autosizesCells="NO" translatesAutoresizingMaskIntoConstraints="NO" id="165">
+                        <rect key="frame" x="11" y="43" width="372" height="368"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <size key="cellSize" width="31" height="46"/>
+                        <buttonCell key="prototype" type="square" title="Cell" bezelStyle="shadowlessSquare" imagePosition="only" alignment="center" borderStyle="border" inset="2" id="215">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="cellTitle"/>
+                        </buttonCell>
+                        <cells>
+                            <column>
+                                <buttonCell type="square" bezelStyle="shadowlessSquare" image="dw" imagePosition="only" alignment="center" borderStyle="border" inset="2" id="142">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="rdw" imagePosition="only" alignment="center" borderStyle="border" tag="12" inset="2" id="179">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="dwA" imagePosition="only" alignment="center" borderStyle="border" tag="24" inset="2" id="181">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="gdw" imagePosition="only" alignment="center" borderStyle="border" tag="36" inset="2" id="157">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="ffff" imagePosition="only" alignment="center" borderStyle="border" tag="48" inset="2" id="196">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="sf" imagePosition="only" alignment="center" borderStyle="border" tag="60" inset="2" id="105">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="lv" imagePosition="only" alignment="center" borderStyle="border" tag="72" inset="2" id="120">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="tenutoAccent" imagePosition="only" alignment="center" borderStyle="border" tag="84" inset="2" id="199">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="w" imagePosition="only" alignment="center" borderStyle="border" tag="1" inset="2" id="108">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="rw" imagePosition="only" alignment="center" borderStyle="border" tag="13" inset="2" id="200">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="wA" imagePosition="only" alignment="center" borderStyle="border" tag="25" inset="2" id="154">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="gw" imagePosition="only" alignment="center" borderStyle="border" tag="37" inset="2" id="180">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="fff" imagePosition="only" alignment="center" borderStyle="border" tag="49" inset="2" id="158">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="fz" imagePosition="only" alignment="center" borderStyle="border" tag="61" inset="2" id="147">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="lvv" imagePosition="only" alignment="center" borderStyle="border" tag="73" inset="2" id="159">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="spikeUp" imagePosition="only" alignment="center" borderStyle="border" tag="85" inset="2" id="202">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="h" imagePosition="only" alignment="center" borderStyle="border" tag="2" inset="2" id="117">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="rh" imagePosition="only" alignment="center" borderStyle="border" tag="14" inset="2" id="204">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="hA" imagePosition="only" alignment="center" borderStyle="border" tag="26" inset="2" id="133">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="gh" imagePosition="only" alignment="center" borderStyle="border" tag="38" inset="2" id="169">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="ff" imagePosition="only" alignment="center" borderStyle="border" tag="50" inset="2" id="112">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="sfz" imagePosition="only" alignment="center" borderStyle="border" tag="62" inset="2" id="191">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="accent" imagePosition="only" alignment="center" borderStyle="border" tag="74" inset="2" id="187">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="spikeDown" imagePosition="only" alignment="center" borderStyle="border" tag="86" inset="2" id="195">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="q" imagePosition="only" alignment="center" borderStyle="border" tag="3" inset="2" id="124">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="rq" imagePosition="only" alignment="center" borderStyle="border" tag="15" inset="2" id="131">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="qA" imagePosition="only" alignment="center" borderStyle="border" tag="27" inset="2" id="194">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="gq" imagePosition="only" alignment="center" borderStyle="border" tag="39" inset="2" id="197">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="f" imagePosition="only" alignment="center" borderStyle="border" tag="51" inset="2" id="141">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="sffz" imagePosition="only" alignment="center" borderStyle="border" tag="63" inset="2" id="128">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="dot" imagePosition="only" alignment="center" borderStyle="border" tag="75" inset="2" id="156">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="plus" imagePosition="only" alignment="center" borderStyle="border" tag="87" inset="2" id="135">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="e" imagePosition="only" alignment="center" borderStyle="border" tag="4" inset="2" id="145">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="re" imagePosition="only" alignment="center" borderStyle="border" tag="16" inset="2" id="176">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="eA" imagePosition="only" alignment="center" borderStyle="border" tag="28" inset="2" id="184">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="ge" imagePosition="only" alignment="center" borderStyle="border" tag="40" inset="2" id="143">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="mf" imagePosition="only" alignment="center" borderStyle="border" tag="52" inset="2" id="138">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="comma" imagePosition="only" alignment="center" borderStyle="border" tag="64" inset="2" id="152">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="tenuto" imagePosition="only" alignment="center" borderStyle="border" tag="76" inset="2" id="149">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="o" imagePosition="only" alignment="center" alternateImage="o" borderStyle="border" tag="88" inset="2" id="119">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="s" imagePosition="only" alignment="center" borderStyle="border" tag="5" inset="2" id="115">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="rs" imagePosition="only" alignment="center" borderStyle="border" tag="17" inset="2" id="114">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="sA" imagePosition="only" alignment="center" borderStyle="border" tag="29" inset="2" id="171">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="gs" imagePosition="only" alignment="center" borderStyle="border" tag="41" inset="2" id="122">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="mp" imagePosition="only" alignment="center" borderStyle="border" tag="53" inset="2" id="113">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="repeat" imagePosition="only" alignment="center" borderStyle="border" tag="65" inset="2" id="151">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="hatUp" imagePosition="only" alignment="center" borderStyle="border" tag="77" inset="2" id="183">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="bl" imagePosition="only" alignment="center" borderStyle="border" tag="89" inset="2" id="198">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="t" imagePosition="only" alignment="center" borderStyle="border" tag="6" inset="2" id="162">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="rt" imagePosition="only" alignment="center" borderStyle="border" tag="18" inset="2" id="140">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="tA" imagePosition="only" alignment="center" borderStyle="border" tag="30" inset="2" id="148">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="gt" imagePosition="only" alignment="center" borderStyle="border" tag="42" inset="2" id="201">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="p" imagePosition="only" alignment="center" borderStyle="border" tag="54" inset="2" id="174">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="pedal" imagePosition="only" alignment="center" borderStyle="border" tag="66" inset="2" id="186">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="hatDown" imagePosition="only" alignment="center" borderStyle="border" tag="78" inset="2" id="116">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="dbl" imagePosition="only" alignment="center" borderStyle="border" tag="90" inset="2" id="123">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="x" imagePosition="only" alignment="center" borderStyle="border" tag="7" inset="2" id="163">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="rx" imagePosition="only" alignment="center" borderStyle="border" tag="19" inset="2" id="111">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="xA" imagePosition="only" alignment="center" borderStyle="border" tag="31" inset="2" id="170">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="gx" imagePosition="only" alignment="center" borderStyle="border" tag="43" inset="2" id="136">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="pp" imagePosition="only" alignment="center" borderStyle="border" tag="55" inset="2" id="185">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="pedOff" imagePosition="only" alignment="center" borderStyle="border" tag="67" inset="2" id="161">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="tenutoDot" imagePosition="only" alignment="center" borderStyle="border" tag="79" inset="2" id="193">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="thinBL" imagePosition="only" alignment="center" borderStyle="border" tag="91" inset="2" id="164">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="hDot" imagePosition="only" alignment="center" borderStyle="border" tag="8" inset="2" id="139">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="rhDot" imagePosition="only" alignment="center" borderStyle="border" tag="20" inset="2" id="178">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="hDotA" imagePosition="only" alignment="center" borderStyle="border" tag="32" inset="2" id="126">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="signa" imagePosition="only" alignment="center" borderStyle="border" tag="44" inset="2" id="129">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="ppp" imagePosition="only" alignment="center" borderStyle="border" tag="56" inset="2" id="173">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="db" imagePosition="only" alignment="center" borderStyle="border" tag="68" inset="2" id="146">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="dotTenuto" imagePosition="only" alignment="center" borderStyle="border" tag="80" inset="2" id="190">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="blDash" imagePosition="only" alignment="center" borderStyle="border" tag="92" inset="2" id="130">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="qDot" imagePosition="only" alignment="center" borderStyle="border" tag="9" inset="2" id="160">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="rqDot" imagePosition="only" alignment="center" borderStyle="border" tag="21" inset="2" id="182">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="qDotA" imagePosition="only" alignment="center" borderStyle="border" tag="33" inset="2" id="189">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="coda" imagePosition="only" alignment="center" borderStyle="border" tag="45" inset="2" id="106">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="pppp" imagePosition="only" alignment="center" borderStyle="border" tag="57" inset="2" id="144">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="ub" imagePosition="only" alignment="center" borderStyle="border" tag="69" inset="2" id="127">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="accentDot" imagePosition="only" alignment="center" borderStyle="border" tag="81" inset="2" id="118">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="repBack" imagePosition="only" alignment="center" borderStyle="border" tag="93" inset="2" id="172">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="eDot" imagePosition="only" alignment="center" borderStyle="border" tag="10" inset="2" id="110">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="reDot" imagePosition="only" alignment="center" borderStyle="border" tag="22" inset="2" id="150">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="eDotA" imagePosition="only" alignment="center" borderStyle="border" tag="34" inset="2" id="177">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="ferm" imagePosition="only" alignment="center" borderStyle="border" tag="46" inset="2" id="167">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="fp" imagePosition="only" alignment="center" borderStyle="border" tag="58" inset="2" id="188">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="mo" imagePosition="only" alignment="center" borderStyle="border" tag="70" inset="2" id="166">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="dotAccent" imagePosition="only" alignment="center" borderStyle="border" tag="82" inset="2" id="107">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="repFor" imagePosition="only" alignment="center" borderStyle="border" tag="94" inset="2" id="137">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                            </column>
+                            <column>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="sDot" imagePosition="only" alignment="center" borderStyle="border" tag="11" inset="2" id="134">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="rv" imagePosition="only" alignment="center" borderStyle="border" tag="23" inset="2" id="121">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="sDotA" imagePosition="only" alignment="center" borderStyle="border" tag="35" inset="2" id="125">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="fermu" imagePosition="only" alignment="center" borderStyle="border" tag="47" inset="2" id="155">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="sfp" imagePosition="only" alignment="center" borderStyle="border" tag="59" inset="2" id="132">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="mor" imagePosition="only" alignment="center" borderStyle="border" tag="71" inset="2" id="203">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="accentTenuto" imagePosition="only" alignment="center" borderStyle="border" tag="83" inset="2" id="168">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                                <buttonCell type="square" title="Cell" bezelStyle="shadowlessSquare" image="repBoth" imagePosition="only" alignment="center" borderStyle="border" tag="95" inset="2" id="192">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="cellTitle"/>
+                                </buttonCell>
+                            </column>
+                        </cells>
+                        <connections>
+                            <action selector="passCommand:" target="-2" id="206"/>
+                        </connections>
+                    </matrix>
+                    <button toolTip="Retain or hide this panel after click" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="109">
+                        <rect key="frame" x="85" y="10" width="186" height="18"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <buttonCell key="cell" type="check" title="Hide This Panel After Selection" imagePosition="right" alignment="right" state="on" inset="2" id="214">
+                            <behavior key="behavior" pushIn="YES" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                            <font key="font" metaFont="smallSystem"/>
+                        </buttonCell>
+                    </button>
+                </subviews>
+            </view>
+            <point key="canvasLocation" x="140" y="147"/>
+        </window>
+    </objects>
+    <resources>
+        <image name="accent" width="24" height="32"/>
+        <image name="accentDot" width="24" height="32"/>
+        <image name="accentTenuto" width="24" height="32"/>
+        <image name="bl" width="24" height="32"/>
+        <image name="blDash" width="24" height="32"/>
+        <image name="coda" width="24" height="32"/>
+        <image name="comma" width="24" height="32"/>
+        <image name="db" width="24" height="32"/>
+        <image name="dbl" width="24" height="32"/>
+        <image name="dot" width="24" height="32"/>
+        <image name="dotAccent" width="24" height="32"/>
+        <image name="dotTenuto" width="24" height="32"/>
+        <image name="dw" width="24" height="32"/>
+        <image name="dwA" width="24" height="32"/>
+        <image name="e" width="24" height="32"/>
+        <image name="eA" width="24" height="32"/>
+        <image name="eDot" width="24" height="32"/>
+        <image name="eDotA" width="24" height="32"/>
+        <image name="f" width="24" height="32"/>
+        <image name="ferm" width="24" height="32"/>
+        <image name="fermu" width="24" height="32"/>
+        <image name="ff" width="24" height="32"/>
+        <image name="fff" width="24" height="32"/>
+        <image name="ffff" width="24" height="32"/>
+        <image name="fp" width="24" height="32"/>
+        <image name="fz" width="24" height="32"/>
+        <image name="gdw" width="24" height="32"/>
+        <image name="ge" width="24" height="32"/>
+        <image name="gh" width="24" height="32"/>
+        <image name="gq" width="24" height="32"/>
+        <image name="gs" width="24" height="32"/>
+        <image name="gt" width="24" height="32"/>
+        <image name="gw" width="24" height="32"/>
+        <image name="gx" width="24" height="32"/>
+        <image name="h" width="24" height="32"/>
+        <image name="hA" width="24" height="32"/>
+        <image name="hDot" width="24" height="32"/>
+        <image name="hDotA" width="24" height="32"/>
+        <image name="hatDown" width="24" height="32"/>
+        <image name="hatUp" width="24" height="32"/>
+        <image name="lv" width="24" height="32"/>
+        <image name="lvv" width="24" height="32"/>
+        <image name="mf" width="24" height="32"/>
+        <image name="mo" width="24" height="32"/>
+        <image name="mor" width="24" height="32"/>
+        <image name="mp" width="24" height="32"/>
+        <image name="o" width="24" height="32"/>
+        <image name="p" width="24" height="32"/>
+        <image name="pedOff" width="24" height="32"/>
+        <image name="pedal" width="24" height="32"/>
+        <image name="plus" width="24" height="32"/>
+        <image name="pp" width="24" height="32"/>
+        <image name="ppp" width="24" height="32"/>
+        <image name="pppp" width="24" height="32"/>
+        <image name="q" width="24" height="32"/>
+        <image name="qA" width="24" height="32"/>
+        <image name="qDot" width="24" height="32"/>
+        <image name="qDotA" width="24" height="32"/>
+        <image name="rdw" width="24" height="32"/>
+        <image name="re" width="24" height="32"/>
+        <image name="reDot" width="24" height="32"/>
+        <image name="repBack" width="24" height="32"/>
+        <image name="repBoth" width="24" height="32"/>
+        <image name="repFor" width="24" height="32"/>
+        <image name="repeat" width="24" height="32"/>
+        <image name="rh" width="24" height="32"/>
+        <image name="rhDot" width="24" height="32"/>
+        <image name="rq" width="24" height="32"/>
+        <image name="rqDot" width="24" height="32"/>
+        <image name="rs" width="24" height="32"/>
+        <image name="rt" width="24" height="32"/>
+        <image name="rv" width="24" height="32"/>
+        <image name="rw" width="24" height="32"/>
+        <image name="rx" width="24" height="32"/>
+        <image name="s" width="24" height="32"/>
+        <image name="sA" width="24" height="32"/>
+        <image name="sDot" width="24" height="32"/>
+        <image name="sDotA" width="24" height="32"/>
+        <image name="sf" width="24" height="32"/>
+        <image name="sffz" width="24" height="32"/>
+        <image name="sfp" width="24" height="32"/>
+        <image name="sfz" width="24" height="32"/>
+        <image name="signa" width="24" height="32"/>
+        <image name="spikeDown" width="24" height="32"/>
+        <image name="spikeUp" width="24" height="32"/>
+        <image name="t" width="24" height="32"/>
+        <image name="tA" width="24" height="32"/>
+        <image name="tenuto" width="24" height="32"/>
+        <image name="tenutoAccent" width="24" height="32"/>
+        <image name="tenutoDot" width="24" height="32"/>
+        <image name="thinBL" width="24" height="32"/>
+        <image name="ub" width="24" height="32"/>
+        <image name="w" width="24" height="32"/>
+        <image name="wA" width="24" height="32"/>
+        <image name="x" width="24" height="32"/>
+        <image name="xA" width="24" height="32"/>
+    </resources>
+</document>

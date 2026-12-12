@@ -1,0 +1,47 @@
+{
+    CFBundleInfoPlistVersion = "6.0";
+
+    NSHumanReadableCopyright = "Copyright \U00A9 1999-2002, Keith A. Hamel.";
+    CFBundleVersion = "1.957";
+    CFBundleDevelopmentRegion = "English";
+    CFBundleName = "NoteAbilityPro";
+    CFBundlePackageType = "APPL";
+    CFBundleSignature = "ntAb";
+    CFBundleIconFile = "final";
+    CFBundleShortVersionString = "NoteAbilityPro 1.957";
+    CFBundleGetInfoString = "NoteAbilityPro 1.957.  Copyright    \U00A9 1999-2002, Keith A. Hamel";
+ CFBundleDocumentTypes = (
+	{
+            CFBundleTypeName = "NoteAbilityType2.0";
+ 	    CFBundleTypeRole = "Editor";
+            CFBundleTypeIconFile = "doc";
+	    CFBundleTypeExtensions = ("na");
+	    CFBundleTypeOSTypes = ("ntA2");
+ 	    CFBundleTypeIconFile = ("doc");
+	},
+	{
+            CFBundleTypeName = "NoteWriterType";
+ 	    CFBundleTypeRole = "None";
+ 	    CFBundleTypeIconFile = ("NoteWriter");
+	    CFBundleTypeExtensions = ("nwr");
+	    CFBundleTypeOSTypes = ("MUSF");
+	},
+	{
+            CFBundleTypeName = "NALibraryType";
+ 	    CFBundleTypeRole = "None";
+ 	    CFBundleTypeIconFile = ("library");
+	    CFBundleTypeExtensions = ("nl");
+	    CFBundleTypeOSTypes = ("ntLi");
+	},
+	{
+            CFBundleTypeName = "NATemplateType";
+ 	    CFBundleTypeRole = "None";
+ 	    CFBundleTypeIconFile = ("Template");
+	    CFBundleTypeExtensions = ("nt");
+	    CFBundleTypeOSTypes = ("ntTe");
+	}
+    );
+}
+
+
+

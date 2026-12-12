@@ -1,0 +1,1980 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="20037" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES">
+    <dependencies>
+        <deployment identifier="macosx"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="20037"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <customObject id="-2" userLabel="File's Owner" customClass="NAApp">
+            <connections>
+                <outlet property="delegate" destination="370" id="530"/>
+                <outlet property="rulerMenu" destination="96" id="589"/>
+            </connections>
+        </customObject>
+        <customObject id="-1" userLabel="First Responder" customClass="FirstResponder"/>
+        <customObject id="-3" userLabel="Application" customClass="NSObject"/>
+        <customObject id="370" userLabel="Controller" customClass="Controller">
+            <connections>
+                <outlet property="attachedView" destination="4093" id="4097"/>
+                <outlet property="gridMenu" destination="118" id="3793"/>
+                <outlet property="hideButtonsMenu" destination="363" id="635"/>
+                <outlet property="hideCPMenu" destination="244" id="643"/>
+                <outlet property="multiPageMenu" destination="3144" id="3146"/>
+                <outlet property="playMenu" destination="726" id="3794"/>
+                <outlet property="redoMenu" destination="2377" id="2513"/>
+                <outlet property="scoreMenu" destination="zhu-rN-Q2n" id="kMt-7b-Q4R"/>
+                <outlet property="undoMenu" destination="404" id="2512"/>
+            </connections>
+        </customObject>
+        <menu title="NA" systemMenu="main" id="487" userLabel="MainMenu">
+            <items>
+                <menuItem title="NoteAbilityPro" id="1944">
+                    <menu key="submenu" title="NoteAbilityPro" systemMenu="apple" id="1951">
+                        <items>
+                            <menuItem title="À propos de NoteAbilityPro" id="1939">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <connections>
+                                    <action selector="infoPanel:" target="370" id="1957"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Préférences..." keyEquivalent="p" id="1945">
+                                <modifierMask key="keyEquivalentModifierMask" control="YES" command="YES"/>
+                                <connections>
+                                    <action selector="prefsPanel:" target="370" id="1956"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="1940">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Services" id="1949">
+                                <menu key="submenu" title="Services" systemMenu="services" id="1947"/>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="1942">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Masquer NoteAbilityPro" keyEquivalent="h" id="1946">
+                                <connections>
+                                    <action selector="hide:" target="-1" id="1953"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Masquer des autres" id="1943">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <connections>
+                                    <action selector="hideOtherApplications:" target="-1" id="1954"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Tout afficher" id="1950">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <connections>
+                                    <action selector="unhideAllApplications:" target="-1" id="1955"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="1948">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Quitter NoteAbilityPro" keyEquivalent="q" id="1941">
+                                <connections>
+                                    <action selector="terminate:" target="-1" id="1952"/>
+                                </connections>
+                            </menuItem>
+                        </items>
+                    </menu>
+                </menuItem>
+                <menuItem title="Fichier" id="429">
+                    <menu key="submenu" title="Fichier" id="417">
+                        <items>
+                            <menuItem title="Nouveau" tag="1000" keyEquivalent="n" id="371">
+                                <connections>
+                                    <action selector="newQuickDocument:" target="370" id="J86-A7-qP7"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Nouveau document customisé" tag="1000" keyEquivalent="N" id="MZu-Rl-MpO">
+                                <connections>
+                                    <action selector="newDocument:" target="370" id="5Qe-UO-g86"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Ouvrir..." tag="1001" keyEquivalent="o" id="381">
+                                <connections>
+                                    <action selector="openDocument:" target="-2" id="581"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Ouvir l'élément récent" id="951">
+                                <menu key="submenu" title="Ouvir l'élément récent" systemMenu="recentDocuments" id="952">
+                                    <items>
+                                        <menuItem title="Clear Menu" id="953">
+                                            <connections>
+                                                <action selector="clearRecentDocuments:" target="-1" id="954"/>
+                                            </connections>
+                                        </menuItem>
+                                    </items>
+                                </menu>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="729">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Fermer" tag="1004" keyEquivalent="k" id="198">
+                                <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                <connections>
+                                    <action selector="close:" target="370" id="571"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="731">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Enregistrer" tag="1006" keyEquivalent="s" id="189">
+                                <connections>
+                                    <action selector="saveDocument:" target="370" id="528"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Enregistrer sous..." tag="1007" keyEquivalent="S" id="346">
+                                <connections>
+                                    <action selector="saveAsDocument:" target="370" id="529"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Enregistrer à..." tag="1008" id="327">
+                                <connections>
+                                    <action selector="saveToDocument:" target="370" id="578"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Enregistrer le choix au format PDF" tag="1019" keyEquivalent="9" id="2037">
+                                <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                <connections>
+                                    <action selector="saveSelectionAsPDF:" target="370" id="2105"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Enregistrer le choix au format EPS" tag="1020" keyEquivalent="0" id="2108">
+                                <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                <connections>
+                                    <action selector="saveSelectionAsEPS:" target="370" id="2110"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="2109">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Revenir à la version enregistrée" tag="1009" keyEquivalent="r" id="3776">
+                                <modifierMask key="keyEquivalentModifierMask" control="YES" command="YES"/>
+                                <connections>
+                                    <action selector="revertToSaved:" target="370" id="3778"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Reconstituer des fichiers" tag="1021" id="217">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <connections>
+                                    <action selector="restoreAutoSavedFiles:" target="370" id="3777"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="842">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Importer Guido..." tag="1011" keyEquivalent="g" id="841">
+                                <modifierMask key="keyEquivalentModifierMask" control="YES" command="YES"/>
+                                <connections>
+                                    <action selector="importGuido:" target="370" id="843"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Importer NoteWriter..." tag="1012" keyEquivalent="N" id="4038">
+                                <connections>
+                                    <action selector="importNoteWriter:" target="370" id="4040"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="MusicXML" id="4164">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <menu key="submenu" title="MusicXML" id="4244">
+                                    <items>
+                                        <menuItem title="Importer XML..." tag="1022" id="4246">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="importXML:" target="370" id="4247"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Exporter XML..." tag="1025" id="4245">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="buildXML:" target="370" id="4248"/>
+                                            </connections>
+                                        </menuItem>
+                                    </items>
+                                </menu>
+                            </menuItem>
+                            <menuItem title="NAPro-IPad" id="4249">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <menu key="submenu" title="NAPro-IPad" id="4250">
+                                    <items>
+                                        <menuItem title="Importer Parition" tag="1026" id="4252">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="importFromIPad:" target="370" id="4259"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Exporter Parition" tag="1027" id="4253">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="exportForIPad:" target="370" id="4258"/>
+                                            </connections>
+                                        </menuItem>
+                                    </items>
+                                </menu>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="717">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Format d'impreession..." tag="1013" keyEquivalent="P" id="719">
+                                <connections>
+                                    <action selector="pageSetup:" target="370" id="749"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Imprimer" tag="1014" keyEquivalent="p" id="722">
+                                <connections>
+                                    <action selector="printDocument:" target="370" id="723"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Imprimer tous" tag="1015" keyEquivalent="P" id="721">
+                                <modifierMask key="keyEquivalentModifierMask" control="YES" command="YES"/>
+                                <connections>
+                                    <action selector="printAll:" target="370" id="1028"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="727">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Jouer la partition" tag="1017" keyEquivalent="," id="726">
+                                <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                <connections>
+                                    <action selector="playScore:" target="370" id="748"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Jouer sélection" tag="1018" keyEquivalent="." id="728">
+                                <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                <connections>
+                                    <action selector="playSelection:" target="370" id="747"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="4072">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Enregistrer audio sur le disque..." tag="1023" id="4073">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <connections>
+                                    <action selector="recordToDisk:" target="370" id="4075"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Enregistrer audio du curseur sur le disque..." tag="1024" id="4077">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <connections>
+                                    <action selector="recordToDiskFromCursor:" target="370" id="4078"/>
+                                </connections>
+                            </menuItem>
+                        </items>
+                    </menu>
+                </menuItem>
+                <menuItem title="Édition" id="243">
+                    <menu key="submenu" title="Édition" autoenablesItems="NO" id="160">
+                        <items>
+                            <menuItem title="Annuler" tag="2000" keyEquivalent="z" id="404">
+                                <connections>
+                                    <action selector="undo:" target="370" id="630"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Rétablir" tag="2023" keyEquivalent="Z" id="2377">
+                                <connections>
+                                    <action selector="redo:" target="370" id="2445"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="753">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Coupier" tag="2002" keyEquivalent="x" id="44">
+                                <connections>
+                                    <action selector="cut:" target="-1" id="522"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Copier" tag="2003" keyEquivalent="c" id="319">
+                                <connections>
+                                    <action selector="copy:" target="-1" id="523"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Copier tous les types" tag="2004" keyEquivalent="C" id="43">
+                                <connections>
+                                    <action selector="copyAll:" target="370" id="580"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="754">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Coller" tag="2006" keyEquivalent="v" id="3">
+                                <connections>
+                                    <action selector="paste:" target="-1" id="524"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Coller exactement" tag="2007" keyEquivalent="V" id="153">
+                                <connections>
+                                    <action selector="pasteExact:" target="370" id="609"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Coller et choisir" tag="2008" keyEquivalent="v" id="3898">
+                                <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                <connections>
+                                    <action selector="pasteAndSelect:" target="370" id="3901"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Coller sur" tag="2019" id="3900">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                            </menuItem>
+                            <menuItem title="Insérer" tag="2009" keyEquivalent="+" id="246">
+                                <modifierMask key="keyEquivalentModifierMask" control="YES" command="YES"/>
+                                <connections>
+                                    <action selector="insert:" target="370" id="595"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Supprimer" tag="2010" keyEquivalent="-" id="33">
+                                <modifierMask key="keyEquivalentModifierMask" control="YES" command="YES"/>
+                                <connections>
+                                    <action selector="delete:" target="370" id="594"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="755">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Sélectioner la page" tag="2012" keyEquivalent="A" id="124">
+                                <connections>
+                                    <action selector="selectPage:" target="370" id="627"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Sélectioner le document" tag="2013" keyEquivalent="a" id="110">
+                                <connections>
+                                    <action selector="selectDocument:" target="370" id="644"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Sélectioner la prochaine image" tag="2018" keyEquivalent="a" id="4025">
+                                <modifierMask key="keyEquivalentModifierMask" control="YES" command="YES"/>
+                                <connections>
+                                    <action selector="selectNextImage:" target="370" id="4026"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="756">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Changer la portée" tag="2015" keyEquivalent="S" id="380">
+                                <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                <connections>
+                                    <action selector="changeStaffAssociation:" target="370" id="597"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Placer la voix" tag="2016" keyEquivalent="V" id="309">
+                                <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                <connections>
+                                    <action selector="setToVoice:" target="370" id="706"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Sauter en arriére" tag="2017" keyEquivalent="g" id="838">
+                                <connections>
+                                    <action selector="stepBack:" target="370" id="839"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="1546">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="La page précédente" tag="100" keyEquivalent="&lt;" id="1545">
+                                <connections>
+                                    <action selector="nextPage:" target="370" id="1548"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="La prochaine page" tag="-100" keyEquivalent="&gt;" id="1544">
+                                <connections>
+                                    <action selector="nextPage:" target="370" id="1549"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="1547">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Othorgraphe" id="1338">
+                                <menu key="submenu" title="Othorgraphe" id="1335">
+                                    <items>
+                                        <menuItem title="Othorgraphe..." tag="2020" keyEquivalent=":" id="1336">
+                                            <connections>
+                                                <action selector="showGuessPanel:" target="-1" id="1341"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Vérifier l'othorgraphe" tag="2021" keyEquivalent=";" id="1337">
+                                            <connections>
+                                                <action selector="checkSpelling:" target="-1" id="1340"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Vérifier l'othorgraphe lor de la frappe" tag="2022" id="1339">
+                                            <connections>
+                                                <action selector="toggleContinuousSpellChecking:" target="-1" id="1342"/>
+                                            </connections>
+                                        </menuItem>
+                                    </items>
+                                </menu>
+                            </menuItem>
+                        </items>
+                    </menu>
+                </menuItem>
+                <menuItem title="Format" id="378">
+                    <menu key="submenu" title="Format" id="193">
+                        <items>
+                            <menuItem title="Désactiver la grille" tag="3000" keyEquivalent="G" id="118">
+                                <connections>
+                                    <action selector="toggleGrid:" target="370" id="641"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Masquer tous les boutons" tag="3001" keyEquivalent="\" id="363">
+                                <connections>
+                                    <action selector="showHideButtons:" target="370" id="636"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Montrer les points de contrôle" tag="3002" keyEquivalent="D" id="244">
+                                <connections>
+                                    <action selector="showHideCP:" target="370" id="642"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Montrer régle" tag="3003" keyEquivalent="R" id="96">
+                                <connections>
+                                    <action selector="showRuler:" target="-2" id="590"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Affichage multipage" tag="3015" id="3144">
+                                <connections>
+                                    <action selector="toggleMultiPageDisplay:" target="370" id="3145"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Bouton d'effacement de tuplet" tag="3004" keyEquivalent="e" id="107">
+                                <connections>
+                                    <action selector="clearTuplets:" target="370" id="659"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Rafraîchir la page" tag="3017" keyEquivalent="L" id="1107">
+                                <connections>
+                                    <action selector="refresh:" target="-2" id="1108"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="761">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Agrandir" tag="3021" keyEquivalent="=" id="4274">
+                                <connections>
+                                    <action selector="doZoom:" target="370" id="4276"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Réduire" tag="3022" keyEquivalent="-" id="4275">
+                                <connections>
+                                    <action selector="doZoom:" target="370" id="4277"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="4273">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Afficher les couleurs..." tag="3006" keyEquivalent="c" id="237">
+                                <modifierMask key="keyEquivalentModifierMask" control="YES" command="YES"/>
+                                <connections>
+                                    <action selector="orderFrontColorPanel:" target="-1" id="586"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="762">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Aligner Vertical" tag="3008" keyEquivalent="&lt;" id="228">
+                                <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                <connections>
+                                    <action selector="alignVertical:" target="370" id="652"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Aligner Horizontal" tag="3009" keyEquivalent="&gt;" id="288">
+                                <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                <connections>
+                                    <action selector="alignHorizontal:" target="370" id="653"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="760">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Changer la taille du document..." tag="3011" keyEquivalent="d" id="208">
+                                <modifierMask key="keyEquivalentModifierMask" control="YES" option="YES" command="YES"/>
+                                <connections>
+                                    <action selector="showDocSizePanel:" target="370" id="678"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="763">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Insérer mesure vierge" tag="3013" keyEquivalent="m" id="201">
+                                <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                <connections>
+                                    <action selector="insertBlankMeasure:" target="370" id="701"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Insérer systéme vierge avant" tag="3020" id="4058">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <connections>
+                                    <action selector="insertBlankSystemBefore:" target="370" id="4059"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Insérer systéme vierge après" tag="3018" id="4053">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <connections>
+                                    <action selector="insertBlankSystemAfter:" target="370" id="4054"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Insérer la page vierge…" tag="3019" id="4050">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <connections>
+                                    <action selector="insertBlankPage:" target="370" id="4051"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="4055">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Supprimer cette mesure" tag="3014" keyEquivalent="M" id="190">
+                                <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                <connections>
+                                    <action selector="deleteThisMeasure:" target="370" id="702"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Supprimer cette page" tag="3016" keyEquivalent="P" id="3698">
+                                <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                <connections>
+                                    <action selector="deleteThisPage:" target="370" id="3699"/>
+                                </connections>
+                            </menuItem>
+                        </items>
+                    </menu>
+                </menuItem>
+                <menuItem title="Outils" id="157">
+                    <menu key="submenu" title="Outils" id="145">
+                        <items>
+                            <menuItem title="Music Images Panel..." tag="11002" keyEquivalent="K" id="3664">
+                                <connections>
+                                    <action selector="showControlPanel:" target="370" id="3665"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Score Structure Panel..." tag="11000" keyEquivalent="I" id="430">
+                                <connections>
+                                    <action selector="showInspectorPanel:" target="370" id="610"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Keyboard..." tag="11003" keyEquivalent="k" id="385">
+                                <connections>
+                                    <action selector="clavier:" target="370" id="615"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Overview..." tag="11004" keyEquivalent="O" id="247">
+                                <connections>
+                                    <action selector="showOverview:" target="370" id="703"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Transport Controls" tag="11024" id="441">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <connections>
+                                    <action selector="showTransportPanel:" target="370" id="3663"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Score Following" id="4280">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <menu key="submenu" title="Score Following" id="4281">
+                                    <items>
+                                        <menuItem title="Extended Note Panel..." id="4283">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="showExtendedNotePanel:" target="370" id="4284"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="BPF Editor..." tag="11024" id="4285">
+                                            <connections>
+                                                <action selector="showBreakPointPanel:" target="370" id="4286"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="4287">
+                                            <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="Antescofo Transport" id="4289">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="showAntescofoTransportPanel:" target="370" id="4290"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Antescofo Editor..." tag="11035" id="4291">
+                                            <connections>
+                                                <action selector="showAntescofoPanel:" target="370" id="4292"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Antescofo Monitor..." tag="11043" id="4293">
+                                            <connections>
+                                                <action selector="showAntescofoMonitor:" target="370" id="4315"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="GFWD Editor..." tag="11036" id="4295">
+                                            <connections>
+                                                <action selector="showGFWDEditor:" target="370" id="4298"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="GFWD Note Editor..." tag="11038" id="4296">
+                                            <connections>
+                                                <action selector="showGFWDNoteEditor:" target="370" id="4297"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="4299">
+                                            <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="IIMPE" id="4300">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <menu key="submenu" title="IIMPE" id="4301">
+                                                <items>
+                                                    <menuItem title="Play From Cursor" keyEquivalent="3" id="4303">
+                                                        <modifierMask key="keyEquivalentModifierMask" control="YES" command="YES"/>
+                                                        <connections>
+                                                            <action selector="playFrom:" target="370" id="4314"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                    <menuItem title="Pause/Restart" keyEquivalent="4" id="4304">
+                                                        <modifierMask key="keyEquivalentModifierMask" control="YES" command="YES"/>
+                                                        <connections>
+                                                            <action selector="pausePlayback:" target="370" id="4310"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                    <menuItem isSeparatorItem="YES" id="4305">
+                                                        <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                                    </menuItem>
+                                                    <menuItem title="Reset Tempo" keyEquivalent="5" id="4306">
+                                                        <modifierMask key="keyEquivalentModifierMask" control="YES" command="YES"/>
+                                                        <connections>
+                                                            <action selector="resetTempo:" target="370" id="4311"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                    <menuItem isSeparatorItem="YES" id="4307">
+                                                        <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                                    </menuItem>
+                                                    <menuItem title="Tempo Jump Up" keyEquivalent="6" id="4308">
+                                                        <modifierMask key="keyEquivalentModifierMask" control="YES" command="YES"/>
+                                                        <connections>
+                                                            <action selector="tempoJumpUp:" target="370" id="4312"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                    <menuItem title="Tempo Jump Down" keyEquivalent="7" id="4309">
+                                                        <modifierMask key="keyEquivalentModifierMask" control="YES" command="YES"/>
+                                                        <connections>
+                                                            <action selector="tempoJumpDown:" target="370" id="4313"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                </items>
+                                            </menu>
+                                        </menuItem>
+                                    </items>
+                                </menu>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="4288">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Toggle Insert &lt;-&gt;Select" tag="11026" keyEquivalent="x" id="3150">
+                                <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                <connections>
+                                    <action selector="toggleTool:" target="370" id="3152"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Toggle Entry Cursor" tag="11027" keyEquivalent="z" id="3605">
+                                <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                <connections>
+                                    <action selector="toggleAlignment:" target="370" id="3607"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Toggle Auto Increment" tag="11028" keyEquivalent="w" id="3606">
+                                <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                <connections>
+                                    <action selector="toggleIncrement:" target="370" id="3608"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="764">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Copy Types..." tag="11006" id="796">
+                                <connections>
+                                    <action selector="showCopyTypesPanel:" target="370" id="800"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Panic..." tag="11007" id="797">
+                                <connections>
+                                    <action selector="showPanicPanel:" target="370" id="801"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="802">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Lute Panel..." tag="11013" id="335">
+                                <connections>
+                                    <action selector="showLutePanel:" target="370" id="631"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Guitar Panel..." tag="11023" id="3103">
+                                <connections>
+                                    <action selector="showGuitar:" target="370" id="3106"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Dulcimer Panel..." tag="11024" id="3105">
+                                <connections>
+                                    <action selector="showDulcimer:" target="370" id="3109"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Chinese Cypher Panel..." tag="11041" id="BdN-Ec-x5O">
+                                <connections>
+                                    <action selector="showCypherPanel:" target="370" id="mNG-C5-bKG"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Chinese Script Panel..." tag="11044" id="9BC-CL-3jr">
+                                <connections>
+                                    <action selector="showAncientChinesePanel:" target="370" id="zfE-ok-aVq"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="3108">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Guido Panel..." tag="11014" id="1103">
+                                <connections>
+                                    <action selector="showGuidoPanel:" target="-2" id="1104"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Max Settings..." tag="11015" id="355">
+                                <connections>
+                                    <action selector="showQListPanel:" target="370" id="618"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Part Extraction..." tag="11016" keyEquivalent="X" id="297">
+                                <connections>
+                                    <action selector="extractPanel:" target="370" id="628"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Staff Spacing..." tag="11017" id="266">
+                                <connections>
+                                    <action selector="showSpacingPanel:" target="370" id="712"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Image Info Panel..." tag="11025" id="3795">
+                                <connections>
+                                    <action selector="showImageInfoPanel:" target="370" id="3796"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="NoteWriter Controls..." tag="11023" id="4041">
+                                <connections>
+                                    <action selector="showNoteWriterPanel:" target="370" id="4043"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Part Cleanup..." tag="11045" id="xr4-Ig-9cJ">
+                                <connections>
+                                    <action selector="showPartCleanup:" target="370" id="ltc-lP-AlR"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="4263">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Custom Key Signatures..." tag="11024" id="4067">
+                                <connections>
+                                    <action selector="showCustomKeySigPanel:" target="370" id="4070"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Custom Staves..." tag="11039" id="4116">
+                                <connections>
+                                    <action selector="showCustomStaffPanel:" target="370" id="4118"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Custom Noteheads..." tag="11042" id="4260">
+                                <connections>
+                                    <action selector="showCustomNoteheadPanel:" target="370" id="4262"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="4264">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Nested Tuplet Editor..." tag="11037" id="4107">
+                                <connections>
+                                    <action selector="showTupletPanel:" target="370" id="4109"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Irrational Time Signatures..." tag="11040" id="4157">
+                                <connections>
+                                    <action selector="showIrrationalPanel:" target="370" id="4159"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Spatial Score Mapping..." tag="11041" id="4174">
+                                <connections>
+                                    <action selector="showSpatialPanel:" target="370" id="4176"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="766">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Text Library..." tag="11019" id="321">
+                                <connections>
+                                    <action selector="showTextLibrary:" target="370" id="682"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Image Library..." id="3153">
+                                <connections>
+                                    <action selector="showImageLibrary:" target="370" id="3154"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Meter Map..." tag="11020" id="312">
+                                <connections>
+                                    <action selector="showMeterMap:" target="370" id="680"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Playback Map..." tag="11021" id="298">
+                                <connections>
+                                    <action selector="showPerfMapPanel:" target="370" id="681"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Tempo Map..." tag="11022" id="282">
+                                <connections>
+                                    <action selector="showTempoPanel:" target="370" id="698"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Velocity Editor..." tag="11043" id="4278">
+                                <connections>
+                                    <action selector="showVelocityPanel:" target="370" id="4279"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="4044">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Network Port Panel..." id="4046">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <connections>
+                                    <action selector="showNetworkPortPanel:" target="370" id="4048"/>
+                                </connections>
+                            </menuItem>
+                        </items>
+                    </menu>
+                </menuItem>
+                <menuItem title="Modifier" id="45">
+                    <menu key="submenu" title="Modifier" id="495">
+                        <items>
+                            <menuItem title="Notes" id="414">
+                                <menu key="submenu" title="Notes" id="82">
+                                    <items>
+                                        <menuItem title="Flip Stems" tag="5000" keyEquivalent="f" id="365">
+                                            <connections>
+                                                <action selector="flipStem:" target="370" id="568"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Hide/Show Stems" tag="5001" keyEquivalent="s" id="339">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="hideShowStems:" target="370" id="647"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Hide/Show Ledgers" tag="5002" keyEquivalent="l" id="419">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="hideShowLedgers:" target="370" id="632"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Hide/Show Duration Bar" tag="5025" id="4101">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="showDurationBar:" target="370" id="4103"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="888">
+                                            <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="Slur Notes" tag="5014" keyEquivalent="W" id="349">
+                                            <connections>
+                                                <action selector="slurNotes:" target="370" id="3774"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Tie Notes" tag="5004" keyEquivalent="T" id="3773">
+                                            <connections>
+                                                <action selector="tieNotes:" target="370" id="3775"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Tie Each Group" tag="5005" keyEquivalent="T" id="471">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="tieGroups:" target="370" id="651"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Untie Notes" tag="5006" keyEquivalent="u" id="318">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="untieNotes:" target="370" id="570"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Flip Tie Direction" tag="5007" keyEquivalent="F" id="308">
+                                            <connections>
+                                                <action selector="flipTie:" target="370" id="608"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Swallow Tie" tag="5008" keyEquivalent="T" id="887">
+                                            <modifierMask key="keyEquivalentModifierMask" control="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="swallowTie:" target="370" id="897"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Merge Note Values" tag="5010" keyEquivalent="Z" id="273">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="mergeNotes:" target="370" id="640"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="4268">
+                                            <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="Transfer To Staff Above" tag="5028" id="4269">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="transferToStaffAbove:" target="370" id="4271"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Transfer To Staff Below" tag="5029" id="4270">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="transferToStaffBelow:" target="370" id="4272"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="3645">
+                                            <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="Build Chord" tag="5022" keyEquivalent="c" id="203">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="buildChord:" target="370" id="3716"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Build Grace Chord" tag="5023" keyEquivalent="C" id="3713">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="buildGraceChord:" target="370" id="3715"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Add Grace Slash" tag="5015" keyEquivalent="\" id="185">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="addGraceSlash:" target="370" id="600"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Remove Grace Slash" tag="5016" keyEquivalent="|" id="169">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="removeGraceSlash:" target="370" id="601"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="890">
+                                            <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="Convert To Graphic Notes" tag="5017" id="220">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="convertToGraphicNote:" target="370" id="3646"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Convert To Regular Notes" tag="5018" id="3643">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="convertFromGraphicNote:" target="370" id="3647"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="3693">
+                                            <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="Create Artificial Harmonic" tag="5026" id="4120">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="createArtificalHarmonic:" target="370" id="4126"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Remove Artificial Harmonic" tag="5027" id="4122">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="removeArtificalHarmonic:" target="370" id="4127"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="4119">
+                                            <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="Notes -&gt; Rests" tag="5019" id="3691">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="convertNotesToRests:" target="370" id="3694"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Rests -&gt; Notes" tag="5020" id="3692">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="convertRestsToNotes:" target="370" id="3695"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="3703">
+                                            <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="Reset Slur Positions" tag="5021" id="3704">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="clearSmartSlurs:" target="370" id="3705"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Flip Slur Direction" tag="5022" id="3779">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="flipSlurDirection:" target="370" id="3780"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="4061">
+                                            <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="Halve Note Values" tag="5023" id="4063">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="halveRhythm:" target="370" id="4064"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Double Note Values" tag="5024" id="4062">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="doubleRhythm:" target="370" id="4065"/>
+                                            </connections>
+                                        </menuItem>
+                                    </items>
+                                </menu>
+                            </menuItem>
+                            <menuItem title="Altérations" id="311">
+                                <menu key="submenu" title="Altérations" id="500">
+                                    <items>
+                                        <menuItem title="Enharmonique ci-dessus" tag="1" keyEquivalent="-" id="68">
+                                            <modifierMask key="keyEquivalentModifierMask" shift="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="enharmonic:" target="370" id="558"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Enharmonique ci-dessous" tag="-1" keyEquivalent=")" id="212">
+                                            <modifierMask key="keyEquivalentModifierMask" shift="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="enharmonic:" target="370" id="557"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="892">
+                                            <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="Forcer altérations" tag="6003" alternate="YES" keyEquivalent="&amp;" id="358">
+                                            <connections>
+                                                <action selector="forceAccidental:" target="370" id="591"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Ne forcez pas les altérations" tag="6004" keyEquivalent="a" id="175">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="unforceAccidental:" target="370" id="592"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Forcer des dièses et des bémols" tag="6005" keyEquivalent="#" id="152">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="forceSharpsFlats:" target="370" id="709"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="893">
+                                            <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="Cacher les altérations" tag="6015" id="3651">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="hideAccidental:" target="370" id="3652"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Montrer les altérations" tag="6016" id="3650">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="showAccidental:" target="370" id="3653"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="3648">
+                                            <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="Parenthéses activer / desactiver" tag="6007" keyEquivalent="{" id="432">
+                                            <connections>
+                                                <action selector="toggleAccBrackets:" target="370" id="660"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Ficta activer / desactiver" tag="6008" keyEquivalent="!" id="406">
+                                            <connections>
+                                                <action selector="toggleFicta:" target="370" id="710"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="894">
+                                            <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="Double dièse" tag="6014" keyEquivalent="é" id="89">
+                                            <connections>
+                                                <action selector="addAccidental:" target="370" id="3783"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Dièse" tag="6013" keyEquivalent="&quot;" id="512">
+                                            <connections>
+                                                <action selector="addAccidental:" target="370" id="3784"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Bécarre" tag="6012" keyEquivalent="'" id="507">
+                                            <connections>
+                                                <action selector="addAccidental:" target="370" id="3785"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Bémol" tag="6011" keyEquivalent="(" id="492">
+                                            <connections>
+                                                <action selector="addAccidental:" target="370" id="3786"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Double bémol" tag="6010" keyEquivalent="§" id="476">
+                                            <connections>
+                                                <action selector="addAccidental:" target="370" id="3787"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="3656">
+                                            <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="Demi-bémol" tag="6017" keyEquivalent="ç" id="3654">
+                                            <connections>
+                                                <action selector="addAccidental:" target="370" id="3788"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Demi-dièse" tag="6018" keyEquivalent="à" id="3655">
+                                            <connections>
+                                                <action selector="addAccidental:" target="370" id="3789"/>
+                                            </connections>
+                                        </menuItem>
+                                    </items>
+                                </menu>
+                            </menuItem>
+                            <menuItem title="Tuplets" id="280">
+                                <menu key="submenu" title="Tuplets" id="111">
+                                    <items>
+                                        <menuItem title="Show / Hide Tuplets" tag="7000" keyEquivalent="]" id="70">
+                                            <connections>
+                                                <action selector="hideTuplets:" target="370" id="561"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Show / Hide Bracket" tag="7001" keyEquivalent="[" id="47">
+                                            <connections>
+                                                <action selector="hideBracket:" target="370" id="563"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Show / Hide Ratio" tag="7002" keyEquivalent="]" id="32">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="showRatio:" target="370" id="567"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Show / Hide Note Ratio" tag="7009" id="4098">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="showNoteRatio:" target="370" id="4100"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Straighten Tuplets" tag="7006" keyEquivalent="[" id="3685">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="straightenTuplets:" target="370" id="3686"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Flip Tuplet Direction" tag="7004" keyEquivalent="f" id="517">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="flipTuplet:" target="370" id="633"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Form Tuplet" tag="7005" keyEquivalent="t" id="466">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="formTuplet:" target="370" id="562"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Set Tuplet To" tag="7007" id="4087">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="resetTuplet:" target="370" id="4091"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Set Nested Tuplet To" tag="7008" id="4089">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="resetNestedTuplet:" target="370" id="4092"/>
+                                            </connections>
+                                        </menuItem>
+                                    </items>
+                                </menu>
+                            </menuItem>
+                            <menuItem title="Beams" id="34">
+                                <menu key="submenu" title="Beams" id="23">
+                                    <items>
+                                        <menuItem title="Beam Notes" tag="8001" keyEquivalent="b" id="481">
+                                            <connections>
+                                                <action selector="beamNotes:" target="370" id="565"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Beam Each Group" tag="8003" keyEquivalent="B" id="446">
+                                            <connections>
+                                                <action selector="beamGroups:" target="370" id="650"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Beam on Beat" tag="8002" keyEquivalent="b" id="439">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="beamOnBeat:" target="370" id="566"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="UnBeam Notes" tag="8000" keyEquivalent="H" id="501">
+                                            <connections>
+                                                <action selector="unbeamNotes:" target="370" id="564"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Straighten Beam" tag="8004" keyEquivalent="|" id="394">
+                                            <connections>
+                                                <action selector="straightenAllBeams:" target="370" id="704"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Beam Extensions" id="4177">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <menu key="submenu" id="4180">
+                                                <items>
+                                                    <menuItem title="Extend Beam Left (+)" tag="40001" keyEquivalent="-" id="4181">
+                                                        <modifierMask key="keyEquivalentModifierMask" shift="YES" option="YES" command="YES"/>
+                                                        <connections>
+                                                            <action selector="extendBeam:" target="370" id="4185"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                    <menuItem title="Extend Beam Right (+)" tag="40002" keyEquivalent="=" id="4182">
+                                                        <modifierMask key="keyEquivalentModifierMask" shift="YES" option="YES" command="YES"/>
+                                                        <connections>
+                                                            <action selector="extendBeam:" target="370" id="4186"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                    <menuItem title="Clear Beam Extensions" tag="40003" id="4183">
+                                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                                        <connections>
+                                                            <action selector="clearExtendBeam:" target="370" id="4187"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                    <menuItem isSeparatorItem="YES" id="4228">
+                                                        <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                                    </menuItem>
+                                                    <menuItem title="Beam Flag Left" tag="-1" id="4230">
+                                                        <connections>
+                                                            <action selector="setBeamFlag:" target="370" id="4233"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                    <menuItem title="Beam Flag Right" tag="1" id="4231">
+                                                        <connections>
+                                                            <action selector="setBeamFlag:" target="370" id="4234"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                    <menuItem title="Clear Beam Flag" id="4232">
+                                                        <connections>
+                                                            <action selector="clearBeamFlag:" target="370" id="4235"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                </items>
+                                            </menu>
+                                        </menuItem>
+                                    </items>
+                                </menu>
+                            </menuItem>
+                            <menuItem title="Silences" id="3626">
+                                <menu key="submenu" title="Silences" id="3625">
+                                    <items>
+                                        <menuItem title="Insert Single Rest" tag="4009" keyEquivalent="r" id="3628">
+                                            <connections>
+                                                <action selector="insertRest:" target="370" id="3632"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Remove Selected Rests" tag="4012" id="3629">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="removeSelectedRests:" target="370" id="3634"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Insert Rests In Selection" tag="4010" keyEquivalent="r" id="3630">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="insertRests:" target="370" id="3633"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Build Measure Rests" tag="4011" keyEquivalent="R" id="3631">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="measureRests:" target="370" id="3635"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Expand Measure Rests" tag="4011" id="4128">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="expandMeasureRests:" target="370" id="4130"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Hide/Show Rests" tag="4016" keyEquivalent="R" id="4027">
+                                            <connections>
+                                                <action selector="hideShowRests:" target="370" id="4028"/>
+                                            </connections>
+                                        </menuItem>
+                                    </items>
+                                </menu>
+                            </menuItem>
+                            <menuItem title="Barres de mesure" id="3638">
+                                <menu key="submenu" title="Barres de mesure" id="3637">
+                                    <items>
+                                        <menuItem title="Mensurstrich On / Off" tag="4013" keyEquivalent="&lt;" id="3639">
+                                            <modifierMask key="keyEquivalentModifierMask" control="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="toggleMensur:" target="370" id="3641"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Tick Barlines On / Off" tag="4014" keyEquivalent="ç" id="3640">
+                                            <modifierMask key="keyEquivalentModifierMask" control="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="toggleTick:" target="370" id="3642"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Hide / Show Barline" tag="4015" keyEquivalent="&amp;" id="3696">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="hideShowBarline:" target="370" id="3697"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Add / Remove Begin Repeat" tag="4016" id="4015">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="addRemoveBeginRepeat:" target="370" id="4016"/>
+                                            </connections>
+                                        </menuItem>
+                                    </items>
+                                </menu>
+                            </menuItem>
+                            <menuItem title="Cresc/Decresc/Graphics" id="3706">
+                                <menu key="submenu" title="Cresc/Decresc" id="3707">
+                                    <items>
+                                        <menuItem title="Build Cresc" tag="10003" id="3708">
+                                            <connections>
+                                                <action selector="buildCresc:" target="370" id="3710"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Build Decresc" tag="10004" id="3709">
+                                            <connections>
+                                                <action selector="buildDecresc:" target="370" id="3711"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Toggle Niente Cresc" tag="10005" id="4131">
+                                            <connections>
+                                                <action selector="toggleNienteCresc:" target="370" id="4133"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Straighten Cresc" tag="10006" id="4317">
+                                            <connections>
+                                                <action selector="straightenCresc:" target="370" id="4318"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="4140">
+                                            <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="Build Horizontal Line" tag="10100" id="4138">
+                                            <connections>
+                                                <action selector="buildLine:" target="370" id="4143"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Build Pedal Line" tag="10104" id="4147">
+                                            <connections>
+                                                <action selector="createPedal:" target="370" id="4316"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Build Trill" tag="10101" id="4134">
+                                            <connections>
+                                                <action selector="buildTrill:" target="370" id="4144"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Build Octava" tag="10102" id="4136">
+                                            <connections>
+                                                <action selector="buildOctava:" target="370" id="4145"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Build Octava basso" tag="10103" id="4141">
+                                            <connections>
+                                                <action selector="buildOctavaBasso:" target="370" id="4146"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Build Arpeggio" tag="10108" id="4265">
+                                            <connections>
+                                                <action selector="buildApreggio:" target="370" id="4267"/>
+                                            </connections>
+                                        </menuItem>
+                                    </items>
+                                </menu>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="3897">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Texte" id="415">
+                                <menu key="submenu" title="Texte" id="397">
+                                    <items>
+                                        <menuItem title="Make Text Global" tag="9000" keyEquivalent="g" id="369">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="makeTextGlobal:" target="370" id="676"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Add/Remove Frame" tag="9001" keyEquivalent="[" id="350">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="addTextFrame:" target="370" id="677"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Add/Remove Circle" tag="9009" id="4113">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="addTextOval:" target="370" id="4115"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="896">
+                                            <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="Make Header" tag="9003" keyEquivalent="h" id="331">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="makeHeader:" target="370" id="713"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Remove Header" tag="9004" keyEquivalent="H" id="456">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="removeHeader:" target="370" id="714"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="3701">
+                                            <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="Annotation On/Off" tag="9005" keyEquivalent="A" id="3700">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="toggleTextAnnotation:" target="370" id="3702"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="2581">
+                                            <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="Centre Text on Page" tag="9006" id="3147">
+                                            <connections>
+                                                <action selector="centreTextOnPage:" target="370" id="3149"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="3148">
+                                            <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="Make Font Smaller" tag="9007" keyEquivalent="," id="2580">
+                                            <modifierMask key="keyEquivalentModifierMask" control="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="makeTextSmaller:" target="370" id="2585"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Make Font Larger" tag="9008" keyEquivalent="." id="2582">
+                                            <modifierMask key="keyEquivalentModifierMask" control="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="makeTextLarger:" target="370" id="2586"/>
+                                            </connections>
+                                        </menuItem>
+                                    </items>
+                                </menu>
+                            </menuItem>
+                            <menuItem title="Police" id="3825">
+                                <menu key="submenu" title="Police" systemMenu="font" id="3826">
+                                    <items>
+                                        <menuItem title="Afficher les polices" keyEquivalent="t" id="3829">
+                                            <connections>
+                                                <action selector="orderFrontFontPanel:" target="994" id="3958"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Gras" tag="2" keyEquivalent="b" id="3837">
+                                            <modifierMask key="keyEquivalentModifierMask" control="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="addFontTrait:" target="994" id="3902"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Italique" tag="1" keyEquivalent="i" id="3838">
+                                            <modifierMask key="keyEquivalentModifierMask" control="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="addFontTrait:" target="994" id="3903"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Souligné" keyEquivalent="u" id="3840">
+                                            <modifierMask key="keyEquivalentModifierMask" control="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="underline:" target="-1" id="3868"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="3846">
+                                            <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="Plus grand" tag="3" keyEquivalent="=" id="3854">
+                                            <modifierMask key="keyEquivalentModifierMask" shift="YES" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="modifyFont:" target="994" id="4013"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Plus petit" tag="4" keyEquivalent="-" id="3856">
+                                            <modifierMask key="keyEquivalentModifierMask" shift="YES" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="modifyFont:" target="994" id="4014"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="3896">
+                                            <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="Format de texte" id="3879">
+                                            <menu key="submenu" title="Format de texte" id="3880">
+                                                <items>
+                                                    <menuItem title="Align Left" id="3886">
+                                                        <connections>
+                                                            <action selector="alignLeft:" target="-1" id="3893"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                    <menuItem title="Center" id="3887">
+                                                        <connections>
+                                                            <action selector="alignCenter:" target="-1" id="3892"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                    <menuItem title="Justify" id="3888">
+                                                        <connections>
+                                                            <action selector="alignJustified:" target="-1" id="3891"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                    <menuItem title="Align Right" id="3881">
+                                                        <connections>
+                                                            <action selector="alignRight:" target="-1" id="3895"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                    <menuItem isSeparatorItem="YES" id="3882">
+                                                        <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                                    </menuItem>
+                                                    <menuItem title="Show Ruler" id="3883">
+                                                        <connections>
+                                                            <action selector="toggleRuler:" target="-1" id="3894"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                    <menuItem title="Copy Ruler" keyEquivalent="1" id="3884">
+                                                        <modifierMask key="keyEquivalentModifierMask" control="YES" command="YES"/>
+                                                        <connections>
+                                                            <action selector="copyRuler:" target="-1" id="3890"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                    <menuItem title="Paste Ruler" keyEquivalent="2" id="3885">
+                                                        <modifierMask key="keyEquivalentModifierMask" control="YES" command="YES"/>
+                                                        <connections>
+                                                            <action selector="pasteRuler:" target="-1" id="3889"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                </items>
+                                            </menu>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="3827">
+                                            <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="Crénage" id="3830">
+                                            <menu key="submenu" title="Crénage" id="3831">
+                                                <items>
+                                                    <menuItem title="Use Default" id="3832">
+                                                        <connections>
+                                                            <action selector="useStandardKerning:" target="-1" id="3865"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                    <menuItem title="Use None" id="3834">
+                                                        <connections>
+                                                            <action selector="turnOffKerning:" target="-1" id="3878"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                    <menuItem title="Tighten" id="3833">
+                                                        <connections>
+                                                            <action selector="tightenKerning:" target="-1" id="3860"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                    <menuItem title="Loosen" id="3835">
+                                                        <connections>
+                                                            <action selector="loosenKerning:" target="-1" id="3871"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                </items>
+                                            </menu>
+                                        </menuItem>
+                                        <menuItem title="Ligature" id="3841">
+                                            <menu key="submenu" title="Ligature" id="3842">
+                                                <items>
+                                                    <menuItem title="Use Default" id="3843">
+                                                        <connections>
+                                                            <action selector="useStandardLigatures:" target="-1" id="3866"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                    <menuItem title="Use None" id="3844">
+                                                        <connections>
+                                                            <action selector="turnOffLigatures:" target="-1" id="3861"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                    <menuItem title="Use All" id="3845">
+                                                        <connections>
+                                                            <action selector="useAllLigatures:" target="-1" id="3869"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                </items>
+                                            </menu>
+                                        </menuItem>
+                                        <menuItem title="Ligne de base" id="3847">
+                                            <menu key="submenu" title="Ligne de base" id="3848">
+                                                <items>
+                                                    <menuItem title="Use Default" id="3849">
+                                                        <connections>
+                                                            <action selector="unscript:" target="-1" id="3875"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                    <menuItem title="Superscript" id="3851">
+                                                        <connections>
+                                                            <action selector="superscript:" target="-1" id="3870"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                    <menuItem title="Subscript" id="3853">
+                                                        <connections>
+                                                            <action selector="subscript:" target="-1" id="3874"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                    <menuItem title="Raise" id="3852">
+                                                        <connections>
+                                                            <action selector="raiseBaseline:" target="-1" id="3858"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                    <menuItem title="Lower" id="3850">
+                                                        <connections>
+                                                            <action selector="lowerBaseline:" target="-1" id="3859"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                </items>
+                                            </menu>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="3839">
+                                            <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="Afficher les couleurs" id="3855">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="orderFrontColorPanel:" target="-1" id="3867"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="3857">
+                                            <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="Copier le style" keyEquivalent="c" id="3828">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="copyFont:" target="-1" id="3873"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Coller le style" keyEquivalent="v" id="3836">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="pasteFont:" target="-1" id="3862"/>
+                                            </connections>
+                                        </menuItem>
+                                    </items>
+                                </menu>
+                            </menuItem>
+                            <menuItem title="Page" id="453">
+                                <menu key="submenu" title="Page" id="440">
+                                    <items>
+                                        <menuItem title="Hide/Show System Dividers" tag="10000" keyEquivalent="/" id="416">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="hideSystemDividers:" target="370" id="699"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Hide/Show Page Number" tag="10001" keyEquivalent="P" id="391">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="hidePNumber:" target="370" id="700"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Add Cautionary Time Sigs" tag="10002" keyEquivalent="%" id="375">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="addCautionaryTS:" target="370" id="707"/>
+                                            </connections>
+                                        </menuItem>
+                                    </items>
+                                </menu>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="768">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Signature de temps" id="4191">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <menu key="submenu" title="Signature de temps" id="4194">
+                                    <items>
+                                        <menuItem title="Score - Enable Cautionary Time Sigs" tag="21000" id="4195">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="doCautionaryTS:" target="370" id="4213"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Score - Disable Cautionary Time Sigs" tag="21001" id="4201">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="doCautionaryTS:" target="370" id="4214"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="4205">
+                                            <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="System - Enable Cautionary Time Sigs" tag="21002" id="4203">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="doCautionaryTS:" target="370" id="4215"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="System - Disable Cautionary Time Sigs" tag="21003" id="4204">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="doCautionaryTS:" target="370" id="4216"/>
+                                            </connections>
+                                        </menuItem>
+                                    </items>
+                                </menu>
+                            </menuItem>
+                            <menuItem title="Signature à clé" id="4206">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <menu key="submenu" title="Signature à clé" id="4207">
+                                    <items>
+                                        <menuItem title="Score - Enable Cautionary Key Sigs" tag="22000" id="4212">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="doCautionaryKS:" target="370" id="4217"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Score - Disable Cautionary Key Sigs" tag="22001" id="4211">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="doCautionaryKS:" target="370" id="4218"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="4208">
+                                            <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="System - Enable Cautionary Key Sigs" tag="22002" id="4210">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="doCautionaryKS:" target="370" id="4219"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="System - Disable Cautionary Key Sigs" tag="22003" id="4209">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="doCautionaryKS:" target="370" id="4220"/>
+                                            </connections>
+                                        </menuItem>
+                                    </items>
+                                </menu>
+                            </menuItem>
+                        </items>
+                    </menu>
+                </menuItem>
+                <menuItem title="Audio/Midi" id="3610">
+                    <menu key="submenu" title="Audio/Midi" id="3609">
+                        <items>
+                            <menuItem title="Track Setup..." keyEquivalent="t" id="3615">
+                                <modifierMask key="keyEquivalentModifierMask" control="YES" option="YES" command="YES"/>
+                                <connections>
+                                    <action selector="showMidiSetupPanel:" target="370" id="3619"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Midi Ports..." id="3616">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <connections>
+                                    <action selector="showMidiPorts:" target="370" id="3621"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Playback Controls..." id="14P-fK-5Xl">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <connections>
+                                    <action selector="showPedalControlPanel:" target="370" id="1La-Op-jdP"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="3614">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Midi Recorder..." tag="55555" enabled="NO" id="3612">
+                                <connections>
+                                    <action selector="recorderPanel:" target="370" id="3620"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="3613">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Audio Units..." id="3611">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <connections>
+                                    <action selector="showAudioUnits:" target="370" id="3622"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="3798">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Percussion Map..." id="4236">
+                                <connections>
+                                    <action selector="showPercussionMapPanel:" target="370" id="4238"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="All Notes Off" id="3797">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <connections>
+                                    <action selector="allNotesOff:" target="370" id="3799"/>
+                                </connections>
+                            </menuItem>
+                        </items>
+                    </menu>
+                </menuItem>
+                <menuItem title="Fenêtre" id="770">
+                    <menu key="submenu" title="Fenêtre" systemMenu="window" id="771">
+                        <items>
+                            <menuItem title="Fermer la fenêtre" keyEquivalent="w" id="776">
+                                <connections>
+                                    <action selector="performClose:" target="-1" id="779"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Réduire/agrandir" id="775">
+                                <connections>
+                                    <action selector="performZoom:" target="-1" id="777"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Placer dans le Dock" keyEquivalent="m" id="772">
+                                <connections>
+                                    <action selector="performMiniaturize:" target="-1" id="778"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="774">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Cahcer la barre porte-outils" id="2033">
+                                <connections>
+                                    <action selector="toggleToolbarShown:" target="-1" id="2035"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Adapter la bare porte-outils" id="2032">
+                                <connections>
+                                    <action selector="runToolbarCustomizationPalette:" target="-1" id="2036"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="2034">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Tout ramerner au premier plan" id="773">
+                                <connections>
+                                    <action selector="arrangeInFront:" target="-1" id="780"/>
+                                </connections>
+                            </menuItem>
+                        </items>
+                    </menu>
+                </menuItem>
+                <menuItem title="Aide" id="784">
+                    <menu key="submenu" title="Aide" id="785">
+                        <items>
+                            <menuItem title="Aide NoteAbilityPro" keyEquivalent="?" id="787">
+                                <connections>
+                                    <action selector="showHelp:" target="-1" id="3117"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="3118">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Liste d'images.." keyEquivalent="d" id="898">
+                                <connections>
+                                    <action selector="showCommandList:" target="370" id="899"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="4221">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Importer des données" id="4222">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <connections>
+                                    <action selector="loadScoreData:" target="370" id="4227"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Exporter des données" id="4224">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <connections>
+                                    <action selector="saveScoreData:" target="370" id="4226"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="J7b-o4-QfO">
+                                <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                            </menuItem>
+                            <menuItem title="Vérifier des erreurs de la partition" id="uZB-fT-a6Z">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <connections>
+                                    <action selector="showErrorPanel:" target="370" id="xK2-vx-wi0"/>
+                                </connections>
+                            </menuItem>
+                        </items>
+                    </menu>
+                </menuItem>
+            </items>
+            <point key="canvasLocation" x="140" y="154"/>
+        </menu>
+        <customObject id="994" userLabel="Font Manager1" customClass="NSFontManager"/>
+        <scrollView horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" hasHorizontalScroller="NO" usesPredominantAxisScrolling="NO" id="4093">
+            <rect key="frame" x="0.0" y="0.0" width="181" height="107"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <clipView key="contentView" drawsBackground="NO" id="rDp-Sc-ujk">
+                <rect key="frame" x="1" y="1" width="164" height="105"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <textView importsGraphics="NO" verticallyResizable="YES" usesFontPanel="YES" findStyle="panel" continuousSpellChecking="YES" allowsUndo="YES" usesRuler="YES" allowsNonContiguousLayout="YES" spellingCorrection="YES" smartInsertDelete="YES" id="4094">
+                        <rect key="frame" x="0.0" y="0.0" width="164" height="105"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="textColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        <size key="minSize" width="164" height="105"/>
+                        <size key="maxSize" width="463" height="10000000"/>
+                        <color key="insertionPointColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                    </textView>
+                </subviews>
+            </clipView>
+            <scroller key="horizontalScroller" hidden="YES" verticalHuggingPriority="750" doubleValue="1" horizontal="YES" id="4095">
+                <rect key="frame" x="-100" y="-100" width="87" height="18"/>
+                <autoresizingMask key="autoresizingMask"/>
+            </scroller>
+            <scroller key="verticalScroller" verticalHuggingPriority="750" doubleValue="1" horizontal="NO" id="4096">
+                <rect key="frame" x="165" y="1" width="15" height="105"/>
+                <autoresizingMask key="autoresizingMask"/>
+            </scroller>
+        </scrollView>
+        <menu title="NA" id="zhu-rN-Q2n" userLabel="secondMenu">
+            <items>
+                <menuItem title="Sharp" tag="6013" id="1xN-Xu-J4B"/>
+                <menuItem title="Natural" tag="6012" id="oJ6-Lb-6T4"/>
+                <menuItem title="Flat" tag="6011" id="9A8-uH-I8L"/>
+                <menuItem title="Add Cautionary Acc" id="X7b-3E-hY9"/>
+                <menuItem isSeparatorItem="YES" id="f69-EM-tfj">
+                    <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                </menuItem>
+                <menuItem title="Slur Notes" tag="5014" keyEquivalent="W" id="U8d-fR-eWI"/>
+                <menuItem title="Beam Notes" tag="8001" keyEquivalent="b" id="84c-mI-znV"/>
+                <menuItem isSeparatorItem="YES" id="jpD-kD-adq">
+                    <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                </menuItem>
+                <menuItem title="Insert Rest" id="IZd-FO-tZk">
+                    <modifierMask key="keyEquivalentModifierMask"/>
+                </menuItem>
+                <menuItem title="Flip Stem" id="tvH-Kt-xXD">
+                    <modifierMask key="keyEquivalentModifierMask"/>
+                </menuItem>
+                <menuItem isSeparatorItem="YES" id="RgT-YS-d5o">
+                    <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                </menuItem>
+                <menuItem title="Add Articulation" id="5g4-nM-pwb"/>
+                <menuItem title="Change Notehead" id="mhB-0A-cnC"/>
+                <menuItem isSeparatorItem="YES" id="CXX-sM-w6c">
+                    <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                </menuItem>
+                <menuItem title="Show GFWD Editor" id="crd-n8-3iL"/>
+            </items>
+        </menu>
+    </objects>
+</document>

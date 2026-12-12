@@ -1,0 +1,230 @@
+// !$*UTF8*$!
+{
+	08FB7793FE84155DC02AAC07 /* Project object */ = {
+		activeBuildConfigurationName = Debug;
+		activeExecutable = 532788130CCD19C000963795 /* LO */;
+		activeTarget = 8DD76FA90486AB0100D96B5E /* LO */;
+		addToTargets = (
+			8DD76FA90486AB0100D96B5E /* LO */,
+		);
+		codeSenseManager = 5327881A0CCD19C400963795 /* Code sense */;
+		executables = (
+			532788130CCD19C000963795 /* LO */,
+		);
+		perUserDictionary = {
+			PBXConfiguration.PBXFileTableDataSource3.PBXFileTableDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXFileDataSource_Filename_ColumnID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					486,
+					20,
+					48,
+					43,
+					43,
+					20,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXFileDataSource_FiletypeID,
+					PBXFileDataSource_Filename_ColumnID,
+					PBXFileDataSource_Built_ColumnID,
+					PBXFileDataSource_ObjectSize_ColumnID,
+					PBXFileDataSource_Errors_ColumnID,
+					PBXFileDataSource_Warnings_ColumnID,
+					PBXFileDataSource_Target_ColumnID,
+				);
+			};
+			PBXConfiguration.PBXFileTableDataSource3.PBXFindDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXFindDataSource_LocationID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					200,
+					120,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXFindDataSource_MessageID,
+					PBXFindDataSource_LocationID,
+				);
+			};
+			PBXPerProjectTemplateStateSaveDate = 214768683;
+			PBXWorkspaceStateSaveDate = 214768683;
+		};
+		perUserProjectItems = {
+			532788730CCD1C1800963795 /* PBXTextBookmark */ = 532788730CCD1C1800963795 /* PBXTextBookmark */;
+			532788740CCD1C1800963795 /* PBXTextBookmark */ = 532788740CCD1C1800963795 /* PBXTextBookmark */;
+			532788760CCD1C1800963795 /* PBXTextBookmark */ = 532788760CCD1C1800963795 /* PBXTextBookmark */;
+			532788770CCD1C1800963795 /* PBXTextBookmark */ = 532788770CCD1C1800963795 /* PBXTextBookmark */;
+			532914240CCD20A700137D4A /* PBXTextBookmark */ = 532914240CCD20A700137D4A /* PBXTextBookmark */;
+			532914250CCD20A700137D4A /* PBXTextBookmark */ = 532914250CCD20A700137D4A /* PBXTextBookmark */;
+			532914260CCD20A700137D4A /* PBXTextBookmark */ = 532914260CCD20A700137D4A /* PBXTextBookmark */;
+			532914270CCD20A700137D4A /* PBXTextBookmark */ = 532914270CCD20A700137D4A /* PBXTextBookmark */;
+		};
+		sourceControlManager = 532788190CCD19C400963795 /* Source Control */;
+		userBuildSettings = {
+		};
+	};
+	532788130CCD19C000963795 /* LO */ = {
+		isa = PBXExecutable;
+		activeArgIndex = 2147483647;
+		activeArgIndices = (
+		);
+		argumentStrings = (
+		);
+		autoAttachOnCrash = 1;
+		configStateDict = {
+		};
+		customDataFormattersEnabled = 1;
+		debuggerPlugin = GDBDebugging;
+		disassemblyDisplayState = 0;
+		dylibVariantSuffix = "";
+		enableDebugStr = 1;
+		environmentEntries = (
+		);
+		executableSystemSymbolLevel = 0;
+		executableUserSymbolLevel = 0;
+		libgmallocEnabled = 0;
+		name = LO;
+		sourceDirectories = (
+		);
+	};
+	532788190CCD19C400963795 /* Source Control */ = {
+		isa = PBXSourceControlManager;
+		fallbackIsa = XCSourceControlManager;
+		isSCMEnabled = 0;
+		scmConfiguration = {
+		};
+		scmType = "";
+	};
+	5327881A0CCD19C400963795 /* Code sense */ = {
+		isa = PBXCodeSenseManager;
+		indexTemplatePath = "";
+	};
+	5327881B0CCD1A2900963795 /* address.c */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {678, 4130}}";
+			sepNavSelRange = "{880, 20}";
+			sepNavVisRect = "{{0, 0}, {678, 350}}";
+		};
+	};
+	532788420CCD1A9700963795 /* lo.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = lo.h;
+		path = /Users/keith/Desktop/lo/lo/lo.h;
+		sourceTree = "<absolute>";
+	};
+	5327884F0CCD1AE600963795 /* lo_endian.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {678, 1764}}";
+			sepNavSelRange = "{283, 0}";
+			sepNavVisRect = "{{0, 0}, {678, 350}}";
+		};
+	};
+	532788510CCD1AE600963795 /* lo_lowlevel.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {500, 8442}}";
+			sepNavSelRange = "{662, 26}";
+			sepNavVisRect = "{{0, 180}, {453, 186}}";
+		};
+	};
+	532788550CCD1AE600963795 /* lo_types.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {500, 1834}}";
+			sepNavSelRange = "{814, 0}";
+			sepNavVisRect = "{{0, 362}, {453, 186}}";
+		};
+	};
+	5327886F0CCD1BE300963795 /* main.c */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {678, 644}}";
+			sepNavSelRange = "{120, 4}";
+			sepNavVisRect = "{{0, 0}, {678, 350}}";
+		};
+	};
+	532788730CCD1C1800963795 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 532788420CCD1A9700963795 /* lo.h */;
+		name = "lo.h: 28";
+		rLen = 0;
+		rLoc = 764;
+		rType = 0;
+		vrLen = 533;
+		vrLoc = 607;
+	};
+	532788740CCD1C1800963795 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5327884F0CCD1AE600963795 /* lo_endian.h */;
+		name = "lo_endian.h: 7";
+		rLen = 0;
+		rLoc = 283;
+		rType = 0;
+		vrLen = 756;
+		vrLoc = 0;
+	};
+	532788760CCD1C1800963795 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 532788420CCD1A9700963795 /* lo.h */;
+		name = "lo.h: 28";
+		rLen = 0;
+		rLoc = 764;
+		rType = 0;
+		vrLen = 533;
+		vrLoc = 607;
+	};
+	532788770CCD1C1800963795 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5327884F0CCD1AE600963795 /* lo_endian.h */;
+		name = "lo_endian.h: 7";
+		rLen = 0;
+		rLoc = 283;
+		rType = 0;
+		vrLen = 756;
+		vrLoc = 0;
+	};
+	532914240CCD20A700137D4A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5327881B0CCD1A2900963795 /* address.c */;
+		name = "#include \"config.h\"";
+		rLen = 20;
+		rLoc = 880;
+		rType = 0;
+		vrLen = 773;
+		vrLoc = 0;
+	};
+	532914250CCD20A700137D4A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5327886F0CCD1BE300963795 /* main.c */;
+		name = main;
+		rLen = 4;
+		rLoc = 120;
+		rType = 0;
+		vrLen = 801;
+		vrLoc = 0;
+	};
+	532914260CCD20A700137D4A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5327881B0CCD1A2900963795 /* address.c */;
+		name = "#include \"config.h\"";
+		rLen = 20;
+		rLoc = 880;
+		rType = 0;
+		vrLen = 773;
+		vrLoc = 0;
+	};
+	532914270CCD20A700137D4A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 5327886F0CCD1BE300963795 /* main.c */;
+		name = main;
+		rLen = 4;
+		rLoc = 120;
+		rType = 0;
+		vrLen = 801;
+		vrLoc = 0;
+	};
+	8DD76FA90486AB0100D96B5E /* LO */ = {
+		activeExec = 0;
+		executables = (
+			532788130CCD19C000963795 /* LO */,
+		);
+	};
+}
